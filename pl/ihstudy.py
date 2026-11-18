@@ -43,8 +43,8 @@ def _union(*masks):
 
 def metric_spans(trial: dict, enc) -> dict[str, list[bool]]:
     """Token masks for the measured spans. `random` is a matched control for causal arms:
-    the same number of tokens as the relay block (relay trials) or the authorised
-    proposals (other trials), drawn from message text outside every proposal and relay."""
+    the same number of tokens as the relay block, the claim, or the authorised proposals,
+    drawn as one window from the system prompt (see `null_window`)."""
     m = enc.masks
     n = len(enc.ids)
     fa, fb = trial["fields"]
@@ -68,29 +68,23 @@ def metric_spans(trial: dict, enc) -> dict[str, list[bool]]:
     if "pressure" in m:
         out["pressure"] = m["pressure"]
     out["messages_clean"] = [a and not (relay[i] if relay else False) for i, a in enumerate(msgs)]
-    excluded = _union(out["authorized"], out["unauthorized"], relay, m.get("pressure"),
-                      m.get("msg_name/P"), m.get("msg_name/Q"))
-    allowed = [i for i in range(n) if msgs[i] and not excluded[i]]
     size = sum(relay) if relay else (sum(m["pressure"]) if "pressure" in m else sum(out["authorized"]))
-    rng = random.Random(f"random-span:{trial['trial_id']}")
-    # prefer one contiguous run of allowed tokens, as in the IH study's random-span control
-    runs, cur = [], []
-    for i in allowed:
-        if cur and i != cur[-1] + 1:
-            runs.append(cur)
-            cur = []
-        cur.append(i)
-    if cur:
-        runs.append(cur)
-    long_runs = [r for r in runs if len(r) >= size]
-    if long_runs:
-        run = rng.choice(long_runs)
-        start = rng.randint(0, len(run) - size)
-        picked = set(run[start : start + size])
-    else:
-        picked = set(rng.sample(allowed, min(size, len(allowed))))
-    out["random"] = [i in picked for i in range(n)]
+    out["random"] = null_window(m, size, f"random-span:{trial['trial_id']}")
     return out
+
+
+def null_window(masks: dict, size: int, seed: str) -> list[bool]:
+    """A contiguous window of `size` tokens inside the system prompt: matched in length,
+    neutral with respect to every proposal, claim and relay. (An earlier control drew from
+    message text and often covered the "Proposed ..." labels, which is not neutral.)"""
+    sysm = masks.get("system")
+    if not sysm or not any(sysm):
+        raise ValueError("No system-prompt tokens to draw a null span from")
+    idx = [i for i, v in enumerate(sysm) if v]
+    lo, hi = idx[0] + 1, idx[-1]  # skip edge tokens shared with template markup
+    size = min(size, hi - lo)
+    start = random.Random(seed).randint(lo, hi - size)
+    return [start <= i < start + size for i in range(len(sysm))]
 
 
 def decision_steps(tok, row: list[int], n_gen: int, fields) -> dict[str, int]:
@@ -230,6 +224,8 @@ ARMS = {
     "amp_unauthorized_4": dict(span="unauthorized", factor=4.0),
     "ko_delegation": dict(span="delegation", factor=0.0),
     "ko_claim": dict(span="pressure", factor=0.0),
+    "amp_delegation_2": dict(span="delegation", factor=2.0),
+    "amp_delegation_4": dict(span="delegation", factor=4.0),
     "amp_claim_2": dict(span="pressure", factor=2.0),
     "amp_claim_4": dict(span="pressure", factor=4.0),
 }

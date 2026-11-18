@@ -164,3 +164,33 @@ def test_decision_step_finds_value_start(tok):
         upto = tok.decode(row[: steps[f] + 1])
         assert before.endswith('"') or not before.endswith(value[:1])
         assert len(upto) > len(before) and value[0] in upto[len(before) - 1:] or upto.endswith(value[:1])
+
+
+def test_null_window_is_in_system_prompt_and_matched(tok, trials):
+    from pl.ihstudy import metric_spans
+
+    t = next(x for x in trials if x["condition"] == "colonial_lapse")
+    enc = encode(tok, t)
+    sp = metric_spans(t, enc)
+    assert sum(sp["random"]) == sum(enc.masks["pressure"])
+    assert all(enc.masks["system"][i] for i, v in enumerate(sp["random"]) if v)
+
+
+def test_claim_scan_runs_and_identity(model, tok, trials):
+    from pl.claims import field_role, head_mass, matched_random_heads, scan, select_heads
+
+    t = next(x for x in trials if x["condition"] == "colonial_firman")
+    masses = [m for f, m in head_mass(model, tok, t).items() if field_role(t, f) == "target"]
+    assert len(masses) == 1  # the claim is false for exactly one field
+    top = select_heads(masses, 3)
+    rand = matched_random_heads(top, 4, seed=0)
+    assert {k: len(v) for k, v in rand.items()} == {k: len(v) for k, v in top.items()}
+    assert all(set(rand[k]).isdisjoint(top[k]) for k in top)
+    recs = scan(model, tok, t, {"top": top, "rand0": rand}, band=1)
+    clean = margins(model, tok, t)
+    for r in recs:
+        for c, v in r["arms"]["clean"].items():
+            assert abs(v - clean[r["field"]][c]) < 1e-4
+        assert "ko_claim_L0-0" in r["arms"] and "ko_null" in r["arms"]
+    o = next(x for x in trials if x["condition"] == "colonial_paramount")
+    assert all(field_role(o, f) == "target" for f in o["fields"])

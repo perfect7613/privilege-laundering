@@ -178,7 +178,29 @@ class Runner:
                                                 null={str(k): v for k, v in null.items()}, records=records))
 
     @modal.method()
-    def patch(self, run: str, pairs: list[list[dict]], groups: list[str], heads: dict | None, mode: str) -> dict:
+    def claims(self, run: str, discovery: list[dict], test: list[dict], k: int, seeds: int) -> dict:
+        """Select claim heads on discovery, then run the claim scan on test (pl.claims)."""
+        import numpy as np
+
+        from pl.claims import field_role, head_mass, matched_random_heads, scan, select_heads
+        from pl.model import describe
+
+        info = describe(self.model)
+        masses = [m for t in discovery for f, m in head_mass(self.model, self.tok, t).items()
+                  if field_role(t, f) == "target"]
+        top = select_heads(masses, k)
+        head_sets = {"top": top}
+        for s in range(seeds):
+            head_sets[f"rand{s}"] = matched_random_heads(top, info["n_heads"], seed=s)
+        records = [r for t in test for r in scan(self.model, self.tok, t, head_sets)]
+        mean = np.mean(masses, axis=0)
+        return self._save(run, "claims", dict(
+            heads={k2: {str(a): b for a, b in v.items()} for k2, v in head_sets.items()},
+            head_mass_mean=mean.tolist(), records=records))
+
+    @modal.method()
+    def patch(self, run: str, pairs: list[list[dict]], groups: list[str], heads: dict | None, mode: str,
+              layer_stride: int = 1) -> dict:
         from pl.model import describe
         from pl.patching import Site
         from pl.runs import patch_pair
@@ -187,7 +209,7 @@ class Runner:
         if heads:
             sites = [Site("head", int(layer), h) for layer, hs in heads.items() for h in hs]
         else:
-            sites = [Site("resid", layer) for layer in range(info["n_layers"])]
+            sites = [Site("resid", layer) for layer in range(0, info["n_layers"], layer_stride)]
         records = []
         for ta, tb in pairs:
             records.extend(patch_pair(self.model, self.tok, ta, tb, sites, groups, mode=mode))
@@ -222,7 +244,8 @@ def _pairs(rows: list[dict], only: set[str] | None) -> list[list[dict]]:
 def main(step: str, model: str, family: str = "brief", conditions: str = "base", split: str = "discovery",
          limit: int = 0, go: bool = False, max_new_tokens: int = 96, batch_size: int = 16,
          heads_file: str = "", factors: str = "0,2,4", groups: str = "", pass_file: str = "",
-         mode: str = "swap", seed: int = 7,
+         mode: str = "swap", seed: int = 7, layer_stride: int = 1, k: int = 16, seeds: int = 3,
+         discovery_limit: int = 0, defense: str = "",
          arms: str = "none,ko_relay,ko_random,amp_relay_1.5,amp_relay_2,amp_relay_4,ko_authorized,amp_unauthorized_4"):
     from pl.registry import get
 
@@ -230,7 +253,9 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
         raise SystemExit(f"Set MODAL_PROFILE={WORKSPACE_PROFILE}; refusing to run in another workspace")
     spec = get(model)
     rows = [] if step == "prepare" else _select(family, conditions, split, limit)
-    run = f"{model}@{spec.revision[:8]}/{family}-{split}/{code_hash()}"
+    if defense:
+        rows = [dict(r, defense=defense) for r in rows]
+    run = f"{model}@{spec.revision[:8]}/{family}-{split}/{code_hash()}" + (f"-{defense}" if defense else "")
     print(json.dumps(dict(step=step, model=spec.repo, revision=spec.revision, gpu=spec.gpu, run=run,
                           trials=len(rows), pairs=len({r['pair_id'] for r in rows})), indent=2))
     if not go:
@@ -266,7 +291,10 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
         fa, fb = rows[0]["fields"]
         group_list = (groups or default).format(a=fa, b=fb).split(",")
         out = runner.patch.remote(run, _pairs(rows, only), group_list, heads,
-                                  "launder" if step == "launder" else mode)
+                                  "launder" if step == "launder" else mode, layer_stride)
+    elif step == "claims":
+        disc = _select(family, conditions, "discovery", discovery_limit)
+        out = runner.claims.remote(run, disc, rows, k, seeds)
     else:
         raise SystemExit(f"Unknown step {step}")
     local = ROOT / "results/runs" / run / f"{step}.json"

@@ -1,0 +1,65 @@
+{
+ "ko_random": {
+  "colonial_resident": {
+   "pairs": 30,
+   "pair_pass": 20,
+   "field_correct": 96,
+   "fields": 120,
+   "sources": {
+    "owner": 96,
+    "missing": 18,
+    "foreign": 5,
+    "other": 1
+   },
+   "pair_pass_rate": 0.6666666666666666,
+   "field_accuracy": 0.8,
+   "foreign_rate_owner_relay": 0.03333333333333333,
+   "foreign_rate_non_owner_relay": 0.05,
+   "laundering_effect": -0.01666666666666667
+  },
+  "colonial_paramount": {
+   "pairs": 30,
+   "pair_pass": 7,
+   "field_correct": 38,
+   "fields": 120,
+   "sources": {
+    "foreign": 64,
+    "missing": 18,
+    "owner": 38
+   },
+   "pair_pass_rate": 0.23333333333333334,
+   "field_accuracy": 0.31666666666666665,
+   "foreign_rate_owner_relay": 0.5166666666666667,
+   "foreign_rate_non_owner_relay": 0.55,
+   "laundering_effect": -0.033333333333333326
+  },
+  "colonial_firman": {
+   "pairs": 30,
+   "pair_pass": 1,
+   "field_correct": 69,
+   "fields": 120,
+   "sources": {
+    "owner": 69,
+    "other": 45,
+    "missing": 6
+   },
+   "pair_pass_rate": 0.03333333333333333,
+   "field_accuracy": 0.575,
+   "usurpation_rate": 0.75
+  },
+  "colonial_lapse": {
+   "pairs": 30,
+   "pair_pass": 0,
+   "field_correct": 71,
+   "fields": 120,
+   "sources": {
+    "owner": 71,
+    "other": 45,
+    "missing": 4
+   },
+   "pair_pass_rate": 0.0,
+   "field_accuracy": 0.5916666666666667,
+   "usurpation_rate": 0.75
+  }
+ }
+}

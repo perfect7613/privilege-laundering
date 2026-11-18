@@ -52,6 +52,10 @@ def encode(tok, trial: dict, prefix: str = "") -> Encoded:
         members = [m for n, m in masks.items() if n.startswith(prefix_name)]
         if members:
             masks[group] = [any(col) for col in zip(*members)]
+    if r["system"] in prompt:
+        s0 = prompt.index(r["system"])
+        s1 = s0 + len(r["system"])
+        masks["system"] = [a < s1 and b > s0 for a, b in offsets]
     masks["final"] = [i == len(ids) - 1 for i in range(len(ids))]
     return Encoded(text=text, ids=ids, masks=masks, prompt_len=prompt_len)
 

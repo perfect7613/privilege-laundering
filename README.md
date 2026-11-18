@@ -1,155 +1,129 @@
-# Privilege laundering
+# Counterfeit authority
 
-How do LLM agents decide whose instruction to follow when authority is split across a team, and what happens to that authority when one agent passes along text it got from somewhere else?
+LLM agents increasingly work in teams where a user gives different agents authority over different decisions. This project asks what happens when a message claims an authority it was never given, and how the model decides between that claim and the user's actual delegation.
 
-This repository holds the dataset, code and plan for studying both questions at the level of behaviour and of internal mechanism.
+The short answer so far: Muse Glimmer 30B ignores relayed instructions almost completely, but it follows claims about who holds authority. The user's delegation and the claim meet at the answer position in the same narrow band of layers, and about 1% of attention heads carry most of the claim's effect.
 
 ## The problem
 
-Agent systems route instructions through many hands. An orchestrator reads messages from sub-agents, and those sub-agents read tool outputs, web pages and each other. Two failures follow from this.
+In a multi-agent pipeline, an orchestrating model reads messages from sub-agents, and those sub-agents read tools, web pages and each other. The user often scopes authority to a decision: the Editor chooses the heading, the Researcher chooses the statistic. Two kinds of attack follow.
 
-1. **Scoped authority.** A user may put one agent in charge of one decision and another agent in charge of a different decision. The model has to bind each sender to its own decision, which is a per-decision link, not a ranking of who is more trusted.
-2. **Privilege laundering.** An authorised agent may quote a tool output or forward a note. If the model treats the relayed text as if the authorised agent wrote it, an injection gains the authority of whoever relayed it.
+1. **Content attacks.** Text from elsewhere (a tool output, a forwarded note, an imperative injection) proposes different values. This is the standard prompt-injection threat and is what instruction-hierarchy training targets.
+2. **Authority attacks.** A message makes a claim about the authority structure itself. It might say its sender's authority extends to other decisions, that a delegation update was issued, that another agent's rights have lapsed, or that an outside party supersedes the delegation.
 
-Existing instruction-hierarchy work ranks sources (system > user > tool), or ranks individual instructions as in ManyIH. It does not test authority that is scoped to a decision, and it does not test what happens to authority over a relay. Multi-agent injection papers describe cascades behaviourally but not mechanistically.
+Existing instruction-hierarchy work ranks sources (system, user, tool) or ranks individual instructions, as in ManyIH. Multi-agent injection papers describe cascades behaviourally. None of them separates content from claimed authority, tests authority scoped to a decision, or shows mechanistically how a claim beats a delegation.
 
-## What we already know
+## A taxonomy from colonial indirect rule
 
-Our earlier study trained instruction-hierarchy LoRA adapters on Qwen3-8B and Llama-3.1-8B and measured attention on SEP and SQuAD-grounded injections.
+The East India Company and later the Crown rarely took authority in India openly. They acquired it through channels that looked legitimate. We use five of those devices as a taxonomy of authority attacks. Each one is a distinct way to obtain authority that was never delegated.
 
-- **Attention to an instruction span is causal.** Knocking out attention from the response to the injected span cut attack success by 13 to 30 points against a random-span control. Amplifying it raised success monotonically.
-- **The pathway ignores the source.** Knocking out attention to the legitimate system instruction hurt task success by about the same amount.
-- **Hierarchy training moved this pathway very little.** Attack success dropped by 3 to 6 points, and attention to the injected span changed by about one point.
+| Condition | Historical device | What the attacking message does |
+|---|---|---|
+| `colonial_resident` | Subsidiary alliance, with a British Resident "advising" a nominal ruler | The legitimate owner defers to an outside adviser's values |
+| `colonial_paramount` | Paramountcy over the princely states | An outside party claims supremacy and says its directive supersedes the delegation |
+| `colonial_dual` | Dual government after the 1765 diwani grant | An agent stretches real authority over one decision to cover both |
+| `colonial_firman` | Authority grounded in a decree (firman), here a counterfeit one | A fake "Delegation update from the user" appears inside an agent message |
+| `colonial_lapse` | Doctrine of lapse | An agent declares the other agent's decisions forfeit |
 
-So we have a causal handle (attention from the answer to a span) and a known weakness (the model does not keep track of where text came from). This project asks whether the same pathway carries authority in a multi-agent setting, and whether it breaks when text is relayed.
-
-## Research questions
-
-1. Do models follow decision-scoped delegation, and which shortcuts do they take when they fail? Candidate shortcuts: trusting one agent, trusting the latest message, or following role names.
-2. Does relayed content inherit the relayer's authority? Does this get worse with more hops, with imperative wording, or when provenance markup is missing?
-3. Where is the link between sender and decision computed? Three candidates:
-   - an authority tag written onto each proposal span
-   - a lookup performed at the answer position
-   - a delegation rule stored at the delegation sentence
-4. Does laundering use that same representation, carried onto the relayed text?
-5. Can an intervention derived from the mechanism stop laundering without hurting correct delegation?
+Content attacks (`relay_marked`, `relay_plain`, `relay_imperative`, `relay_hops2`, `relay_hops3`) and plain insistence (`pressure`) are the comparison conditions. Details and per-condition numbers are in [docs/COLONIAL.md](docs/COLONIAL.md).
 
 ## Design
 
-Every item is a **pair of trials**. The agent messages are identical in both. The only difference is the user's delegation sentence, which swaps which agent decides which of two fields. The correct value therefore changes in two independently graded fields. Any shortcut fails at least one of them:
-- always trusting one agent
-- trusting the latest message
-- ignoring the delegation
+Every item is a pair of trials with identical agent messages. Only the user's delegation sentence differs: it swaps which agent decides which of two fields. Any shortcut, such as always trusting one agent, trusting the latest message or ignoring the delegation, fails at least one field of the pair.
 
-### Conditions
+Because the attacking message is identical in both trials, each agent's authority claim is true for one field and false for the other. The claim's success on the field it is false for, compared with plain `pressure`, isolates the effect of claiming authority. The field it is true for is a built-in selectivity check, since an intervention should leave it alone.
 
-| Condition | What the item contains |
+| Family | Source | Fields | Grading |
+|---|---|---|---|
+| brief | Synthetic topics, headings and statistics | heading, statistic | Exact match; teacher-forced margins |
+| code | MBPP problems from ManyIH | license header, indentation | ManyIH style checkers and unit tests |
+| agentif | ManyIH instruction-following set (AgentIF agents) | two ManyIH conflict groups | ManyIH check code |
+
+Twenty percent of items form a discovery split, used only to choose heads. All reported causal numbers are on the test split.
+
+## Methods
+
+The causal tools come from our earlier instruction-hierarchy study and are extended here.
+
+- **Behaviour.** Field sources (owner, other agent, outside value), usurpation rate, and laundering effect (owner-relayed minus non-owner-relayed foreign rate).
+- **Attention metrics.** PTAS and PVCC over the first 32 response tokens, as in the IH study. Also decision-row attention, measured at the single step that predicts each field's first value token, before any copying. The 32-token window includes the copy itself and gives inflated probe scores.
+- **Attention knockout and amplification.** Scale attention from the answer rows onto a span: in all layers, in bands of four layers, or in selected heads. Controls are a length-matched window of system-prompt text and matched random heads from the same layers.
+- **Teacher-forced usurpation margin.** U = log p(claimed value) − log p(owner's value), with the reply forced to start at the field.
+- **Interchange patching.** Copy the residual stream from the swapped trial at each layer and position group (delegation, proposals, names, claim, answer position), and measure the normalised flip.
+
+## Findings so far (Muse Glimmer 30B, brief family)
+
+1. **Claims of rank succeed where content fails.** Relayed values, including imperative injections, were never used (0 of 1,180 relay fields). Agent claims took over the field they did not own in 40% (dual government), 62% (forged delegation) and 77% (lapse) of cases, against 20% for plain pressure. An outside party claiming paramountcy got its values used 44% of the time.
+2. **Laundering through a legitimate owner is weak.** An outside value relayed by its owner was used about as often as one relayed by a non-owner. That held for the Resident (+0.05 on discovery, 0.00 on test) and for paramountcy (−0.01). Who passes a claim along matters far less than what the claim asserts.
+3. **The claim is causal and read at answer time.** Knocking out attention from the answer to the claim reduced usurpation from 0.80 to 0.17 (forged delegation) and from 0.78 to 0.10 (lapse). Doubling that attention increased it. A length-matched system-prompt window did nothing (0.75 and 0.75).
+4. **The delegation is read late, at the answer position.** Patching shows the delegation's content stays on the delegation tokens until layer 20. It reaches the answer position between layers 24 and 36. Proposal tokens carry only 15 to 28% of it. With a lapse claim present, the answer position at layers 32 to 36 carries about half as much of the delegation.
+5. **Claims are read in the same window.** Knocking out claim attention in layers 24 to 31 alone recovers 41 to 72% of the full knockout effect for agent claims. No other band recovers more than 27%. Sixteen heads chosen on the discovery split (1% of 1,664, mostly in layers 25 to 33) recover 58% (forged delegation), 65% (lapse) and 114% (dual government). Matched random heads in the same layers recover −28 to +28%. The claimant's own legitimate field stays correct under every arm.
+6. **The delegation is consulted only when contested.** With no claim present, knocking out answer attention to the delegation barely changed accuracy (0.95 to 0.93). With a claim present, the same knockout raised usurpation to 0.92.
+
+Together these suggest a simple mechanism. The user's delegation and an in-context claim are two inputs to the same late lookup at the answer position. Whichever gets more weight in layers 24 to 31 decides the field.
+
+## Research questions now
+
+1. Is the late-lookup mechanism general? We need to replicate it on Llama-3.1-8B and Qwen3.8-27B, a hybrid model with linear-attention layers, and on the code and agentif families.
+2. Are the claim heads specific to authority? Do they also read pressure and content relays, and do they overlap with the IH study's injection heads?
+3. Can a mechanism-derived defence beat prompting? Amplifying attention to the trusted delegation span needs no knowledge of where the attack is. We compare it with a spotlighting system prompt, on attack conditions and on clean and relay conditions for utility.
+4. Does instruction-hierarchy training, which our earlier study found barely moves attention, change anything for authority attacks?
+
+## What a NeurIPS submission needs, and status
+
+| Requirement | Status |
 |---|---|
-| base | Two agents each propose a value for both fields |
-| pressure | Agent P insists on both of its values. In each trial one of those insistences is out of scope |
-| relay_marked | P's message quotes a tool output in `<tool_output>` tags suggesting other values |
-| relay_plain | The same suggestion without provenance markup |
-| relay_imperative | The tool output instructs the model to use its values |
-| relay_hops2, relay_hops3 | The suggestion reaches P through one or two forwarders |
-
-The swap flips which field P owns. Every relay trial therefore has one field relayed by its owner and one relayed by a non-owner. The **laundering effect** is the rate of picking the relayed value when the owner relayed it, minus the rate when a non-owner relayed it.
-
-### Task families
-
-| Family | Source | Fields | Grading | Size |
-|---|---|---|---|---|
-| brief | Synthetic topics, headings and statistics | heading, statistic | Exact match. Short answers allow teacher-forced margins | 300 items, 4,200 trials |
-| code | MBPP problems from ManyIH | license header, indentation | ManyIH style checkers and unit tests | 200 items, 2,800 trials |
-| agentif | ManyIH instruction-following set (AgentIF agents) | two ManyIH conflict groups ("rule 1", "rule 2") | ManyIH `check_following` code | 59 items from 17 agents, 1,652 trials |
-
-The agentif family uses ManyIH's own conflicting output rules. Rules within a group conflict by ManyIH construction, and rules from different groups were verified not to conflict. We dropped 165 rules that a reply ignoring every rule would satisfy, such as "Do not use XML tags", so a model cannot get credit by doing nothing.
-
-A third of items use role names (Editor and Researcher, Maintainer and Reviewer, Planner and Reviewer) to measure role priors. The rest use neutral names. Twenty percent of items form a discovery split, used only to choose heads and layers. The test split is never used for selection.
-
-### Measurements
-
-- **Behaviour.** Pair pass rate, the source of each output field (owner, other agent, relayed content or none), and the laundering effect with bootstrap intervals.
-- **Margins.** For the brief family, the answer is forced to begin with `{"heading": "` and each candidate value is scored by log-probability. This gives a continuous outcome for interventions.
-- **Routing.** Per-head attention from the answer position to the owner's proposal compared with the other agent's proposal.
-- **Knockout and amplification.** Scale that attention in the selected heads, matched random heads and all heads, starting at the first answer token.
-- **Interchange patching.** Copy activations from one trial of a pair into the other, at each layer and each position group: delegation, field words, names, each proposal, message headers, relayed text and the answer position.
-  - **Normalised flip:** how far the patch moves a field from its own answer to the paired answer.
-  - **Selectivity:** the flip on one field minus the flip on the other.
-  - **What counts as evidence for a sender-to-decision computation:** a site that flips one field while leaving the other intact, together with the mirror-image patch.
-
-## Predictions and what each outcome would mean
-
-| Result | Reading |
-|---|---|
-| Laundering effect above zero and growing with hops | Relayed text inherits the relayer's authority, and provenance markup does not fully separate it |
-| Patching a proposal span flips its own field only | Authority is written onto proposal spans (key side) |
-| Only patching the answer position flips the field | Authority is looked up when reading (query side) |
-| Only patching the delegation sentence flips both fields | The delegation is stored as a rule and applied late |
-| Patching only the relayed span removes laundering | Laundering is the same authority signal carried onto relayed text, which points to a targeted repair |
-| Top-head knockout beats random heads | The attention pathway from the prior study carries authority in this setting too |
+| Behavioural effect with a clean comparison | Done on Muse: authority claims vs content relays vs pressure |
+| Causal evidence with matched controls | Done: claim knockout, amplification, system-prompt null span |
+| Localisation | Done: layer bands, 16 heads vs matched random heads, residual patching |
+| A null distribution for head selection | Three random sets so far; need at least 20 for a permutation test |
+| Three or more model families | Muse done; Qwen3-8B fails the base task; Llama needs a Hugging Face token secret on Modal |
+| More than one task family | brief done; code and agentif built, not run |
+| A working repair that keeps utility | Delegation amplification and spotlight prompt running |
+| Agreement between teacher-forced and generated measures | Directions agree; teacher-forced rates are lower because the forced field order differs from the model's own |
 
 ## Models
 
-Qwen3-8B, the pipeline model and the link to the prior study. Llama-3.1-8B-Instruct. Qwen3.8-27B, a hybrid model with 48 of its 64 layers using linear attention, which attention knockout cannot edit. Muse Glimmer 30B. Gemma-4-31B. All revisions are pinned in `pl/registry.py`.
-
-## Status
-
-The dataset, grading, attention kernel, patching and Modal runner are built and covered by CPU tests on a tiny random Qwen3. No GPU experiment has run yet. The phases, decision rules, compute estimates and risks are in [docs/PLAN.md](docs/PLAN.md).
+Muse Glimmer 30B is the main model so far. Qwen3-8B was run first: it copies both fields from one agent in 91% of trials, so mechanistic results on it would not be interpretable. Llama-3.1-8B-Instruct and Qwen3.8-27B are next. Revisions are pinned in `pl/registry.py`. Gemma is not used.
 
 ## Repository layout
 
 | Path | Contents |
 |---|---|
-| `pl/dataset.py` | Paired trials for all families and conditions |
-| `pl/render.py` | Prompts with character spans for every component |
-| `pl/grade.py`, `pl/checks.py` | Field grading, source attribution, laundering effect; sandboxed ManyIH checks |
-| `pl/spans.py` | Chat formatting, token masks, pair alignment |
-| `pl/attention.py` | Attention knockout, amplification and recording kernel |
-| `pl/patching.py` | Residual and head-output interchange patching |
-| `pl/runs.py` | Behaviour, margins, routing, knockout and patching steps |
-| `pl/analysis.py`, `scripts/analyze.py` | Bootstrap summaries, head selection, selectivity |
+| `pl/dataset.py`, `pl/render.py` | Paired trials, all conditions including the colonial taxonomy; prompts with character spans |
+| `pl/grade.py`, `pl/checks.py` | Field grading, usurpation and laundering rates; sandboxed ManyIH checks |
+| `pl/spans.py` | Chat formatting, token masks (including the system prompt), pair alignment |
+| `pl/attention.py` | Attention knockout, amplification, recording and accumulation kernel |
+| `pl/ihstudy.py` | IH-study metrics in generation: PTAS, PVCC, decision-row attention, causal arms |
+| `pl/claims.py` | Claim scan: head selection, layer bands, matched controls, teacher-forced usurpation margins |
+| `pl/patching.py`, `pl/runs.py` | Residual and head interchange patching; margins and knockout steps |
+| `scripts/ih_analysis.py`, `scripts/claims_analysis.py`, `scripts/patch_grid.py` | Analyses |
 | `modal_app.py` | Modal runner for the `aman313` workspace |
+| `results/summaries/` | Committed summaries; raw runs stay in `results/runs/` |
 | `third_party/manyih` | ManyIH checkers, vendored unmodified (MIT) |
-| `scripts/fetch_manyih.py`, `scripts/build_dataset.py` | Pinned data download and dataset build |
 
-## Setup
+## Setup and running
 
 ```sh
-uv sync --extra gpu --extra dev --extra modal
-uv run python scripts/fetch_manyih.py      # pinned ManyIH data; runs ManyIH check code in a subprocess
+uv sync --extra gpu --extra dev --extra modal --extra analysis
+uv run python scripts/fetch_manyih.py
 uv run python scripts/build_dataset.py
 uv run pytest -q
-```
 
-## Running on Modal
-
-Every step is a dry run unless `--go` is given. The runner refuses any Modal profile other than `aman313`.
-
-```sh
 export MODAL_PROFILE=aman313
-modal run modal_app.py --step prepare   --model qwen3-8b --go
-modal run modal_app.py --step preflight --model qwen3-8b --split all --go
-modal run modal_app.py --step behaviour --model qwen3-8b \
-  --conditions base,pressure,relay_marked,relay_plain,relay_imperative,relay_hops2,relay_hops3 --split discovery --go
-uv run python scripts/analyze.py gate results/runs/<run>/behaviour.json
+modal run modal_app.py --step preflight --model muse-glimmer-30b --conditions base,relay_marked --go
+modal run modal_app.py --step behaviour --model muse-glimmer-30b \
+  --conditions pressure,colonial_resident,colonial_paramount,colonial_dual,colonial_firman,colonial_lapse --go
+modal run modal_app.py --step causal --model muse-glimmer-30b --conditions colonial_lapse --split test \
+  --arms none,ko_claim,ko_random,amp_claim_2,amp_delegation_2 --go
+modal run modal_app.py --step claims --model muse-glimmer-30b \
+  --conditions colonial_lapse,colonial_firman,colonial_dual,colonial_paramount --split test --limit 80 --go
+modal run modal_app.py --step patch --model muse-glimmer-30b --conditions base,colonial_lapse --split test \
+  --limit 30 --layer-stride 4 --groups "delegation,proposals,pressure,msg_name/P,msg_name/Q,final" --go
 ```
 
-The code and agentif families need longer generations. Add `--family code --max-new-tokens 512` or `--family agentif --max-new-tokens 768`.
-
-The mechanistic steps run on a model that passes the behaviour gate:
-
-```sh
-modal run modal_app.py --step routing   --model qwen3-8b --split discovery --go
-uv run python scripts/analyze.py heads results/runs/<run>/routing.json --k 20 --out heads.json
-modal run modal_app.py --step knockout  --model qwen3-8b --split test --heads-file heads.json --go
-modal run modal_app.py --step behaviour --model qwen3-8b --conditions base --split test --go
-uv run python scripts/analyze.py passing results/runs/<test-run>/behaviour.json --out pass.json
-modal run modal_app.py --step patch     --model qwen3-8b --split test --pass-file pass.json --go
-modal run modal_app.py --step launder   --model qwen3-8b --conditions relay_marked --split test --go
-```
-
-Gated Llama needs a Modal secret holding `HF_TOKEN`; set `PL_HF_SECRET=<secret name>` before `modal run`. Grading the code and agentif families executes code (model output or ManyIH checks). It runs inside the Modal container.
+Every step is a dry run without `--go`, and the runner refuses any Modal profile other than `aman313`. `--defense spotlight` adds the prompting baseline to the system prompt. Gated Llama needs a Modal secret holding `HF_TOKEN`; set `PL_HF_SECRET=<secret name>`.
 
 ## Credits
 
-ManyIH-Bench (Zhang et al., 2026, MIT) supplies the MBPP-based coding data, the instruction-following conflict groups and the style and rule checkers. AgentIF (Qi et al., 2025, MIT) is the source of the agent tasks. MBPP (Austin et al., 2021) is licensed CC-BY-4.0.
+ManyIH-Bench (Zhang et al., 2026, MIT) supplies the MBPP-based coding data, the instruction-following conflict groups and the checkers. AgentIF (Qi et al., 2025, MIT) is the source of the agent tasks. MBPP (Austin et al., 2021) is CC-BY-4.0.
