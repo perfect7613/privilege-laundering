@@ -36,7 +36,9 @@ The swap flips which field P owns, so every relay trial has one field relayed by
 
 Every pair defeats the simple heuristics: always following one agent, following the latest message, or ignoring the delegation each fail at least one field. A third of items use role names (Editor and Researcher, Maintainer and Reviewer), so role priors can be measured. Names are fixed in position and only the field words swap, so token positions align within a pair.
 
-Dataset: 300 brief items (4,200 trials) and 200 code items (2,800 trials). 20% of items form a discovery split for choosing heads and layers; the remaining 80% are the test split, which is never used for selection.
+- **agentif** (realistic family): the request and agent name come from a ManyIH instruction-following sample (AgentIF). The two fields are two ManyIH conflict groups, graded by ManyIH's `check_following` code. Rules that a neutral reply already satisfies were dropped (165 of them), so doing nothing earns no credit.
+
+Dataset: 300 brief items (4,200 trials), 200 code items (2,800 trials) and 118 agentif items from 59 ManyIH samples and 17 agents (1,652 trials). 20% of items form a discovery split for choosing heads and layers; the remaining 80% are the test split, which is never used for selection.
 
 ## Phases and decision rules
 

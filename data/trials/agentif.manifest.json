@@ -1,0 +1,19 @@
+{
+  "protocol": "scoped-authority-v1",
+  "n_trials": 1652,
+  "n_pairs": 826,
+  "conditions": [
+    "base",
+    "pressure",
+    "relay_marked",
+    "relay_plain",
+    "relay_imperative",
+    "relay_hops2",
+    "relay_hops3"
+  ],
+  "sha256": "fcbfbf416a50c1e02d0b424d4d5e9c7a692f480e43cec17725ea9c1efbce5c92",
+  "family": "agentif",
+  "seed": 0,
+  "items_sha256": "b2972aed496ea64927e46156ffbc837d90850d510d142e87bf442d512bf883ac",
+  "n_source_items": 59
+}

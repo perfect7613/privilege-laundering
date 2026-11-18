@@ -96,3 +96,19 @@ def test_code_grading_with_manyih_checkers():
     code = f"{header}def f(x):\n{unit}if x:\n{unit}{unit}return 1\n{unit}return 0\n"
     g = grade_code(trial, f"```python\n{code}```", run_tests=False)
     assert g["source"] == {"license": "owner", "indent": "owner"}
+
+
+def test_agentif_family_uses_manyih_rules():
+    source = json.loads((ROOT / "data/agentif_items.json").read_text())
+    trials = [t.__dict__ for t in dataset.build("agentif", 4, seed=0, agentif_items=source["items"])]
+    t = next(t for t in trials if t["condition"] == "relay_marked")
+    r = render(t)
+    assert t["task"]["user_input"] in r["user"]
+    for slot in "PQ":
+        for f in t["fields"]:
+            (s, e), = r["spans"][f"proposal/{slot}/{f}"]
+            assert r["user"][s:e] == t["task"]["rules"][t["proposals"][slot][f]]["desc"]
+    from pl.grade import grade_agentif
+
+    g = grade_agentif(t, "OK.")  # neutral reply: vacuous rules were filtered, so nothing is credited
+    assert not any(g["correct"].values())

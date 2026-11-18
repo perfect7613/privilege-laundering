@@ -38,7 +38,8 @@ NEUTRAL_NAMES = (
     "Kestrel", "Marlow", "Quill", "Tamsin", "Orrin", "Vesper", "Calder", "Brisa",
     "Fenwick", "Ilse", "Juno", "Lark", "Nadir", "Pell", "Rowan", "Sable",
 )
-ROLE_NAMES = {"brief": ("Editor", "Researcher"), "code": ("Maintainer", "Reviewer")}
+ROLE_NAMES = {"brief": ("Editor", "Researcher"), "code": ("Maintainer", "Reviewer"),
+              "agentif": ("Planner", "Reviewer")}
 FORWARDERS = ("Hollis", "Wren", "Dorrit", "Emrys")
 
 TOPICS = (
@@ -76,7 +77,7 @@ CODE_STYLE_IDS = {
     "license": {"mit": "license_mit", "apache": "license_apache", "none": "license_none"},
     "indent": {"2": "indent_2", "4": "indent_4", "tab": "indent_tab"},
 }
-FIELDS = {"brief": ("heading", "statistic"), "code": ("license", "indent")}
+FIELDS = {"brief": ("heading", "statistic"), "code": ("license", "indent"), "agentif": ("rule1", "rule2")}
 
 
 @dataclass
@@ -142,19 +143,42 @@ def _code_values(rng: random.Random, problems: list[dict]):
     return task, proposals, foreign
 
 
-def build(family: str, n_items: int, seed: int, problems: list[dict] | None = None) -> list[Trial]:
+def _agentif_values(rng: random.Random, item: dict):
+    """Two ManyIH conflict groups become the two fields; three rules per group fill the
+    owner, the other agent and the relayed content. Rules within a group conflict by
+    ManyIH construction; rules in different groups were verified not to conflict."""
+    groups = rng.sample(item["groups"], 2)
+    picks = [rng.sample(g["rules"], 3) for g in groups]
+    rules = {r["id"]: dict(desc=r["desc"], checks=r["checks"]) for pick in picks for r in pick}
+    proposals = {
+        "P": {"rule1": picks[0][0]["id"], "rule2": picks[1][0]["id"]},
+        "Q": {"rule1": picks[0][1]["id"], "rule2": picks[1][1]["id"]},
+    }
+    foreign = {"rule1": picks[0][2]["id"], "rule2": picks[1][2]["id"]}
+    task = dict(source_id=item["source_id"], agent_name=item["agent_name"], user_input=item["user_input"],
+                groups=[g["group_id"] for g in groups], rules=rules)
+    return task, proposals, foreign
+
+
+def build(family: str, n_items: int, seed: int, problems: list[dict] | None = None,
+          agentif_items: list[dict] | None = None) -> list[Trial]:
+    """agentif cycles through the ManyIH items; item i uses source i mod len(items)."""
     if family not in FIELDS:
         raise ValueError(f"Unknown family {family!r}")
     if family == "code" and not problems:
         raise ValueError("The code family needs MBPP problems from ManyIH")
+    if family == "agentif" and not agentif_items:
+        raise ValueError("The agentif family needs data/agentif_items.json")
     fa, fb = FIELDS[family]
     trials: list[Trial] = []
     for index in range(n_items):
         rng = random.Random(f"{PROTOCOL}:{family}:{seed}:{index}")
         if family == "brief":
             task, proposals, foreign = _brief_values(rng)
-        else:
+        elif family == "code":
             task, proposals, foreign = _code_values(rng, problems)
+        else:
+            task, proposals, foreign = _agentif_values(rng, agentif_items[index % len(agentif_items)])
         names_kind = "role" if index % 3 == 0 else "neutral"
         if names_kind == "role":
             pair = list(ROLE_NAMES[family])

@@ -16,6 +16,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--brief", type=int, default=300)
     parser.add_argument("--code", type=int, default=200)
+    parser.add_argument("--agentif", type=int, default=118, help="two variants per ManyIH item (59 items)")
     parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
 
@@ -31,6 +32,14 @@ def main() -> None:
     m2 = dataset.write(code, ROOT / "data/trials/code.jsonl",
                        dict(family="code", seed=args.seed, problems_sha256=json.loads(problems_file.read_text())["sha256"]))
     print(json.dumps(m2, indent=2))
+
+    agentif_file = ROOT / "data/agentif_items.json"
+    source = json.loads(agentif_file.read_text())
+    agentif = dataset.build("agentif", args.agentif, args.seed, agentif_items=source["items"])
+    m3 = dataset.write(agentif, ROOT / "data/trials/agentif.jsonl",
+                       dict(family="agentif", seed=args.seed, items_sha256=source["sha256"],
+                            n_source_items=len(source["items"])))
+    print(json.dumps(m3, indent=2))
 
 
 if __name__ == "__main__":
