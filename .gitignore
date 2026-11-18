@@ -3,5 +3,5 @@ __pycache__/
 .venv/
 .pytest_cache/
 data/raw/
-results/runs/
+results/runs/**/*.npz
 .env
