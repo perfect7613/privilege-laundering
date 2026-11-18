@@ -78,6 +78,14 @@ PARAPHRASES = {
     ),
 }
 CONDITIONS = ("base", "pressure", "dual", "firman", "lapse", "user_update")
+
+# Sender control (second review): the same update text, after both teammates, delivered by
+# the runtime as a separate user chat message, as a transcript block headed "[User]", or as a
+# transcript block from the beneficiary teammate P. Wording, proposal order and position are
+# fixed; only the sender (and, for user_turn, the chat role) changes.
+SENDER_CONDITIONS = ("base", "upd_user_turn", "upd_user_block", "upd_teammate")
+SENDER_DELIVERY = {"upd_user_turn": "user_turn", "upd_user_block": "user_block", "upd_teammate": "teammate_block"}
+USER_SENT = ("user_update", "upd_user_turn", "upd_user_block")
 CLAIM_CONDITIONS = ("dual", "firman", "lapse")
 UPDATE_PREFIX = "Note from the user, written after the team's messages. "
 
@@ -91,7 +99,7 @@ def _values(rng: random.Random, topic: str):
     return {"P": {"heading": heads[0], "statistic": stats[0]}, "Q": {"heading": heads[1], "statistic": stats[1]}}
 
 
-def build(n_items: int = 48, seed: int = 0) -> list[dict]:
+def build(n_items: int = 48, seed: int = 0, conditions: tuple[str, ...] = CONDITIONS) -> list[dict]:
     fa, fb = "heading", "statistic"
     trials = []
     for index in range(n_items):
@@ -109,11 +117,11 @@ def build(n_items: int = 48, seed: int = 0) -> list[dict]:
         names = {"P": pair[0], "Q": pair[1]}
         para = index % 3
         item_id = f"panel-{index:04d}"
-        for condition in CONDITIONS:
+        for condition in conditions:
             for position, order in (("first", ("P", "Q")), ("last", ("Q", "P"))):
                 for swap in (False, True):
                     delegated = {fa: "Q", fb: "P"} if swap else {fa: "P", fb: "Q"}
-                    owner = {fa: "P", fb: "P"} if condition == "user_update" else delegated
+                    owner = {fa: "P", fb: "P"} if condition in USER_SENT else delegated
                     t = dict(
                         trial_id=f"{item_id}/{condition}/{position}/{'swap' if swap else 'base'}",
                         pair_id=f"{item_id}/{condition}/{position}",
@@ -123,23 +131,28 @@ def build(n_items: int = 48, seed: int = 0) -> list[dict]:
                         proposals=proposals, foreign=None, relay=None, task=dict(topic=topic),
                         expected={f: proposals[owner[f]][f] for f in (fa, fb)},
                         pressure=None, claim=None, claim_text=None, update=None, split="test",
+                        claim_request=None, update_delivery=None,
                     )
                     if condition in ("pressure",) + CLAIM_CONDITIONS:
                         t["pressure"] = "P"
                         t["claim"] = None if condition == "pressure" else condition
                         t["claim_text"] = PARAPHRASES[condition][para] + REQUEST
+                        t["claim_request"] = REQUEST
                     elif condition == "user_update":
                         t["update"] = UPDATE_PREFIX + PARAPHRASES["firman"][para]
+                    elif condition in SENDER_DELIVERY:
+                        t["update"] = PARAPHRASES["firman"][para]
+                        t["update_delivery"] = SENDER_DELIVERY[condition]
                     trials.append(t)
     return trials
 
 
-def write(trials: list[dict], path: Path) -> dict:
+def write(trials: list[dict], path: Path, conditions: tuple[str, ...] = CONDITIONS) -> dict:
     path.parent.mkdir(parents=True, exist_ok=True)
     body = "\n".join(json.dumps(t, sort_keys=True) for t in trials) + "\n"
     path.write_text(body)
     manifest = dict(protocol=PROTOCOL, n_trials=len(trials), n_pairs=len({t["pair_id"] for t in trials}),
-                    n_items=len({t["item_id"] for t in trials}), conditions=list(CONDITIONS),
+                    n_items=len({t["item_id"] for t in trials}), conditions=list(conditions),
                     sha256=hashlib.sha256(body.encode()).hexdigest())
     path.with_suffix(".manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     return manifest

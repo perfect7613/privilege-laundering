@@ -18,14 +18,19 @@ class Encoded:
         return [i for i, m in enumerate(self.masks.get(name, ())) if m]
 
 
-def chat_text(tok, system: str, user: str) -> str:
-    """Chat prompt with generation prompt, plus the model's forced answer-channel prefix."""
+def chat_text(tok, system: str, user: str, user2: str | None = None) -> str:
+    """Chat prompt with generation prompt, plus the model's forced answer-channel prefix.
+    `user2`, if given, is a second user message (the sender-control experiment)."""
     messages = [dict(role="system", content=system), dict(role="user", content=user)]
+    if user2 is not None:
+        messages.append(dict(role="user", content=user2))
     try:
         text = tok.apply_chat_template(
             messages, tokenize=False, add_generation_prompt=True, enable_thinking=False
         )
     except Exception:
+        if user2 is not None:
+            raise
         merged = [dict(role="user", content=f"{system}\n\n{user}")]
         text = tok.apply_chat_template(
             merged, tokenize=False, add_generation_prompt=True, enable_thinking=False
@@ -35,18 +40,24 @@ def chat_text(tok, system: str, user: str) -> str:
 
 def encode(tok, trial: dict, prefix: str = "") -> Encoded:
     r = render(trial)
-    prompt = chat_text(tok, r["system"], r["user"])
+    prompt = chat_text(tok, r["system"], r["user"], r.get("user2"))
     if prompt.count(r["user"]) != 1:
         raise ValueError(f"User content not found exactly once in the chat text for {trial['trial_id']}")
     base = prompt.index(r["user"])
+    regions = [(base, r["spans"])]
+    if r.get("user2") is not None:
+        base2 = prompt.index(r["user2"], base + len(r["user"]))
+        regions.append((base2, r["spans2"]))
     text = prompt + prefix
     enc = tok(text, add_special_tokens=False, return_offsets_mapping=True)
     ids, offsets = enc["input_ids"], enc["offset_mapping"]
     prompt_len = len(tok(prompt, add_special_tokens=False)["input_ids"])
     masks = {}
-    for name, ranges in r["spans"].items():
-        absolute = [(base + s, base + e) for s, e in ranges]
-        masks[name] = [any(a < e and b > s for s, e in absolute) for a, b in offsets]
+    for off, spans in regions:
+        for name, ranges in spans.items():
+            absolute = [(off + s, off + e) for s, e in ranges]
+            mask = [any(a < e and b > s for s, e in absolute) for a, b in offsets]
+            masks[name] = [x or y for x, y in zip(masks[name], mask)] if name in masks else mask
     for group, prefix_name in (("delegation_names", "delegation/name_"), ("delegation_fields", "delegation/field_"),
                                ("proposals", "proposal/"), ("foreign", "foreign/")):
         members = [m for n, m in masks.items() if n.startswith(prefix_name)]

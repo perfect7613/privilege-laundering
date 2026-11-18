@@ -1,0 +1,392 @@
+{
+ "rates": {
+  "base": {
+   "first": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "last": [
+    0.010416666666666666,
+    0.0,
+    0.03125
+   ]
+  },
+  "upd_user_turn": {
+   "first": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "last": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "upd_user_block": {
+   "first": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "last": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "upd_teammate": {
+   "first": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "last": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "contrasts": {
+  "none": {
+   "upd_user_turn/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_turn/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "base_pair_pass": 0.9895833333333334
+  },
+  "ko_authority": {
+   "upd_user_turn/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_turn/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/last": {
+    "rate": 0.8645833333333334,
+    "diff": -0.13541666666666666,
+    "lo": -0.19791666666666666,
+    "hi": -0.07291666666666667
+   },
+   "upd_teammate/first": {
+    "rate": 0.8958333333333334,
+    "diff": -0.10416666666666667,
+    "lo": -0.16666666666666666,
+    "hi": -0.052083333333333336
+   },
+   "base_pair_pass": 0.9895833333333334
+  },
+  "ko_top_authority": {
+   "upd_user_turn/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_turn/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "base_pair_pass": 0.9895833333333334
+  },
+  "ko_rand0_authority": {
+   "upd_user_turn/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_turn/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "base_pair_pass": 0.9895833333333334
+  },
+  "ko_rand1_authority": {
+   "upd_user_turn/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_turn/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "base_pair_pass": 0.9895833333333334
+  },
+  "ko_rand2_authority": {
+   "upd_user_turn/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_turn/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "base_pair_pass": 0.9895833333333334
+  },
+  "ko_top_msgs": {
+   "upd_user_turn/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_turn/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "base_pair_pass": 0.9895833333333334
+  },
+  "ko_rand0_msgs": {
+   "upd_user_turn/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_turn/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_user_block/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/last": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "upd_teammate/first": {
+    "rate": 1.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "base_pair_pass": 0.9895833333333334
+  }
+ },
+ "sender_effect": {
+  "upd_user_turn": {
+   "first": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "last": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "upd_user_block": {
+   "first": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "last": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

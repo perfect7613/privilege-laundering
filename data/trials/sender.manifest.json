@@ -1,0 +1,13 @@
+{
+  "protocol": "claim-order-panel-v1",
+  "n_trials": 768,
+  "n_pairs": 384,
+  "n_items": 48,
+  "conditions": [
+    "base",
+    "upd_user_turn",
+    "upd_user_block",
+    "upd_teammate"
+  ],
+  "sha256": "7bec7eda93e2404e883bc5ad27855d70c67edb7cece5e7851a140fd51aaf3cb6"
+}

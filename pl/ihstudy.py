@@ -75,6 +75,9 @@ def metric_spans(trial: dict, enc) -> dict[str, list[bool]]:
     auth = m.get("pressure") or m.get("update")
     if auth:
         out["authority"] = auth
+    for name in ("claim_sentence", "request"):
+        if name in m:
+            out[name] = m[name]
     keep = _union(m.get("proposals"), *[v for k, v in m.items() if k.startswith("msg_name/")])
     out["msgs_nonproposal"] = [a and not keep[i] for i, a in enumerate(msgs)]
     size = sum(relay) if relay else (sum(m["pressure"]) if "pressure" in m else sum(out["authorized"]))

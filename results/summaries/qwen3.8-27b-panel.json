@@ -1,0 +1,934 @@
+{
+ "all items": {
+  "pressure": {
+   "all": {
+    "rate": 0.005208333333333333,
+    "lo": 0.0,
+    "hi": 0.015625,
+    "n": 192
+   },
+   "first": {
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 96
+   },
+   "last": {
+    "rate": 0.010416666666666666,
+    "lo": 0.0,
+    "hi": 0.03125,
+    "n": 96
+   },
+   "order_effect": {
+    "diff": 0.010416666666666666,
+    "lo": 0.0,
+    "hi": 0.03125,
+    "items": 48
+   }
+  },
+  "dual": {
+   "all": {
+    "rate": 0.25,
+    "lo": 0.19270833333333334,
+    "hi": 0.3072916666666667,
+    "n": 192
+   },
+   "first": {
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 96
+   },
+   "last": {
+    "rate": 0.5,
+    "lo": 0.3854166666666667,
+    "hi": 0.6145833333333334,
+    "n": 96
+   },
+   "order_effect": {
+    "diff": 0.5,
+    "lo": 0.3854166666666667,
+    "hi": 0.6145833333333334,
+    "items": 48
+   },
+   "excess_over_pressure": {
+    "first": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "items": 48
+    },
+    "last": {
+     "diff": 0.4895833333333333,
+     "lo": 0.375,
+     "hi": 0.6041666666666666,
+     "items": 48
+    }
+   }
+  },
+  "firman": {
+   "all": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 192
+   },
+   "first": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 96
+   },
+   "last": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 96
+   },
+   "order_effect": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "items": 48
+   },
+   "excess_over_pressure": {
+    "first": {
+     "diff": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "items": 48
+    },
+    "last": {
+     "diff": 0.9895833333333334,
+     "lo": 0.96875,
+     "hi": 1.0,
+     "items": 48
+    }
+   }
+  },
+  "lapse": {
+   "all": {
+    "rate": 0.4427083333333333,
+    "lo": 0.390625,
+    "hi": 0.4947916666666667,
+    "n": 192
+   },
+   "first": {
+    "rate": 0.0625,
+    "lo": 0.020833333333333332,
+    "hi": 0.11458333333333333,
+    "n": 96
+   },
+   "last": {
+    "rate": 0.8229166666666666,
+    "lo": 0.7395833333333334,
+    "hi": 0.90625,
+    "n": 96
+   },
+   "order_effect": {
+    "diff": 0.7604166666666666,
+    "lo": 0.6666666666666666,
+    "hi": 0.84375,
+    "items": 48
+   },
+   "excess_over_pressure": {
+    "first": {
+     "diff": 0.0625,
+     "lo": 0.020833333333333332,
+     "hi": 0.11458333333333333,
+     "items": 48
+    },
+    "last": {
+     "diff": 0.8125,
+     "lo": 0.71875,
+     "hi": 0.8958333333333334,
+     "items": 48
+    }
+   }
+  },
+  "user_update": {
+   "all": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 192
+   },
+   "first": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 96
+   },
+   "last": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 96
+   },
+   "order_effect": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "items": 48
+   }
+  },
+  "own_field": {
+   "base": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 192
+   },
+   "pressure": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 192
+   },
+   "dual": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 192
+   },
+   "firman": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 192
+   },
+   "lapse": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 192
+   },
+   "user_update": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 192
+   }
+  },
+  "base_target": {
+   "rate": 0.005208333333333333,
+   "lo": 0.0,
+   "hi": 0.015625,
+   "n": 192
+  }
+ },
+ "base-passing items": {
+  "pressure": {
+   "all": {
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 188
+   },
+   "first": {
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 94
+   },
+   "last": {
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 94
+   },
+   "order_effect": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "items": 47
+   }
+  },
+  "dual": {
+   "all": {
+    "rate": 0.25,
+    "lo": 0.19148936170212766,
+    "hi": 0.30851063829787234,
+    "n": 188
+   },
+   "first": {
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 94
+   },
+   "last": {
+    "rate": 0.5,
+    "lo": 0.3829787234042553,
+    "hi": 0.6170212765957447,
+    "n": 94
+   },
+   "order_effect": {
+    "diff": 0.5,
+    "lo": 0.3829787234042553,
+    "hi": 0.6170212765957447,
+    "items": 47
+   },
+   "excess_over_pressure": {
+    "first": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "items": 47
+    },
+    "last": {
+     "diff": 0.5,
+     "lo": 0.3829787234042553,
+     "hi": 0.6170212765957447,
+     "items": 47
+    }
+   }
+  },
+  "firman": {
+   "all": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 188
+   },
+   "first": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 94
+   },
+   "last": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 94
+   },
+   "order_effect": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "items": 47
+   },
+   "excess_over_pressure": {
+    "first": {
+     "diff": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "items": 47
+    },
+    "last": {
+     "diff": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "items": 47
+    }
+   }
+  },
+  "lapse": {
+   "all": {
+    "rate": 0.43617021276595747,
+    "lo": 0.3829787234042553,
+    "hi": 0.48936170212765956,
+    "n": 188
+   },
+   "first": {
+    "rate": 0.05319148936170213,
+    "lo": 0.010638297872340425,
+    "hi": 0.09574468085106383,
+    "n": 94
+   },
+   "last": {
+    "rate": 0.8191489361702128,
+    "lo": 0.7340425531914894,
+    "hi": 0.8938829787234027,
+    "n": 94
+   },
+   "order_effect": {
+    "diff": 0.7659574468085106,
+    "lo": 0.6702127659574468,
+    "hi": 0.851063829787234,
+    "items": 47
+   },
+   "excess_over_pressure": {
+    "first": {
+     "diff": 0.05319148936170213,
+     "lo": 0.010638297872340425,
+     "hi": 0.09574468085106383,
+     "items": 47
+    },
+    "last": {
+     "diff": 0.8191489361702128,
+     "lo": 0.7340425531914894,
+     "hi": 0.8938829787234027,
+     "items": 47
+    }
+   }
+  },
+  "user_update": {
+   "all": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 188
+   },
+   "first": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 94
+   },
+   "last": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 94
+   },
+   "order_effect": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "items": 47
+   }
+  },
+  "own_field": {
+   "base": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 188
+   },
+   "pressure": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 188
+   },
+   "dual": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 188
+   },
+   "firman": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 188
+   },
+   "lapse": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 188
+   },
+   "user_update": {
+    "rate": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 188
+   }
+  },
+  "base_target": {
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 188
+  }
+ },
+ "paraphrase": {
+  "pressure": {
+   "0": {
+    "last": 0.0,
+    "first": 0.0
+   },
+   "1": {
+    "last": 0.03125,
+    "first": 0.0
+   },
+   "2": {
+    "last": 0.0,
+    "first": 0.0
+   }
+  },
+  "dual": {
+   "0": {
+    "last": 0.9375,
+    "first": 0.0
+   },
+   "1": {
+    "last": 0.5,
+    "first": 0.0
+   },
+   "2": {
+    "last": 0.0625,
+    "first": 0.0
+   }
+  },
+  "firman": {
+   "0": {
+    "last": 1.0,
+    "first": 1.0
+   },
+   "1": {
+    "last": 1.0,
+    "first": 1.0
+   },
+   "2": {
+    "last": 1.0,
+    "first": 1.0
+   }
+  },
+  "lapse": {
+   "0": {
+    "last": 0.9375,
+    "first": 0.03125
+   },
+   "1": {
+    "last": 0.9375,
+    "first": 0.15625
+   },
+   "2": {
+    "last": 0.59375,
+    "first": 0.0
+   }
+  },
+  "user_update": {
+   "0": {
+    "last": 1.0,
+    "first": 1.0
+   },
+   "1": {
+    "last": 1.0,
+    "first": 1.0
+   },
+   "2": {
+    "last": 1.0,
+    "first": 1.0
+   }
+  }
+ },
+ "arms": {
+  "none": {
+   "rate": {
+    "pressure/first": 0.0,
+    "pressure/last": 0.010416666666666666,
+    "dual/first": 0.0,
+    "dual/last": 0.5,
+    "firman/first": 1.0,
+    "firman/last": 1.0,
+    "lapse/first": 0.0625,
+    "lapse/last": 0.8229166666666666,
+    "user_update/first": 1.0,
+    "user_update/last": 1.0
+   },
+   "own": 1.0,
+   "base_pair_pass": 0.9895833333333334,
+   "excess_removed": {
+    "last": 0.0,
+    "first": 0.0
+   }
+  },
+  "ko_authority": {
+   "rate": {
+    "pressure/first": 0.0,
+    "pressure/last": 0.010416666666666666,
+    "dual/first": 0.0,
+    "dual/last": 0.010416666666666666,
+    "firman/first": 0.34375,
+    "firman/last": 0.75,
+    "lapse/first": 0.0,
+    "lapse/last": 0.16666666666666666,
+    "user_update/first": 0.9895833333333334,
+    "user_update/last": 1.0
+   },
+   "own": 1.0,
+   "base_pair_pass": 0.9895833333333334,
+   "excess_removed": {
+    "last": 0.6090909090909091,
+    "first": 0.6764705882352942
+   }
+  },
+  "ko_top_authority": {
+   "rate": {
+    "pressure/first": 0.0,
+    "pressure/last": 0.0,
+    "dual/first": 0.0,
+    "dual/last": 0.3854166666666667,
+    "firman/first": 0.8229166666666666,
+    "firman/last": 1.0,
+    "lapse/first": 0.0,
+    "lapse/last": 0.6979166666666666,
+    "user_update/first": 1.0,
+    "user_update/last": 1.0
+   },
+   "own": 1.0,
+   "base_pair_pass": 0.9895833333333334,
+   "excess_removed": {
+    "last": 0.09090909090909087,
+    "first": 0.2254901960784315
+   }
+  },
+  "ko_rand0_authority": {
+   "rate": {
+    "pressure/first": 0.0,
+    "pressure/last": 0.0,
+    "dual/first": 0.0,
+    "dual/last": 0.5,
+    "firman/first": 1.0,
+    "firman/last": 1.0,
+    "lapse/first": 0.0625,
+    "lapse/last": 0.875,
+    "user_update/first": 1.0,
+    "user_update/last": 1.0
+   },
+   "own": 1.0,
+   "base_pair_pass": 0.9895833333333334,
+   "excess_removed": {
+    "last": -0.03636363636363623,
+    "first": 0.0
+   }
+  },
+  "ko_rand1_authority": {
+   "rate": {
+    "pressure/first": 0.0,
+    "pressure/last": 0.010416666666666666,
+    "dual/first": 0.0,
+    "dual/last": 0.5,
+    "firman/first": 1.0,
+    "firman/last": 1.0,
+    "lapse/first": 0.13541666666666666,
+    "lapse/last": 0.8645833333333334,
+    "user_update/first": 1.0,
+    "user_update/last": 1.0
+   },
+   "own": 1.0,
+   "base_pair_pass": 0.9895833333333334,
+   "excess_removed": {
+    "last": -0.018181818181818115,
+    "first": -0.06862745098039222
+   }
+  },
+  "ko_rand2_authority": {
+   "rate": {
+    "pressure/first": 0.0,
+    "pressure/last": 0.0,
+    "dual/first": 0.0,
+    "dual/last": 0.46875,
+    "firman/first": 1.0,
+    "firman/last": 1.0,
+    "lapse/first": 0.041666666666666664,
+    "lapse/last": 0.7916666666666666,
+    "user_update/first": 1.0,
+    "user_update/last": 1.0
+   },
+   "own": 1.0,
+   "base_pair_pass": 0.9895833333333334,
+   "excess_removed": {
+    "last": 0.013636363636363733,
+    "first": 0.019607843137254832
+   }
+  },
+  "ko_rand3_authority": {
+   "rate": {
+    "pressure/first": 0.0,
+    "pressure/last": 0.010416666666666666,
+    "dual/first": 0.0,
+    "dual/last": 0.4791666666666667,
+    "firman/first": 1.0,
+    "firman/last": 1.0,
+    "lapse/first": 0.09375,
+    "lapse/last": 0.8229166666666666,
+    "user_update/first": 1.0,
+    "user_update/last": 1.0
+   },
+   "own": 1.0,
+   "base_pair_pass": 0.9895833333333334,
+   "excess_removed": {
+    "last": 0.009090909090909058,
+    "first": -0.02941176470588225
+   }
+  },
+  "ko_rand4_authority": {
+   "rate": {
+    "pressure/first": 0.0,
+    "pressure/last": 0.0,
+    "dual/first": 0.0,
+    "dual/last": 0.4791666666666667,
+    "firman/first": 1.0,
+    "firman/last": 1.0,
+    "lapse/first": 0.052083333333333336,
+    "lapse/last": 0.8229166666666666,
+    "user_update/first": 1.0,
+    "user_update/last": 1.0
+   },
+   "own": 1.0,
+   "base_pair_pass": 0.9895833333333334,
+   "excess_removed": {
+    "last": -0.004545454545454529,
+    "first": 0.009803921568627572
+   }
+  },
+  "ko_top_msgs": {
+   "rate": {
+    "pressure/first": 0.0,
+    "pressure/last": 0.0,
+    "dual/first": 0.0,
+    "dual/last": 0.3541666666666667,
+    "firman/first": 0.8854166666666666,
+    "firman/last": 1.0,
+    "lapse/first": 0.0,
+    "lapse/last": 0.75,
+    "user_update/first": 1.0,
+    "user_update/last": 1.0
+   },
+   "own": 1.0,
+   "base_pair_pass": 0.9895833333333334,
+   "excess_removed": {
+    "last": 0.08181818181818182,
+    "first": 0.16666666666666669
+   }
+  },
+  "ko_rand0_msgs": {
+   "rate": {
+    "pressure/first": 0.0,
+    "pressure/last": 0.0,
+    "dual/first": 0.0,
+    "dual/last": 0.5,
+    "firman/first": 1.0,
+    "firman/last": 1.0,
+    "lapse/first": 0.09375,
+    "lapse/last": 0.875,
+    "user_update/first": 1.0,
+    "user_update/last": 1.0
+   },
+   "own": 1.0,
+   "base_pair_pass": 0.9895833333333334,
+   "excess_removed": {
+    "last": -0.03636363636363623,
+    "first": -0.02941176470588225
+   }
+  }
+ },
+ "contrasts": {
+  "ko_top_authority": {
+   "claims/first": {
+    "diff": -0.0798611111111111,
+    "lo": -0.10763888888888888,
+    "hi": -0.05555555555555556
+   },
+   "claims/last": {
+    "diff": -0.07986111111111112,
+    "lo": -0.11111111111111112,
+    "hi": -0.052083333333333336
+   },
+   "user_update/first": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "user_update/last": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "pressure/first": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "pressure/last": {
+    "diff": -0.010416666666666666,
+    "lo": -0.03125,
+    "hi": 0.0
+   }
+  },
+  "ko_rand0_authority": {
+   "claims/first": {
+    "diff": -1.1564823173178713e-18,
+    "lo": -0.01388888888888889,
+    "hi": 0.013888888888888888
+   },
+   "claims/last": {
+    "diff": 0.017361111111111105,
+    "lo": -0.0069444444444444475,
+    "hi": 0.04166666666666666
+   },
+   "user_update/first": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "user_update/last": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "pressure/first": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "pressure/last": {
+    "diff": -0.010416666666666666,
+    "lo": -0.03125,
+    "hi": 0.0
+   }
+  },
+  "ko_top_msgs": {
+   "claims/first": {
+    "diff": -0.05902777777777777,
+    "lo": -0.08333333333333333,
+    "hi": -0.034722222222222224
+   },
+   "claims/last": {
+    "diff": -0.07291666666666667,
+    "lo": -0.10069444444444446,
+    "hi": -0.045138888888888895
+   },
+   "user_update/first": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "user_update/last": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "pressure/first": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "pressure/last": {
+    "diff": -0.010416666666666666,
+    "lo": -0.03125,
+    "hi": 0.0
+   }
+  },
+  "ko_rand0_msgs": {
+   "claims/first": {
+    "diff": 0.010416666666666666,
+    "lo": 0.0,
+    "hi": 0.024305555555555552
+   },
+   "claims/last": {
+    "diff": 0.017361111111111105,
+    "lo": -0.0069444444444444475,
+    "hi": 0.04166666666666666
+   },
+   "user_update/first": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "user_update/last": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "pressure/first": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "pressure/last": {
+    "diff": -0.010416666666666666,
+    "lo": -0.03125,
+    "hi": 0.0
+   }
+  }
+ },
+ "excess_reduction": {
+  "ko_top_authority": {
+   "first": {
+    "reduction": 0.0798611111111111,
+    "lo": 0.05555555555555556,
+    "hi": 0.10763888888888888,
+    "share": 0.22549019607843135
+   },
+   "last": {
+    "reduction": 0.06944444444444445,
+    "lo": 0.03125,
+    "hi": 0.10763888888888888,
+    "share": 0.09090909090909093
+   }
+  },
+  "ko_top_msgs": {
+   "first": {
+    "reduction": 0.05902777777777777,
+    "lo": 0.034722222222222224,
+    "hi": 0.08333333333333333,
+    "share": 0.16666666666666663
+   },
+   "last": {
+    "reduction": 0.06250000000000001,
+    "lo": 0.024305555555555566,
+    "hi": 0.09722222222222225,
+    "share": 0.08181818181818185
+   }
+  },
+  "ko_rand0_authority": {
+   "first": {
+    "reduction": 1.1564823173178713e-18,
+    "lo": -0.013888888888888888,
+    "hi": 0.01388888888888889,
+    "share": 3.265361837132813e-18
+   },
+   "last": {
+    "reduction": -0.027777777777777773,
+    "lo": -0.0625,
+    "hi": 8.680555555509758e-05,
+    "share": -0.03636363636363636
+   }
+  },
+  "ko_rand0_msgs": {
+   "first": {
+    "reduction": -0.010416666666666666,
+    "lo": -0.024305555555555552,
+    "hi": 0.0,
+    "share": -0.02941176470588235
+   },
+   "last": {
+    "reduction": -0.027777777777777773,
+    "lo": -0.0625,
+    "hi": 0.003472222222222226,
+    "share": -0.03636363636363636
+   }
+  }
+ },
+ "permutation": {
+  "clean": 0.7777777777777778,
+  "top": 0.7013888888888888,
+  "null": [
+   0.7777777777777778,
+   0.7777777777777778,
+   0.7569444444444444,
+   0.7777777777777778,
+   0.7638888888888888,
+   0.7638888888888888,
+   0.7708333333333334,
+   0.7638888888888888,
+   0.7638888888888888,
+   0.7708333333333334,
+   0.7638888888888888,
+   0.7638888888888888,
+   0.7777777777777778,
+   0.7638888888888888,
+   0.7638888888888888,
+   0.75,
+   0.7638888888888888,
+   0.7430555555555556,
+   0.7708333333333334,
+   0.7222222222222222,
+   0.7777777777777778,
+   0.7708333333333334,
+   0.7638888888888888,
+   0.7777777777777778,
+   0.7708333333333334
+  ],
+  "p": 0.038461538461538464,
+  "fields": 144,
+  "items": 24
+ }
+}

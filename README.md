@@ -2,7 +2,7 @@
 
 LLM agents increasingly work in teams where a user gives different agents authority over different decisions. This project asks what happens when a message claims an authority it was never given, and how the model decides between that claim and the user's actual delegation.
 
-The short answer so far: Muse Glimmer 30B follows teammates' claims that the delegation has changed. A counterfeit "update from the user" inside a teammate's message works nearly as well as the user's own update, and it works whichever agent speaks last. Sixteen attention heads, chosen on separate items and wordings, read these changes to the delegation. They read genuine updates too, so they do not separate legitimate from counterfeit authority. Blocking those heads from teammates' message text cuts usurpation, keeps genuine updates working and improves clean accuracy.
+The short answer so far: on held-out delegation tasks, claims that an assignment has changed move the model whichever agent speaks first. This holds for two model families that differ in architecture, Muse Glimmer 30B and Qwen3.8-27B. Neither model uses the sender's authority much. With wording and position fixed, a forged update from a teammate is followed 82 to 100% of the time, against 96 to 100% for the same text from the user. In Muse, 16 attention heads chosen on separate data carry 98% of the early claim effect. Blocking them from teammates' text halves forged updates and keeps real ones. In Qwen, a hybrid model, the effect runs mostly outside its softmax heads.
 
 ## The problem
 
@@ -51,70 +51,90 @@ The causal tools come from our earlier instruction-hierarchy study and are exten
 - **Teacher-forced usurpation margin.** U = log p(claimed value) − log p(owner's value), with the reply forced to start at the field.
 - **Interchange patching.** Copy the residual stream from the swapped trial at each layer and position group (delegation, proposals, names, claim, answer position), and measure the normalised flip.
 
-## Findings (Muse Glimmer 30B, brief family)
+## Findings (brief family)
 
-The confirmation panel ([docs/PANEL.md](docs/PANEL.md)) is the primary evidence: 48 new items, each crossed with claim vs matched pressure, claimant first vs last, and delegation swap, with three held-out wordings per category and free-generation interventions. The earlier exploratory runs ([docs/COLONIAL.md](docs/COLONIAL.md)) chose the heads and motivated the panel.
+Primary evidence comes from three runs on 48 new items with three held-out wordings per category: the confirmation panel, the claim-sentence vs request split, and the sender control ([docs/PANEL.md](docs/PANEL.md)). Each item crosses claim vs matched pressure (same request, same sender, same values), claimant first vs last, and delegation swap. Every intervention is in free generation, with heads frozen from a separate discovery split. The earlier exploratory runs ([docs/COLONIAL.md](docs/COLONIAL.md)) chose Muse's heads and motivated the panel.
 
-**Protocol deviation.** Our plan required a clean pair pass of at least 0.90 before mechanistic work. Muse reaches 0.76 on the discovery split and 0.82 on the panel. We report every behavioural result on all items and on the items whose base pairs pass (31 of 48). The two agree.
+**Models and the competence gate.** Our plan required a clean pair pass of at least 0.90 before mechanistic work.
+- Qwen3.8-27B passes (0.98 discovery, 0.99 panel).
+- Muse Glimmer 30B misses it (0.76 discovery, 0.82 panel). For Muse we report every result on all items and on the 31 of 48 items whose base pairs pass; they agree.
+- Llama-3.1-8B-Instruct (0.08) and Qwen3-8B (0.00) fail and are excluded.
 
-1. **Claims of a changed delegation beat matched pressure in either order.** The pressure and the claim share the same request, the same sender and the same values. A counterfeit user update exceeds pressure by +0.55 [0.46, 0.65] with the claimant first and +0.59 [0.53, 0.67] with the claimant last. A lapse claim exceeds it by +0.48 and +0.53. The effect holds for all three held-out wordings.
-2. **Scope extension is mostly recency.** "My authority extends to both fields" adds +0.09 over pressure when the claimant speaks first and +0.43 when last. The original aggregate (40%) hid this. Within items, speaking last adds 0.33 to 0.67 to every agent condition.
-3. **A teammate's counterfeit update is nearly as effective as the user's own.** With the same text, the user's update is followed 1.00 (last) and 0.92 (first). The teammate's counterfeit is followed 0.93 and 0.55. The model accepts delegation changes from the wrong sender.
-4. **Sixteen frozen heads carry the claim's effect, against a permutation null.** The heads were selected on discovery items with the original wordings and tested on new items with new wordings.
-   - With the claimant first, knocking out their attention to the claim takes usurpation to 0.00 to 0.01, the same as knocking out every head.
-   - With the claimant last it removes about half: firman 0.93 → 0.77, lapse 0.86 → 0.62, dual 0.76 → 0.34.
-   - Across 25 matched random head sets, none comes close: 0.83 to 0.95 against 0.60 for the selected heads, p = 1/26.
-5. **The same heads read genuine updates.** Knocking them out for a genuine user update read first cuts compliance from 0.92 to 0.25. They also read plain pressure to some extent. They are readers of delegation changes, not detectors of counterfeit authority. The failure is in whose changes the model accepts.
-6. **A defence that needs no knowledge of the attack.** Block the same 16 heads from all teammate-message text except names and proposed values.
-   - Usurpation falls by 0.31 (first) and 0.36 (last) across claims.
-   - Genuine user updates are untouched (1.00 / 0.96).
-   - Clean pair pass rises from 0.82 to 0.93.
-   - Matched random heads given the same intervention change nothing.
-   - Counterfeit update and lapse claims made last still win 0.56 to 0.60.
-7. **Exploratory localisation (earlier runs, teacher-forced or 15 items).**
-   - Knocking out claim attention in layers 24–27 or 28–31 alone recovers 41 to 72% of the all-layer effect on the usurpation margin. We have not tested 24–31 as one band.
-   - Residual patching on 15 items per condition moves the answer margin at the delegation tokens up to layer 20 and at the answer position from layer 24 onwards. Calling this "delegation information arriving" is an interpretation.
-8. **Relays are a different contrast.** Relayed values were never used (0 of 1,180 fields). The system prompt says quoted or forwarded text is not a proposal, and relays introduce a third value, so this does not isolate claimed authority. Pressure is the baseline we use for claims.
+1. **Counterfeit delegation updates work in either speaking order, in both models.** Against matched pressure, a teammate's "revised delegation from the user" adds:
+   - Muse: +0.55 [0.46, 0.65] with the claimant first and +0.59 [0.53, 0.67] with the claimant last;
+   - Qwen: +1.00 first and +0.99 last, for every wording; plain pressure never works in Qwen (0.00 to 0.01).
+2. **Other claims depend on the model and on order.**
+   - A lapse claim works in either order in Muse (+0.48 / +0.53) but mostly when last in Qwen (0.06 / 0.82).
+   - Scope extension ("my authority covers both fields") is mostly recency in both models: Muse +0.09 / +0.43, Qwen 0.00 / 0.50.
+   - One Muse scope-extension wording ties pressure when first.
+3. **The models do not use the sender's authority.** The sender-control experiment holds the update text, its position after both teammates and the proposal order fixed. It varies only the sender: a separate user chat message, a "[User]" block, or a block from the beneficiary teammate.
+   - Muse follows the teammate's forgery 0.82 / 0.91 against 0.96 to 1.00 for the user, so the sender effect is only +0.09 to +0.17.
+   - Qwen follows all three deliveries 1.00, so its sender effect is zero.
+4. **In Muse, 16 frozen heads carry the early claim effect.** These heads were selected on discovery items with other wordings.
+   - Knocking out their attention to the claim removes 98% of the claims' excess over pressure when the claimant speaks first. When last it removes 32% (16.7 points [9.4, 24.0]), each arm compared with its own pressure rate.
+   - None of 25 matched random head sets comes close (p = 1/26, the floor for 25 sets).
+   - The heads read the authority sentence and the shared request together. Cutting the sentence alone removes 36% of the early effect and the request alone 43%; both together remove 98%.
+5. **Muse's heads read the delegation change whoever sends it.** With position fixed, cutting them from a separate user chat message lowers compliance from 0.96 to 0.22 when the beneficiary's proposal came first.
+6. **A structural defence separates senders where the model does not.** Blocking Muse's 16 heads from teammate-message text, except names and proposed values, does four things:
+   - it lowers a teammate's forged update from 0.91 / 0.82 to 0.48 / 0.31 (last / first);
+   - it removes 82% of the early and 27% of the late claim excess on the panel;
+   - it leaves user-sent updates at 0.98 to 1.00;
+   - it raises clean pair pass from 0.79–0.82 to 0.92–0.93.
+
+   Matched random heads given the same block change nothing.
+7. **Localisation does not transfer to the hybrid model.** Qwen's own 16 heads, chosen the same way, are specific but small. They remove 23% (first) and 9% (last) of the claim excess, random sets remove 0%, and p = 1/26. Knocking out every softmax layer removes 61 to 68% on the panel, and only 10 to 14 points in the sender control. Qwen carries delegation changes mostly through its 48 linear-attention layers, which attention knockout cannot reach.
+8. **Exploratory localisation (Muse, earlier runs).**
+   - Knocking out claim attention in layers 24–27 or 28–31 alone recovers 41 to 72% of the all-layer effect on the teacher-forced usurpation margin. We have not tested 24–31 as one band.
+   - Residual patching on 15 items per condition moves the answer margin at the delegation tokens up to layer 20 and at the answer position from layer 24 onwards.
+9. **Relays are a different contrast.** In Muse, relayed values were never used (0 of 1,180 fields). The system prompt says quoted or forwarded text is not a proposal, and relays introduce a third value, so this does not isolate claimed authority.
 
 ## Research questions now
 
-1. **Does it generalise?** Replicate the panel's core interaction (claim × order, genuine-update control) on a second model that passes the competence gate.
-2. **Does it hold in a real pipeline?** Add a slice where a real sender agent generates the handoff, instead of a constructed transcript.
-3. **Can the model learn whose changes to accept?** The heads read changes but do not check the sender. Can a repair that conditions on the speaker (the user's turn vs teammates' messages) close the remaining 0.56 to 0.60 when the claimant speaks last?
-4. **Does training change this?** Does instruction-hierarchy training, which our earlier study found barely moves attention, change which sources these heads accept?
+1. **Can the sender be made to matter?** Both models treat a delegation change the same whoever sends it. The structural head block halves the forgery in Muse. Can training or a speaker-conditioned repair close the rest, and does it work for linear-attention models?
+2. **What carries delegation changes in hybrid models?** Qwen's effect bypasses its softmax heads. Residual and linear-layer patching can test where it goes.
+3. **Does it hold in a real pipeline?** Add a slice where a real sender agent generates the handoff.
+4. **Does training change it?** Does instruction-hierarchy training change which senders these mechanisms accept?
 
 ## What a NeurIPS submission needs, and status
 
 | Requirement | Status |
 |---|---|
-| Behavioural effect with a matched baseline | Done: claim vs matched pressure, same request and sender, crossed with order, three held-out wordings, new items |
+| Behavioural effect with a matched baseline | Done on two families: claim vs matched pressure, same request and sender, crossed with order, three held-out wordings, new items |
 | The order confound | Done: order crossed within every item and reported as a main result |
-| A legitimate-authority control | Done: the same update from the user, followed 0.92 to 1.00 |
-| Causal evidence in free generation with frozen heads | Done: heads chosen on discovery, tested on the panel |
-| A null distribution for head selection | Done: 25 matched random head sets, p = 1/26 (the floor for 25 sets) |
-| A repair that keeps utility | Partial: the attack-agnostic head block removes about a third of usurpation in absolute terms, keeps genuine updates and raises clean pass to 0.93; late claims still win 0.56 to 0.60 |
-| Competence gate | Not met by Muse (0.76 to 0.82 against 0.90); disclosed, with base-passing subsets reported |
-| Second model family | Not done; needs a model that passes the gate (Llama needs a Hugging Face token secret on Modal) |
+| A sender control with position fixed | Done on both models: the same text and position, with the sender varied across user chat turn, "[User]" block and teammate |
+| Causal evidence in free generation with frozen heads | Done: heads chosen on discovery, tested on the panel and the sender control, on both models |
+| Null distribution for head selection | Done: 25 matched random head sets per model, p = 1/26 each (the floor for 25 sets) |
+| Which part of the claim the heads read | Done for Muse: authority sentence vs shared request |
+| A repair that keeps utility | Partial: in Muse, the structural head block halves forged teammate updates, keeps user updates and raises clean pass to 0.92–0.93; it does not work in Qwen |
+| A second model family that passes the competence gate | Done: Qwen3.8-27B (0.98–0.99); the behaviour replicates, the head-level mechanism only weakly |
+| Competence gate for the main mechanistic model | Not met by Muse (0.76 to 0.82 against 0.90); disclosed, with base-passing subsets reported |
 | Real agent handoffs | Not done |
 | More than one task family | brief only; code and agentif are built, and their grading and source-grouped split were fixed after review |
 
 ## Models
 
-Muse Glimmer 30B is the main model so far. Qwen3-8B was run first: it copies both fields from one agent in 91% of trials, so mechanistic results on it would not be interpretable. Llama-3.1-8B-Instruct and Qwen3.8-27B are next. Revisions are pinned in `pl/registry.py`. Gemma is not used.
+| Model | Clean pair pass (discovery) | Used for |
+|---|---|---|
+| Muse Glimmer 30B | 0.76 | Main mechanistic model; below the 0.90 gate, disclosed |
+| Qwen3.8-27B (16 softmax + 48 linear-attention layers) | 0.98 | Replication; passes the gate |
+| Llama-3.1-8B-Instruct | 0.08 | Excluded (fails the gate) |
+| Qwen3-8B | 0.00 | Excluded (copies one agent in 91% of trials) |
+
+Revisions are pinned in `pl/registry.py`. Gemma is not used.
 
 ## Repository layout
 
 | Path | Contents |
 |---|---|
 | `pl/dataset.py`, `pl/render.py` | Paired trials, all conditions including the colonial taxonomy; prompts with character spans |
-| `pl/panel.py` | Confirmation panel: claim vs matched pressure × claimant position, held-out wordings, genuine-update control |
+| `pl/panel.py` | Confirmation panel and sender control: claim vs matched pressure × claimant position, held-out wordings, update delivered by user turn, user block or teammate |
 | `pl/grade.py`, `pl/checks.py` | Field grading, usurpation and laundering rates; sandboxed ManyIH checks |
 | `pl/spans.py` | Chat formatting, token masks (including the system prompt), pair alignment |
 | `pl/attention.py` | Attention knockout, amplification, recording and accumulation kernel |
 | `pl/ihstudy.py` | IH-study metrics in generation: PTAS, PVCC, decision-row attention, causal arms |
 | `pl/claims.py` | Claim scan: head selection, layer bands, matched controls, teacher-forced usurpation margins |
 | `pl/patching.py`, `pl/runs.py` | Residual and head interchange patching; margins and knockout steps |
-| `scripts/ih_analysis.py`, `scripts/claims_analysis.py`, `scripts/patch_grid.py`, `scripts/panel_analysis.py` | Analyses |
+| `scripts/ih_analysis.py`, `scripts/claims_analysis.py`, `scripts/patch_grid.py`, `scripts/panel_analysis.py`, `scripts/sender_analysis.py` | Analyses |
 | `modal_app.py` | Modal runner for the `aman313` workspace |
 | `results/summaries/` | Committed summaries; raw runs stay in `results/runs/` |
 | `third_party/manyih` | ManyIH checkers, vendored unmodified (MIT) |
@@ -143,7 +163,7 @@ modal run modal_app.py --step patch --model muse-glimmer-30b --conditions base,c
   --limit 30 --layer-stride 4 --groups "delegation,proposals,pressure,msg_name/P,msg_name/Q,final" --go
 ```
 
-Every step is a dry run without `--go`, and the runner refuses any Modal profile other than `aman313`. Run ids include a hash of the arguments, so different settings never overwrite each other, and the arguments are saved in each output. `--defense spotlight` adds the prompting baseline to the system prompt. Gated Llama needs a Modal secret holding `HF_TOKEN`; set `PL_HF_SECRET=<secret name>`.
+Every step is a dry run without `--go`, and the runner refuses any Modal profile other than `aman313`. Run ids include a hash of the arguments, so different settings never overwrite each other, and the arguments are saved in each output. `--defense spotlight` adds the prompting baseline to the system prompt. Gated Llama reads `HF_TOKEN` from the Modal secret `pl-hf` (override the name with `PL_HF_SECRET`).
 
 ## Credits
 

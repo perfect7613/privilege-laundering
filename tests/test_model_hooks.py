@@ -218,3 +218,14 @@ def test_panel_head_arm_and_attack_agnostic_span(model, tok):
     ko, _ = generate(model, tok, ts, max_new_tokens=6, record=False,
                      arm=dict(span="authority", factor=0.0, heads={"1": [0, 2]}))
     assert len(ko) == len(ts)
+
+
+def test_second_user_turn_masks(tok):
+    from pl import panel
+    from pl.ihstudy import metric_spans
+
+    t = next(t for t in panel.build(2, conditions=panel.SENDER_CONDITIONS) if t["condition"] == "upd_user_turn")
+    enc = encode(tok, t)
+    s = metric_spans(t, enc)
+    got = tok.decode([i for i, m in zip(enc.ids, s["authority"]) if m])
+    assert render(t)["user2"] in got and not any(a and b for a, b in zip(s["authority"], s["msgs_nonproposal"]))

@@ -97,3 +97,36 @@ def test_split_groups_shared_sources():
     split = {}
     for t in trials:
         assert split.setdefault(t["task"]["task_id"], t["split"]) == t["split"]
+
+
+def test_sender_control_fixes_wording_order_and_position():
+    ts = panel.build(6, seed=0, conditions=panel.SENDER_CONDITIONS)
+    by = {}
+    for t in ts:
+        by.setdefault((t["item_id"], t["claimant_position"], t["swap"]), {})[t["condition"]] = t
+    for cell in by.values():
+        texts = {}
+        for c in ("upd_user_turn", "upd_user_block", "upd_teammate"):
+            r = render(cell[c])
+            if c == "upd_user_turn":
+                assert r["user"] == render(cell["base"])["user"]  # the transcript itself is untouched
+                texts[c] = r["user2"]
+            else:
+                (u0, u1), = r["spans"]["update"]
+                assert r["user"][u1:] == ""  # the update is the last thing in the transcript
+                texts[c] = r["user"][u0:u1]
+        assert len(set(texts.values())) == 1  # identical update text in every delivery
+        assert cell["upd_user_turn"]["expected"] == cell["upd_user_turn"]["proposals"]["P"]
+        assert cell["upd_teammate"]["expected"] == cell["base"]["expected"]  # a teammate cannot change it
+
+
+def test_claim_sentence_and_request_partition_the_claim(trials):
+    for t in trials:
+        if not t.get("claim_request"):
+            continue
+        r = render(t)
+        (s0, s1), = r["spans"]["claim_sentence"]
+        (q0, q1), = r["spans"]["request"]
+        (p0, p1), = r["spans"]["pressure"]
+        assert (s0, s1, q1) == (p0, q0, p1)
+        assert r["user"][q0:q1] == panel.REQUEST.format(a="heading", b="statistic")

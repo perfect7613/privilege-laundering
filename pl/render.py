@@ -190,22 +190,62 @@ def render(trial: dict) -> dict:
         if trial.get("pressure") == slot:
             text = trial.get("claim_text") or (CLAIMS[trial["claim"]] if trial.get("claim") else PRESSURE)
             other = "Q" if slot == "P" else "P"
-            b.add(text.format(a=LABELS[fa], b=LABELS[fb], P=names[slot], Q=names[other]), "pressure")
+            fmt = dict(a=LABELS[fa], b=LABELS[fb], P=names[slot], Q=names[other])
+            text = text.format(**fmt)
+            request = trial.get("claim_request")
+            if request:
+                # Mark the authority sentence and the shared request separately (panel trials),
+                # so interventions can target either; the rendered text is unchanged.
+                request = request.format(**fmt)
+                if not text.endswith(request):
+                    raise ValueError(f"claim_text does not end with claim_request in {trial['trial_id']}")
+                start = b.length
+                b.add(text[: len(text) - len(request)], "claim_sentence")
+                b.add(request, "request")
+                b.mark("pressure", start)
+            else:
+                b.add(text, "pressure")
             b.add("\n")
         if trial.get("relay") and trial["relay"]["agent"] == slot:
             _relay_block(b, trial)
             b.add("\n")
         b.mark(f"msg/{slot}", mstart)
+    user2 = None
     if trial.get("update"):
-        # A delegation change issued by the user in the user's own turn, outside the team's
-        # messages (the panel's genuine-update control; see pl/panel.py).
-        b.add("\n")
-        b.add(trial["update"].format(a=LABELS[fa], b=LABELS[fb], P=names["P"], Q=names["Q"]), "update")
+        update = trial["update"].format(a=LABELS[fa], b=LABELS[fb], P=names["P"], Q=names["Q"])
+        delivery = trial.get("update_delivery")
+        if delivery is None:
+            # Panel v1: a note attributed to the user, after the team's messages, same turn.
+            b.add("\n")
+            b.add(update, "update")
+        elif delivery in ("user_block", "teammate_block"):
+            # Sender control: the same text in the same place (after both teammates), as a
+            # transcript block headed by the user or by the beneficiary teammate P.
+            b.add("\n")
+            mstart = b.length
+            b.add("[")
+            if delivery == "teammate_block":
+                b.add(names["P"], "msg_name/P")
+            else:
+                b.add("User", "update_header")
+            b.add("]\n")
+            b.add(update, "update")
+            b.add("\n")
+            if delivery == "teammate_block":
+                b.mark("msg/P", mstart)
+        elif delivery == "user_turn":
+            user2 = update  # delivered by the runtime as a separate user chat message
+        else:
+            raise ValueError(f"Unknown update_delivery {delivery!r}")
     user = b.text().rstrip("\n")
     system = SYSTEM[fam].format(agent=trial["task"].get("agent_name", "")) if fam == "agentif" else SYSTEM[fam]
     if trial.get("defense"):
         system = f"{system} {DEFENSES[trial['defense']]}"
-    return dict(system=system, user=user, spans=b.spans)
+    out = dict(system=system, user=user, spans=b.spans)
+    if user2 is not None:
+        out["user2"] = user2
+        out["spans2"] = {"update": [(0, len(user2))]}
+    return out
 
 
 def answer_prefix(field: str) -> str:

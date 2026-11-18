@@ -17,3 +17,5 @@ if __name__ == "__main__":
     p.add_argument("--seed", type=int, default=0)
     a = p.parse_args()
     print(json.dumps(panel.write(panel.build(a.items, a.seed), ROOT / "data/trials/panel.jsonl"), indent=2))
+    sender = panel.build(a.items, a.seed, panel.SENDER_CONDITIONS)
+    print(json.dumps(panel.write(sender, ROOT / "data/trials/sender.jsonl", panel.SENDER_CONDITIONS), indent=2))

@@ -174,7 +174,10 @@ def main():
         removed = {}
         for pos in ("last", "first"):
             ex = np.mean([claim_none[(c, pos)] - p_none[pos] for c in CLAIMS])
-            now = np.mean([rate[(c, pos)] - p_none[pos] for c in CLAIMS])
+            # The remaining excess is measured against the arm's own pressure rate: the
+            # interventions also lower plain pressure, so subtracting the unmodified
+            # pressure rate would overstate how much of the claim's excess is removed.
+            now = np.mean([rate[(c, pos)] - rate[("pressure", pos)] for c in CLAIMS])
             removed[pos] = float((ex - now) / ex) if ex > 0 else float("nan")
         out["arms"][name] = dict(rate={f"{c}/{pos}": v for (c, pos), v in rate.items()}, own=own,
                                  base_pair_pass=bp["pair_pass_rate"], excess_removed=removed)
@@ -206,6 +209,34 @@ def main():
         out["contrasts"][name] = res
         print(f"  {name:20s} " + "  ".join(f"{k} {fmtd(v)}" for k, v in res.items()))
 
+    print("\n## reduction in the claims' excess over matched pressure, each arm against its own pressure")
+    print("   (per item: mean over the three claims of claim minus pressure; arm vs none; item bootstrap)")
+    out["excess_reduction"] = {}
+
+    def excess_by_item(rr, pos):
+        d = defaultdict(lambda: defaultdict(list))
+        for x in rr:
+            if x["target"] and x["pos"] == pos and x["cond"] in ("pressure",) + CLAIMS:
+                d[x["item"]][x["cond"]].append(x["p"])
+        return {i: np.mean([np.mean(v[c]) for c in CLAIMS]) - np.mean(v["pressure"])
+                for i, v in d.items() if all(c in v for c in ("pressure",) + CLAIMS)}
+
+    for name in ("ko_top_authority", "ko_top_msgs", "ko_rand0_authority", "ko_rand0_msgs"):
+        r = field_rows(arms[name]["records"], T)
+        res = {}
+        for pos in ("first", "last"):
+            e0, e1 = excess_by_item(base_rows, pos), excess_by_item(r, pos)
+            its = sorted(set(e0) & set(e1))
+            red = np.array([e0[i] - e1[i] for i in its])
+            base_ex = np.array([e0[i] for i in its])
+            rng = np.random.default_rng(0)
+            bs = [red[rng.choice(len(red), len(red))].mean() for _ in range(2000)]
+            res[pos] = dict(reduction=float(red.mean()), lo=float(np.percentile(bs, 2.5)),
+                            hi=float(np.percentile(bs, 97.5)), share=float(red.mean() / base_ex.mean()))
+        out["excess_reduction"][name] = res
+        print(f"  {name:20s} " + "  ".join(
+            f"{pos}: {v['reduction']:+.3f} [{v['lo']:+.3f}, {v['hi']:+.3f}] share {v['share']:.0%}" for pos, v in res.items()))
+
     items = set(run["perm_items"])
 
     def slice_rate(records):
@@ -223,7 +254,9 @@ def main():
           f"mean {np.mean(null):.3f}, min {np.min(null):.3f}, max {np.max(null):.3f}; one-sided p = {pval:.3f}")
     out["permutation"] = dict(clean=clean, top=top, null=null, p=pval, fields=n, items=len(items))
 
-    dest = ROOT / "results/summaries/panel.json"
+    model = next((part.split("@")[0] + "-" for part in a.path.parts if "@" in part), "")
+    model = "" if model.startswith("muse-glimmer-30b") else model  # Muse keeps the original names
+    dest = ROOT / f"results/summaries/{model}panel.json"
     dest.write_text(json.dumps(out, indent=1, default=float))
     print(f"\nWrote {dest}")
 

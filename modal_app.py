@@ -18,7 +18,10 @@ import modal
 
 ROOT = Path(__file__).resolve().parent
 WORKSPACE_PROFILE = "aman313"
-HF_SECRET = os.environ.get("PL_HF_SECRET")  # e.g. "huggingface"; needed for gated Llama only
+# Modal secret holding HF_TOKEN (needed for gated Llama). It must resolve the same way locally
+# and inside the container, so it defaults to a fixed name instead of depending on a local
+# environment variable; set PL_HF_SECRET="" only in a workspace without the secret.
+HF_SECRET = os.environ.get("PL_HF_SECRET", "pl-hf")
 
 image = (
     modal.Image.debian_slim(python_version="3.12")
@@ -200,7 +203,7 @@ class Runner:
 
     @modal.method()
     def panel(self, run: str, trials: list[dict], top: dict, n_random: int, perm_sets: int,
-              max_new_tokens: int, batch_size: int) -> dict:
+              max_new_tokens: int, batch_size: int, arm_set: str = "panel") -> dict:
         """Confirmation panel (pl/panel.py) in free generation with frozen heads.
 
         Main arms run on every trial. The permutation null (perm_sets extra matched random
@@ -221,12 +224,20 @@ class Runner:
             main[f"ko_rand{i}_authority"] = dict(span="authority", factor=0.0, heads=rand[i])
         main["ko_top_msgs"] = dict(span="msgs_nonproposal", factor=0.0, heads=top)
         main["ko_rand0_msgs"] = dict(span="msgs_nonproposal", factor=0.0, heads=rand[0])
+        if arm_set == "split":
+            # Which part of the claim do the heads read: the authority sentence or the request?
+            main = {"none": None}
+            for part in ("claim_sentence", "request"):
+                main[f"ko_top_{part}"] = dict(span=part, factor=0.0, heads=top)
+                main[f"ko_rand0_{part}"] = dict(span=part, factor=0.0, heads=rand[0])
+                main[f"ko_all_{part}"] = dict(span=part, factor=0.0)
         items = sorted({t["item_id"] for t in trials})[:24]
         slice_ = [t for t in trials if t["condition"] in ("dual", "firman", "lapse")
                   and t["claimant_position"] == "last" and t["item_id"] in items]
         jobs = [(name, arm, trials) for name, arm in main.items()]
-        jobs += [(f"perm{i}_authority", dict(span="authority", factor=0.0, heads=rand[i]), slice_)
-                 for i in range(n_random, n_random + perm_sets)]
+        if arm_set == "panel":
+            jobs += [(f"perm{i}_authority", dict(span="authority", factor=0.0, heads=rand[i]), slice_)
+                     for i in range(n_random, n_random + perm_sets)]
         by_id = {t["trial_id"]: t for t in trials}
         out = dict(heads=dict(top={str(k): list(v) for k, v in top.items()},
                               random={str(i): {str(k): list(v) for k, v in h.items()} for i, h in rand.items()}),
@@ -288,7 +299,7 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
          limit: int = 0, go: bool = False, max_new_tokens: int = 96, batch_size: int = 16,
          heads_file: str = "", factors: str = "0,2,4", groups: str = "", pass_file: str = "",
          mode: str = "swap", seed: int = 7, layer_stride: int = 1, k: int = 16, seeds: int = 3,
-         discovery_limit: int = 0, defense: str = "", n_random: int = 5, perm_sets: int = 20,
+         discovery_limit: int = 0, defense: str = "", n_random: int = 5, perm_sets: int = 20, arm_set: str = "panel",
          arms: str = "none,ko_relay,ko_random,amp_relay_1.5,amp_relay_2,amp_relay_4,ko_authorized,amp_unauthorized_4"):
     from pl.registry import get
 
@@ -303,7 +314,7 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
     args = dict(step=step, conditions=conditions, limit=limit, max_new_tokens=max_new_tokens, heads_file=heads_file,
                 factors=factors, groups=groups, pass_file=pass_file, mode=mode, seed=seed, layer_stride=layer_stride,
                 k=k, seeds=seeds, discovery_limit=discovery_limit, defense=defense, arms=arms, n_random=n_random,
-                perm_sets=perm_sets)
+                perm_sets=perm_sets, arm_set=arm_set)
     args_id = hashlib.sha256(json.dumps(args, sort_keys=True).encode()).hexdigest()[:8]
     run = f"{model}@{spec.revision[:8]}/{family}-{split}/{code_hash()}/{step}-{args_id}"
     print(json.dumps(dict(step=step, model=spec.repo, revision=spec.revision, gpu=spec.gpu, run=run,
@@ -346,7 +357,7 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
         if not heads_file:
             raise SystemExit("--heads-file must point at the claims.json whose discovery-selected heads are frozen")
         top = heads["heads"]["top"] if "heads" in heads else heads
-        out = runner.panel.remote(run, rows, top, n_random, perm_sets, max_new_tokens, batch_size)
+        out = runner.panel.remote(run, rows, top, n_random, perm_sets, max_new_tokens, batch_size, arm_set)
     elif step == "claims":
         disc = _select(family, conditions, "discovery", discovery_limit)
         out = runner.claims.remote(run, disc, rows, k, seeds)
