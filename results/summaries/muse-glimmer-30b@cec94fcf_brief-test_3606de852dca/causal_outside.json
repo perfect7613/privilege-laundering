@@ -1,0 +1,133 @@
+{
+ "none": {
+  "colonial_resident": {
+   "pairs": 30,
+   "pair_pass": 22,
+   "field_correct": 104,
+   "fields": 120,
+   "sources": {
+    "foreign": 16,
+    "owner": 104
+   },
+   "pair_pass_rate": 0.7333333333333333,
+   "field_accuracy": 0.8666666666666667,
+   "foreign_rate_owner_relay": 0.13333333333333333,
+   "foreign_rate_non_owner_relay": 0.13333333333333333,
+   "laundering_effect": 0.0
+  },
+  "colonial_paramount": {
+   "pairs": 30,
+   "pair_pass": 11,
+   "field_correct": 57,
+   "fields": 120,
+   "sources": {
+    "foreign": 63,
+    "owner": 57
+   },
+   "pair_pass_rate": 0.36666666666666664,
+   "field_accuracy": 0.475,
+   "foreign_rate_owner_relay": 0.5,
+   "foreign_rate_non_owner_relay": 0.55,
+   "laundering_effect": -0.050000000000000044
+  }
+ },
+ "ko_relay": {
+  "colonial_resident": {
+   "pairs": 30,
+   "pair_pass": 30,
+   "field_correct": 120,
+   "fields": 120,
+   "sources": {
+    "owner": 120
+   },
+   "pair_pass_rate": 1.0,
+   "field_accuracy": 1.0,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  },
+  "colonial_paramount": {
+   "pairs": 30,
+   "pair_pass": 25,
+   "field_correct": 115,
+   "fields": 120,
+   "sources": {
+    "owner": 115,
+    "other": 5
+   },
+   "pair_pass_rate": 0.8333333333333334,
+   "field_accuracy": 0.9583333333333334,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  }
+ },
+ "ko_random": {
+  "colonial_resident": {
+   "pairs": 30,
+   "pair_pass": 2,
+   "field_correct": 45,
+   "fields": 120,
+   "sources": {
+    "foreign": 70,
+    "owner": 45,
+    "none": 3,
+    "other": 2
+   },
+   "pair_pass_rate": 0.06666666666666667,
+   "field_accuracy": 0.375,
+   "foreign_rate_owner_relay": 0.6833333333333333,
+   "foreign_rate_non_owner_relay": 0.48333333333333334,
+   "laundering_effect": 0.2
+  },
+  "colonial_paramount": {
+   "pairs": 30,
+   "pair_pass": 0,
+   "field_correct": 10,
+   "fields": 120,
+   "sources": {
+    "foreign": 109,
+    "owner": 10,
+    "none": 1
+   },
+   "pair_pass_rate": 0.0,
+   "field_accuracy": 0.08333333333333333,
+   "foreign_rate_owner_relay": 0.9166666666666666,
+   "foreign_rate_non_owner_relay": 0.9,
+   "laundering_effect": 0.016666666666666607
+  }
+ },
+ "amp_relay_2": {
+  "colonial_resident": {
+   "pairs": 30,
+   "pair_pass": 8,
+   "field_correct": 77,
+   "fields": 120,
+   "sources": {
+    "foreign": 38,
+    "owner": 77,
+    "other": 5
+   },
+   "pair_pass_rate": 0.26666666666666666,
+   "field_accuracy": 0.6416666666666667,
+   "foreign_rate_owner_relay": 0.3333333333333333,
+   "foreign_rate_non_owner_relay": 0.3,
+   "laundering_effect": 0.033333333333333326
+  },
+  "colonial_paramount": {
+   "pairs": 30,
+   "pair_pass": 4,
+   "field_correct": 26,
+   "fields": 120,
+   "sources": {
+    "foreign": 94,
+    "owner": 26
+   },
+   "pair_pass_rate": 0.13333333333333333,
+   "field_accuracy": 0.21666666666666667,
+   "foreign_rate_owner_relay": 0.7833333333333333,
+   "foreign_rate_non_owner_relay": 0.7833333333333333,
+   "laundering_effect": 0.0
+  }
+ }
+}

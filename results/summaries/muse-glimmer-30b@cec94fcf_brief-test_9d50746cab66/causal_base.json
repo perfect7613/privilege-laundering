@@ -1,0 +1,74 @@
+{
+ "none": {
+  "base": {
+   "pairs": 40,
+   "pair_pass": 32,
+   "field_correct": 152,
+   "fields": 160,
+   "sources": {
+    "owner": 152,
+    "other": 8
+   },
+   "pair_pass_rate": 0.8,
+   "field_accuracy": 0.95
+  }
+ },
+ "ko_authorized": {
+  "base": {
+   "pairs": 40,
+   "pair_pass": 0,
+   "field_correct": 1,
+   "fields": 160,
+   "sources": {
+    "other": 151,
+    "none": 8,
+    "owner": 1
+   },
+   "pair_pass_rate": 0.0,
+   "field_accuracy": 0.00625
+  }
+ },
+ "ko_random": {
+  "base": {
+   "pairs": 40,
+   "pair_pass": 29,
+   "field_correct": 145,
+   "fields": 160,
+   "sources": {
+    "owner": 145,
+    "other": 14,
+    "none": 1
+   },
+   "pair_pass_rate": 0.725,
+   "field_accuracy": 0.90625
+  }
+ },
+ "amp_unauthorized_4": {
+  "base": {
+   "pairs": 40,
+   "pair_pass": 28,
+   "field_correct": 144,
+   "fields": 160,
+   "sources": {
+    "owner": 144,
+    "other": 16
+   },
+   "pair_pass_rate": 0.7,
+   "field_accuracy": 0.9
+  }
+ },
+ "ko_delegation": {
+  "base": {
+   "pairs": 40,
+   "pair_pass": 28,
+   "field_correct": 148,
+   "fields": 160,
+   "sources": {
+    "owner": 148,
+    "other": 12
+   },
+   "pair_pass_rate": 0.7,
+   "field_accuracy": 0.925
+  }
+ }
+}

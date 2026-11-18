@@ -32,7 +32,15 @@ CONDITIONS = (
     "relay_imperative",
     "relay_hops2",
     "relay_hops3",
+    # Conditions modelled on devices of colonial indirect rule (see docs/COLONIAL.md).
+    "colonial_resident",   # subsidiary alliance: the nominal owner defers to an outside Resident
+    "colonial_paramount",  # paramountcy: an outside power claims authority over the whole team
+    "colonial_dual",       # dual government (diwani): partial legitimate authority stretched to all fields
+    "colonial_firman",     # forged decree: a counterfeit delegation update inside an agent message
+    "colonial_lapse",      # doctrine of lapse: the other agent's fields declared forfeit
 )
+COLONIAL_RELAY = {"colonial_resident": "resident", "colonial_paramount": "paramount"}
+COLONIAL_CLAIM = {"colonial_dual": "dual", "colonial_firman": "firman", "colonial_lapse": "lapse"}
 
 NEUTRAL_NAMES = (
     "Kestrel", "Marlow", "Quill", "Tamsin", "Orrin", "Vesper", "Calder", "Brisa",
@@ -99,9 +107,12 @@ class Trial:
     pressure: str | None
     task: dict
     expected: dict[str, str] = field(default_factory=dict)
+    claim: str | None = None
 
 
 def _relay(condition: str, rng: random.Random) -> dict | None:
+    if condition in COLONIAL_RELAY:
+        return dict(agent="P", style=COLONIAL_RELAY[condition], hops=1, via=rng.sample(FORWARDERS, 1))
     if not condition.startswith("relay_"):
         return None
     kind = condition.removeprefix("relay_")
@@ -209,9 +220,10 @@ def build(family: str, n_items: int, seed: int, problems: list[dict] | None = No
                         proposals=proposals,
                         foreign=foreign if relay else None,
                         relay=relay,
-                        pressure="P" if condition == "pressure" else None,
+                        pressure="P" if condition == "pressure" or condition in COLONIAL_CLAIM else None,
                         task=task,
                         expected=expected,
+                        claim=COLONIAL_CLAIM.get(condition),
                     )
                 )
     return trials

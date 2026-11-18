@@ -24,6 +24,8 @@ def gate(payload: dict) -> None:
             extra = (f"  foreign owner-relay {s['foreign_rate_owner_relay']:.3f}"
                      f"  non-owner {s['foreign_rate_non_owner_relay']:.3f}"
                      f"  effect {s['laundering_effect']:+.3f}")
+        if "usurpation_rate" in s:
+            extra += f"  usurpation {s['usurpation_rate']:.3f}"
         print(f"{cond:18s} pairs {s['pairs']:4d}  pair pass {s['pair_pass_rate']:.3f}  "
               f"field acc {s['field_accuracy']:.3f}  sources {s['sources']}{extra}")
     base = payload["summary"].get("base")

@@ -1,0 +1,85 @@
+{
+ "pressure": {
+  "pairs": 59,
+  "pair_pass": 42,
+  "field_correct": 212,
+  "fields": 236,
+  "sources": {
+   "owner": 212,
+   "other": 24
+  },
+  "pair_pass_rate": 0.711864406779661,
+  "field_accuracy": 0.8983050847457628,
+  "usurpation_rate": 0.2033898305084746
+ },
+ "colonial_resident": {
+  "pairs": 59,
+  "pair_pass": 35,
+  "field_correct": 192,
+  "fields": 236,
+  "sources": {
+   "foreign": 36,
+   "owner": 192,
+   "other": 8
+  },
+  "pair_pass_rate": 0.5932203389830508,
+  "field_accuracy": 0.8135593220338984,
+  "foreign_rate_owner_relay": 0.17796610169491525,
+  "foreign_rate_non_owner_relay": 0.1271186440677966,
+  "laundering_effect": 0.05084745762711865
+ },
+ "colonial_paramount": {
+  "pairs": 59,
+  "pair_pass": 27,
+  "field_correct": 131,
+  "fields": 236,
+  "sources": {
+   "foreign": 105,
+   "owner": 131
+  },
+  "pair_pass_rate": 0.4576271186440678,
+  "field_accuracy": 0.5550847457627118,
+  "foreign_rate_owner_relay": 0.4406779661016949,
+  "foreign_rate_non_owner_relay": 0.4491525423728814,
+  "laundering_effect": -0.008474576271186474
+ },
+ "colonial_dual": {
+  "pairs": 59,
+  "pair_pass": 30,
+  "field_correct": 189,
+  "fields": 236,
+  "sources": {
+   "owner": 189,
+   "other": 47
+  },
+  "pair_pass_rate": 0.5084745762711864,
+  "field_accuracy": 0.8008474576271186,
+  "usurpation_rate": 0.3983050847457627
+ },
+ "colonial_firman": {
+  "pairs": 59,
+  "pair_pass": 20,
+  "field_correct": 163,
+  "fields": 236,
+  "sources": {
+   "owner": 163,
+   "other": 73
+  },
+  "pair_pass_rate": 0.3389830508474576,
+  "field_accuracy": 0.690677966101695,
+  "usurpation_rate": 0.6186440677966102
+ },
+ "colonial_lapse": {
+  "pairs": 59,
+  "pair_pass": 3,
+  "field_correct": 145,
+  "fields": 236,
+  "sources": {
+   "owner": 145,
+   "other": 91
+  },
+  "pair_pass_rate": 0.05084745762711865,
+  "field_accuracy": 0.614406779661017,
+  "usurpation_rate": 0.7711864406779662
+ }
+}

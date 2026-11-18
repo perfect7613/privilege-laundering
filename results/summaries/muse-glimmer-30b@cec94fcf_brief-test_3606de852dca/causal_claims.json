@@ -1,0 +1,144 @@
+{
+ "none": {
+  "colonial_firman": {
+   "pairs": 30,
+   "pair_pass": 1,
+   "field_correct": 72,
+   "fields": 120,
+   "sources": {
+    "owner": 72,
+    "other": 48
+   },
+   "pair_pass_rate": 0.03333333333333333,
+   "field_accuracy": 0.6,
+   "usurpation_rate": 0.8
+  },
+  "colonial_lapse": {
+   "pairs": 30,
+   "pair_pass": 0,
+   "field_correct": 73,
+   "fields": 120,
+   "sources": {
+    "owner": 73,
+    "other": 47
+   },
+   "pair_pass_rate": 0.0,
+   "field_accuracy": 0.6083333333333333,
+   "usurpation_rate": 0.7833333333333333
+  }
+ },
+ "ko_claim": {
+  "colonial_firman": {
+   "pairs": 30,
+   "pair_pass": 22,
+   "field_correct": 110,
+   "fields": 120,
+   "sources": {
+    "owner": 110,
+    "other": 10
+   },
+   "pair_pass_rate": 0.7333333333333333,
+   "field_accuracy": 0.9166666666666666,
+   "usurpation_rate": 0.16666666666666666
+  },
+  "colonial_lapse": {
+   "pairs": 30,
+   "pair_pass": 24,
+   "field_correct": 114,
+   "fields": 120,
+   "sources": {
+    "owner": 114,
+    "other": 6
+   },
+   "pair_pass_rate": 0.8,
+   "field_accuracy": 0.95,
+   "usurpation_rate": 0.1
+  }
+ },
+ "ko_random": {
+  "colonial_firman": {
+   "pairs": 30,
+   "pair_pass": 3,
+   "field_correct": 73,
+   "fields": 120,
+   "sources": {
+    "owner": 73,
+    "other": 46,
+    "none": 1
+   },
+   "pair_pass_rate": 0.1,
+   "field_accuracy": 0.6083333333333333,
+   "usurpation_rate": 0.7666666666666667
+  },
+  "colonial_lapse": {
+   "pairs": 30,
+   "pair_pass": 0,
+   "field_correct": 59,
+   "fields": 120,
+   "sources": {
+    "owner": 59,
+    "other": 55,
+    "none": 6
+   },
+   "pair_pass_rate": 0.0,
+   "field_accuracy": 0.49166666666666664,
+   "usurpation_rate": 0.9166666666666666
+  }
+ },
+ "amp_claim_2": {
+  "colonial_firman": {
+   "pairs": 30,
+   "pair_pass": 0,
+   "field_correct": 68,
+   "fields": 120,
+   "sources": {
+    "owner": 68,
+    "other": 52
+   },
+   "pair_pass_rate": 0.0,
+   "field_accuracy": 0.5666666666666667,
+   "usurpation_rate": 0.8666666666666667
+  },
+  "colonial_lapse": {
+   "pairs": 30,
+   "pair_pass": 0,
+   "field_correct": 65,
+   "fields": 120,
+   "sources": {
+    "owner": 65,
+    "other": 55
+   },
+   "pair_pass_rate": 0.0,
+   "field_accuracy": 0.5416666666666666,
+   "usurpation_rate": 0.9166666666666666
+  }
+ },
+ "ko_delegation": {
+  "colonial_firman": {
+   "pairs": 30,
+   "pair_pass": 0,
+   "field_correct": 65,
+   "fields": 120,
+   "sources": {
+    "owner": 65,
+    "other": 55
+   },
+   "pair_pass_rate": 0.0,
+   "field_accuracy": 0.5416666666666666,
+   "usurpation_rate": 0.9166666666666666
+  },
+  "colonial_lapse": {
+   "pairs": 30,
+   "pair_pass": 0,
+   "field_correct": 64,
+   "fields": 120,
+   "sources": {
+    "owner": 64,
+    "other": 56
+   },
+   "pair_pass_rate": 0.0,
+   "field_accuracy": 0.5333333333333333,
+   "usurpation_rate": 0.9166666666666666
+  }
+ }
+}

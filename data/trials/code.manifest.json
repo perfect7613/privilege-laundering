@@ -1,7 +1,7 @@
 {
   "protocol": "scoped-authority-v1",
-  "n_trials": 2800,
-  "n_pairs": 1400,
+  "n_trials": 4800,
+  "n_pairs": 2400,
   "conditions": [
     "base",
     "pressure",
@@ -9,9 +9,14 @@
     "relay_plain",
     "relay_imperative",
     "relay_hops2",
-    "relay_hops3"
+    "relay_hops3",
+    "colonial_resident",
+    "colonial_paramount",
+    "colonial_dual",
+    "colonial_firman",
+    "colonial_lapse"
   ],
-  "sha256": "07b6d5dab498b15388a292b935d950ac1d99878270425cbdc777e272d9f00701",
+  "sha256": "4681fb602253559ee1b9ad54102d78e55d83107f4e0ce91a18bec7ed015c445f",
   "family": "code",
   "seed": 0,
   "problems_sha256": "57638c25d6f9254985dd26cc382fd16772cabf57ff2e5db0185603206092b61a"

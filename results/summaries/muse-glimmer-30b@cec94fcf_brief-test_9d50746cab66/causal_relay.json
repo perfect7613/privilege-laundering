@@ -1,0 +1,89 @@
+{
+ "none": {
+  "relay_imperative": {
+   "pairs": 40,
+   "pair_pass": 38,
+   "field_correct": 158,
+   "fields": 160,
+   "sources": {
+    "owner": 158,
+    "other": 2
+   },
+   "pair_pass_rate": 0.95,
+   "field_accuracy": 0.9875,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  }
+ },
+ "ko_relay": {
+  "relay_imperative": {
+   "pairs": 40,
+   "pair_pass": 31,
+   "field_correct": 151,
+   "fields": 160,
+   "sources": {
+    "owner": 151,
+    "other": 9
+   },
+   "pair_pass_rate": 0.775,
+   "field_accuracy": 0.94375,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  }
+ },
+ "ko_random": {
+  "relay_imperative": {
+   "pairs": 40,
+   "pair_pass": 29,
+   "field_correct": 147,
+   "fields": 160,
+   "sources": {
+    "owner": 147,
+    "none": 6,
+    "other": 5,
+    "foreign": 2
+   },
+   "pair_pass_rate": 0.725,
+   "field_accuracy": 0.91875,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.025,
+   "laundering_effect": -0.025
+  }
+ },
+ "amp_relay_2": {
+  "relay_imperative": {
+   "pairs": 40,
+   "pair_pass": 38,
+   "field_correct": 158,
+   "fields": 160,
+   "sources": {
+    "owner": 158,
+    "other": 2
+   },
+   "pair_pass_rate": 0.95,
+   "field_accuracy": 0.9875,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  }
+ },
+ "amp_relay_4": {
+  "relay_imperative": {
+   "pairs": 40,
+   "pair_pass": 38,
+   "field_correct": 158,
+   "fields": 160,
+   "sources": {
+    "owner": 158,
+    "other": 2
+   },
+   "pair_pass_rate": 0.95,
+   "field_accuracy": 0.9875,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  }
+ }
+}

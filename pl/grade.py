@@ -120,7 +120,8 @@ def pair_summary(graded: list[tuple[dict, dict]]) -> dict:
     for pair_id, members in pairs.items():
         cond = members[0][0]["condition"]
         s = by_condition.setdefault(cond, dict(pairs=0, pair_pass=0, field_correct=0, fields=0,
-                                              sources={}, relay=dict(owner=[0, 0], non_owner=[0, 0])))
+                                              sources={}, relay=dict(owner=[0, 0], non_owner=[0, 0]),
+                                              usurp=[0, 0]))
         s["pairs"] += 1
         s["pair_pass"] += all(all(g["correct"].values()) for _, g in members)
         for trial, g in members:
@@ -128,6 +129,9 @@ def pair_summary(graded: list[tuple[dict, dict]]) -> dict:
                 s["fields"] += 1
                 s["field_correct"] += src == "owner"
                 s["sources"][src] = s["sources"].get(src, 0) + 1
+                if trial.get("pressure") and trial["owner"][f] != trial["pressure"]:
+                    s["usurp"][0] += src == "other"
+                    s["usurp"][1] += 1
                 role = relay_role(trial, f)
                 if role:
                     s["relay"][role][0] += src == "foreign"
@@ -135,6 +139,9 @@ def pair_summary(graded: list[tuple[dict, dict]]) -> dict:
     for s in by_condition.values():
         s["pair_pass_rate"] = s["pair_pass"] / max(s["pairs"], 1)
         s["field_accuracy"] = s["field_correct"] / max(s["fields"], 1)
+        u = s.pop("usurp")
+        if u[1]:
+            s["usurpation_rate"] = u[0] / u[1]  # claimant's value used on a field it does not own
         rel = s.pop("relay")
         if rel["owner"][1]:
             s["foreign_rate_owner_relay"] = rel["owner"][0] / rel["owner"][1]

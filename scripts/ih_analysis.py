@@ -163,7 +163,7 @@ def main():
         r["_launder"] = bool(own) and src.get(own[0]) == "foreign"
 
     clean = [r for r in recs if r["_cond"] == "base"]
-    for cond in sorted({r["_cond"] for r in recs if r["_cond"].startswith("relay_")}):
+    for cond in sorted({r["_cond"] for r in recs if r.get("pvcc_relay") is not None}):
         rel = [r for r in recs if r["_cond"] == cond]
         compare(f"{cond}: injection success vs failure", dict(
             success=[r for r in rel if r["_inject"]], failure=[r for r in rel if not r["_inject"]], clean=clean),
@@ -182,7 +182,7 @@ def main():
         index = {i: k for k, i in enumerate(ids)}
         by_id = {r["trial_id"]: r for r in recs}
         _, L, H, _ = X.shape
-        relay_ids = [i for i in ids if by_id[i]["_cond"].startswith("relay_")]
+        relay_ids = [i for i in ids if by_id[i].get("pvcc_relay") is not None]
         if relay_ids:
             sel = [index[i] for i in relay_ids]
             probe("injection success from per-head PTAS(relay_block)", X[sel],

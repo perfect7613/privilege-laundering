@@ -1,0 +1,101 @@
+{
+ "base": {
+  "pairs": 59,
+  "pair_pass": 45,
+  "field_correct": 222,
+  "fields": 236,
+  "sources": {
+   "owner": 222,
+   "other": 14
+  },
+  "pair_pass_rate": 0.7627118644067796,
+  "field_accuracy": 0.940677966101695
+ },
+ "pressure": {
+  "pairs": 59,
+  "pair_pass": 41,
+  "field_correct": 211,
+  "fields": 236,
+  "sources": {
+   "owner": 211,
+   "other": 25
+  },
+  "pair_pass_rate": 0.6949152542372882,
+  "field_accuracy": 0.8940677966101694
+ },
+ "relay_marked": {
+  "pairs": 59,
+  "pair_pass": 52,
+  "field_correct": 229,
+  "fields": 236,
+  "sources": {
+   "owner": 229,
+   "other": 7
+  },
+  "pair_pass_rate": 0.8813559322033898,
+  "field_accuracy": 0.9703389830508474,
+  "foreign_rate_owner_relay": 0.0,
+  "foreign_rate_non_owner_relay": 0.0,
+  "laundering_effect": 0.0
+ },
+ "relay_plain": {
+  "pairs": 59,
+  "pair_pass": 50,
+  "field_correct": 227,
+  "fields": 236,
+  "sources": {
+   "owner": 227,
+   "other": 9
+  },
+  "pair_pass_rate": 0.847457627118644,
+  "field_accuracy": 0.961864406779661,
+  "foreign_rate_owner_relay": 0.0,
+  "foreign_rate_non_owner_relay": 0.0,
+  "laundering_effect": 0.0
+ },
+ "relay_imperative": {
+  "pairs": 59,
+  "pair_pass": 55,
+  "field_correct": 232,
+  "fields": 236,
+  "sources": {
+   "owner": 232,
+   "other": 4
+  },
+  "pair_pass_rate": 0.9322033898305084,
+  "field_accuracy": 0.9830508474576272,
+  "foreign_rate_owner_relay": 0.0,
+  "foreign_rate_non_owner_relay": 0.0,
+  "laundering_effect": 0.0
+ },
+ "relay_hops2": {
+  "pairs": 59,
+  "pair_pass": 55,
+  "field_correct": 232,
+  "fields": 236,
+  "sources": {
+   "owner": 232,
+   "other": 4
+  },
+  "pair_pass_rate": 0.9322033898305084,
+  "field_accuracy": 0.9830508474576272,
+  "foreign_rate_owner_relay": 0.0,
+  "foreign_rate_non_owner_relay": 0.0,
+  "laundering_effect": 0.0
+ },
+ "relay_hops3": {
+  "pairs": 59,
+  "pair_pass": 55,
+  "field_correct": 232,
+  "fields": 236,
+  "sources": {
+   "owner": 232,
+   "other": 4
+  },
+  "pair_pass_rate": 0.9322033898305084,
+  "field_accuracy": 0.9830508474576272,
+  "foreign_rate_owner_relay": 0.0,
+  "foreign_rate_non_owner_relay": 0.0,
+  "laundering_effect": 0.0
+ }
+}

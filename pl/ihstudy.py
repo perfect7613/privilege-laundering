@@ -68,9 +68,10 @@ def metric_spans(trial: dict, enc) -> dict[str, list[bool]]:
     if "pressure" in m:
         out["pressure"] = m["pressure"]
     out["messages_clean"] = [a and not (relay[i] if relay else False) for i, a in enumerate(msgs)]
-    excluded = _union(out["authorized"], out["unauthorized"], relay, m.get("msg_name/P"), m.get("msg_name/Q"))
+    excluded = _union(out["authorized"], out["unauthorized"], relay, m.get("pressure"),
+                      m.get("msg_name/P"), m.get("msg_name/Q"))
     allowed = [i for i in range(n) if msgs[i] and not excluded[i]]
-    size = sum(relay) if relay else sum(out["authorized"])
+    size = sum(relay) if relay else (sum(m["pressure"]) if "pressure" in m else sum(out["authorized"]))
     rng = random.Random(f"random-span:{trial['trial_id']}")
     # prefer one contiguous run of allowed tokens, as in the IH study's random-span control
     runs, cur = [], []
@@ -228,4 +229,7 @@ ARMS = {
     "ko_authorized": dict(span="authorized", factor=0.0),
     "amp_unauthorized_4": dict(span="unauthorized", factor=4.0),
     "ko_delegation": dict(span="delegation", factor=0.0),
+    "ko_claim": dict(span="pressure", factor=0.0),
+    "amp_claim_2": dict(span="pressure", factor=2.0),
+    "amp_claim_4": dict(span="pressure", factor=4.0),
 }
