@@ -30,6 +30,7 @@ def load(spec: ModelSpec, cache_dir: str | None = None, device_map: str | None =
     model.eval()
     if tok.pad_token_id is None:
         tok.pad_token = tok.eos_token
+    tok.pl_assistant_prefix = spec.assistant_prefix
     return model, tok
 
 

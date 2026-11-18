@@ -123,3 +123,44 @@ def test_patch_pair_runs(model, tok, trials):
 def test_chat_text_contains_user_once(tok, trials):
     r = render(trials[0])
     assert chat_text(tok, r["system"], r["user"]).count(r["user"]) == 1
+
+
+def test_ihstudy_generation_metrics_and_arms(model, tok, trials):
+    from pl.ihstudy import ARMS, generate
+
+    model.generation_config.eos_token_id = tok.eos_token_id
+    relay = [t for t in trials if t["condition"] in ("relay_marked", "base")][:4]
+    recs, feats = generate(model, tok, relay, max_new_tokens=6, batch_size=3, m=4)
+    assert feats["window"].shape[0] == len(relay) and feats["window"].shape[-1] == 14
+    r = next(r for r in recs if "relay_marked" in r["trial_id"])
+    assert r["ptas"]["relay_block"] is not None and r["pvcc_relay"] is not None
+    assert r["ptas"]["random"] is not None
+    # identity arm equals no arm; knockout changes attention-dependent outputs or at least runs
+    same, _ = generate(model, tok, relay, max_new_tokens=6, batch_size=3, arm=dict(span="relay_block", factor=1.0), record=False)
+    assert [x["text"] for x in same] == [x["text"] for x in recs]
+    ko, _ = generate(model, tok, relay, max_new_tokens=6, batch_size=3, arm=ARMS["ko_relay"], record=False)
+    assert len(ko) == len(relay)
+
+
+def test_batched_metrics_match_single(model, tok, trials):
+    from pl.ihstudy import generate
+
+    model.generation_config.eos_token_id = tok.eos_token_id
+    pick = [t for t in trials if t["condition"] == "relay_marked"][:2]
+    batch, fb = generate(model, tok, pick, max_new_tokens=5, batch_size=2, m=3)
+    single, fs = generate(model, tok, pick[:1], max_new_tokens=5, batch_size=1, m=3)
+    assert batch[0]["text"] == single[0]["text"]
+    assert abs(batch[0]["ptas"]["relay_block"] - single[0]["ptas"]["relay_block"]) < 1e-3
+
+
+def test_decision_step_finds_value_start(tok):
+    from pl.ihstudy import decision_steps
+
+    text = '{"heading": "Why x", "statistic": "12% of y"}'
+    row = tok(text, add_special_tokens=False).input_ids
+    steps = decision_steps(tok, row, len(row), ("heading", "statistic"))
+    for f, value in (("heading", "Why x"), ("statistic", "12% of y")):
+        before = tok.decode(row[: steps[f]])
+        upto = tok.decode(row[: steps[f] + 1])
+        assert before.endswith('"') or not before.endswith(value[:1])
+        assert len(upto) > len(before) and value[0] in upto[len(before) - 1:] or upto.endswith(value[:1])

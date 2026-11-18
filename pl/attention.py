@@ -50,6 +50,23 @@ class Recorder:
     out: dict[int, dict[str, torch.Tensor]] = field(default_factory=dict)  # layer -> name -> (B, H)
 
 
+@dataclass
+class Accumulator:
+    """Sum attention from response rows [q_from, q_from + m) onto named spans, per head.
+
+    Mirrors the IH study's PTAS collection (first m=32 response tokens). `out[layer]`
+    maps absolute query row -> (B, H, S) sums, so rows after a sequence ends can be
+    dropped afterwards. Span masks are in padded key coordinates.
+    """
+
+    span_names: list[str]
+    span_mat: torch.Tensor  # (B, S, K0) float
+    q_from: int
+    m: int = 32
+    out: dict[int, dict[int, torch.Tensor]] = field(default_factory=dict)
+
+
+_ACC: ContextVar[Accumulator | None] = ContextVar("pl_acc", default=None)
 _EDIT: ContextVar[Edit | None] = ContextVar("pl_edit", default=None)
 _RECORD: ContextVar[Recorder | None] = ContextVar("pl_record", default=None)
 _REGISTERED = False
@@ -114,11 +131,26 @@ def _record(weights: torch.Tensor, rec: Recorder, layer: int) -> None:
         store[name] = (picked * m[:, None, :]).sum(-1).cpu()
 
 
+def _accumulate(weights: torch.Tensor, acc: Accumulator, layer: int) -> None:
+    b, h, q, k = weights.shape
+    store = acc.out.setdefault(layer, {})
+    mat = acc.span_mat.to(weights.device)
+    if mat.shape[-1] < k:
+        mat = torch.nn.functional.pad(mat, (0, k - mat.shape[-1]))
+    mat = mat[..., :k]
+    for r in range(q):
+        pos = k - q + r
+        if acc.q_from <= pos < acc.q_from + acc.m:
+            row = weights[:, :, r, :].float()  # (B, H, K)
+            store[pos] = torch.einsum("bhk,bsk->bhs", row, mat.float())
+
+
 def forward(module: nn.Module, query, key, value, attention_mask, scaling, dropout=0.0, **kwargs):
     if kwargs.get("s_aux") is not None or kwargs.get("sinks") is not None:
         raise NotImplementedError("Attention sinks are not supported by the pl kernel")
-    k = _repeat_kv(key, module.num_key_value_groups)
-    v = _repeat_kv(value, module.num_key_value_groups)
+    groups = getattr(module, "num_key_value_groups", 1)
+    k = _repeat_kv(key, groups)
+    v = _repeat_kv(value, groups)
     weights = torch.matmul(query, k.transpose(2, 3)) * scaling
     softcap = kwargs.get("softcap")
     if softcap:
@@ -135,6 +167,9 @@ def forward(module: nn.Module, query, key, value, attention_mask, scaling, dropo
     rec = _RECORD.get()
     if rec is not None:
         _record(weights, rec, layer)
+    acc = _ACC.get()
+    if acc is not None and layer >= 0:
+        _accumulate(weights, acc, layer)
     out = torch.matmul(weights, v).transpose(1, 2).contiguous()
     return out, weights
 
@@ -167,3 +202,12 @@ def recording(rec: Recorder | None) -> Iterator[Recorder | None]:
         yield rec
     finally:
         _RECORD.reset(token)
+
+
+@contextmanager
+def accumulating(acc: Accumulator | None) -> Iterator[Accumulator | None]:
+    token = _ACC.set(acc)
+    try:
+        yield acc
+    finally:
+        _ACC.reset(token)

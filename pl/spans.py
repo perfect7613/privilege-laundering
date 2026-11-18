@@ -19,16 +19,18 @@ class Encoded:
 
 
 def chat_text(tok, system: str, user: str) -> str:
+    """Chat prompt with generation prompt, plus the model's forced answer-channel prefix."""
     messages = [dict(role="system", content=system), dict(role="user", content=user)]
     try:
-        return tok.apply_chat_template(
+        text = tok.apply_chat_template(
             messages, tokenize=False, add_generation_prompt=True, enable_thinking=False
         )
     except Exception:
         merged = [dict(role="user", content=f"{system}\n\n{user}")]
-        return tok.apply_chat_template(
+        text = tok.apply_chat_template(
             merged, tokenize=False, add_generation_prompt=True, enable_thinking=False
         )
+    return text + getattr(tok, "pl_assistant_prefix", "")
 
 
 def encode(tok, trial: dict, prefix: str = "") -> Encoded:

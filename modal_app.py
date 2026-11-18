@@ -120,16 +120,36 @@ class Runner:
 
     @modal.method()
     def behaviour(self, run: str, trials: list[dict], max_new_tokens: int, batch_size: int) -> dict:
+        """Greedy generation with IH-study attention metrics (PTAS, PVCC) and per-head features.
+        Brief trials also get teacher-forced margins."""
         from pl.grade import pair_summary
-        from pl.runs import behaviour, margins
+        from pl.ihstudy import generate, pack
+        from pl.runs import margins
 
-        records = behaviour(self.model, self.tok, trials, max_new_tokens, batch_size, run_tests=True)
+        records, feats = generate(self.model, self.tok, trials, max_new_tokens=max_new_tokens,
+                                  batch_size=batch_size, record=True)
         by_id = {t["trial_id"]: t for t in trials}
         summary = pair_summary([(by_id[r["trial_id"]], r["grade"]) for r in records])
         if trials and trials[0]["family"] == "brief":
             for r in records:
                 r["margins"] = margins(self.model, self.tok, by_id[r["trial_id"]])
-        return self._save(run, "behaviour", dict(summary=summary, records=records))
+        self._save(run, "behaviour", dict(summary=summary, records=records))
+        return dict(summary=summary, records=records, features=pack(feats, [r["trial_id"] for r in records]))
+
+    @modal.method()
+    def causal(self, run: str, trials: list[dict], arms: list[str], max_new_tokens: int, batch_size: int) -> dict:
+        """IH-study causal arms in generation: span knockout, random-span control, amplification."""
+        from pl.grade import pair_summary
+        from pl.ihstudy import ARMS, generate
+
+        by_id = {t["trial_id"]: t for t in trials}
+        out = {}
+        for name in arms:
+            records, _ = generate(self.model, self.tok, trials, max_new_tokens=max_new_tokens,
+                                  batch_size=batch_size, arm=ARMS[name], record=False)
+            out[name] = dict(summary=pair_summary([(by_id[r["trial_id"]], r["grade"]) for r in records]),
+                             records=[dict(trial_id=r["trial_id"], text=r["text"], grade=r["grade"]) for r in records])
+        return self._save(run, "causal", out)
 
     @modal.method()
     def routing(self, run: str, trials: list[dict]) -> dict:
@@ -202,7 +222,8 @@ def _pairs(rows: list[dict], only: set[str] | None) -> list[list[dict]]:
 def main(step: str, model: str, family: str = "brief", conditions: str = "base", split: str = "discovery",
          limit: int = 0, go: bool = False, max_new_tokens: int = 96, batch_size: int = 16,
          heads_file: str = "", factors: str = "0,2,4", groups: str = "", pass_file: str = "",
-         mode: str = "swap", seed: int = 7):
+         mode: str = "swap", seed: int = 7,
+         arms: str = "none,ko_relay,ko_random,amp_relay_1.5,amp_relay_2,amp_relay_4,ko_authorized,amp_unauthorized_4"):
     from pl.registry import get
 
     if os.environ.get("MODAL_PROFILE") != WORKSPACE_PROFILE:
@@ -224,6 +245,12 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
         out = runner.preflight.remote(run, rows)
     elif step == "behaviour":
         out = runner.behaviour.remote(run, rows, max_new_tokens, batch_size)
+        feats = out.pop("features")
+        npz = ROOT / "results/runs" / run / "behaviour_features.npz"
+        npz.parent.mkdir(parents=True, exist_ok=True)
+        npz.write_bytes(feats)
+    elif step == "causal":
+        out = runner.causal.remote(run, rows, arms.split(","), max_new_tokens, batch_size)
     elif step == "routing":
         out = runner.routing.remote(run, rows)
     elif step == "knockout":
@@ -248,3 +275,5 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
     print(f"Saved {local}")
     if "summary" in out:
         print(json.dumps(out["summary"], indent=2))
+    elif step == "causal":
+        print(json.dumps({k: v["summary"] for k, v in out.items()}, indent=2))

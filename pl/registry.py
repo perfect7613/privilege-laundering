@@ -16,6 +16,7 @@ class ModelSpec:
     revision: str
     gpu: str
     note: str
+    assistant_prefix: str = ""  # appended after the generation prompt to force the answer channel
     adapter: str | None = None
     adapter_revision: str | None = None
 
@@ -49,14 +50,10 @@ MODELS = {
             "meta-models/Muse-Glimmer-30B",
             "cec94fcfd6512f2cfe708138c32533b346ea4f69",
             "H100",
-            "13 full and 39 sliding-window (2048) softmax layers; prompts fit in the window.",
-        ),
-        ModelSpec(
-            "gemma4-31b",
-            "google/gemma-4-31B-it",
-            "842da3794eaa0b77d5f08bae87a17459d91ff475",
-            "H100",
-            "10 full and 50 sliding-window (1024) softmax layers; prompts fit in the window.",
+            "13 full and 39 sliding-window (2048) softmax layers; prompts fit in the window. "
+            "The chat template opens a reasoning channel by default; we force the user channel, "
+            "matching thinking-disabled generation in the IH study.",
+            assistant_prefix=" to=user<|message|>",
         ),
     ]
 }
