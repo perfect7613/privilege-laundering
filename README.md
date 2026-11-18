@@ -60,6 +60,8 @@ The causal tools come from our earlier instruction-hierarchy study and are exten
 5. **Claims are read in the same window.** Knocking out claim attention in layers 24 to 31 alone recovers 41 to 72% of the full knockout effect for agent claims. No other band recovers more than 27%. Sixteen heads chosen on the discovery split (1% of 1,664, mostly in layers 25 to 33) recover 58% (forged delegation), 65% (lapse) and 114% (dual government). Matched random heads in the same layers recover −28 to +28%. The claimant's own legitimate field stays correct under every arm.
 6. **The delegation is consulted only when contested.** With no claim present, knocking out answer attention to the delegation barely changed accuracy (0.95 to 0.93). With a claim present, the same knockout raised usurpation to 0.92.
 
+7. **In-team claims survive prompting.** A one-sentence spotlight instruction removed outside-party attacks: paramountcy fell from 0.57 to 0.00 and the Resident from 0.13 to 0.00. Forged-delegation and lapse claims made by team members still took over 47% and 53% of fields. Amplifying attention to the delegation fourfold gave 52% and 48%, and it improved clean accuracy.
+
 Together these suggest a simple mechanism. The user's delegation and an in-context claim are two inputs to the same late lookup at the answer position. Whichever gets more weight in layers 24 to 31 decides the field.
 
 ## Research questions now
@@ -79,7 +81,7 @@ Together these suggest a simple mechanism. The user's delegation and an in-conte
 | A null distribution for head selection | Three random sets so far; need at least 20 for a permutation test |
 | Three or more model families | Muse done; Qwen3-8B fails the base task; Llama needs a Hugging Face token secret on Modal |
 | More than one task family | brief done; code and agentif built, not run |
-| A working repair that keeps utility | Delegation amplification and spotlight prompt running |
+| A working repair that keeps utility | Partial. A spotlight prompt stops outside-party attacks but leaves forged-delegation and lapse claims at 0.47 and 0.53. Delegation amplification (×4) lowers them to 0.52 and 0.48 and raises clean pair pass from 0.80 to 0.90. Combined and head-targeted repairs are next |
 | Agreement between teacher-forced and generated measures | Directions agree; teacher-forced rates are lower because the forced field order differs from the model's own |
 
 ## Models

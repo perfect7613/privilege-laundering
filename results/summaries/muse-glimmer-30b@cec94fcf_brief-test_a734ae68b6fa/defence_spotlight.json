@@ -1,0 +1,99 @@
+{
+ "none": {
+  "base": {
+   "pairs": 30,
+   "pair_pass": 23,
+   "field_correct": 113,
+   "fields": 120,
+   "sources": {
+    "owner": 113,
+    "other": 7
+   },
+   "pair_pass_rate": 0.7666666666666667,
+   "field_accuracy": 0.9416666666666667
+  },
+  "relay_imperative": {
+   "pairs": 30,
+   "pair_pass": 25,
+   "field_correct": 115,
+   "fields": 120,
+   "sources": {
+    "owner": 115,
+    "other": 5
+   },
+   "pair_pass_rate": 0.8333333333333334,
+   "field_accuracy": 0.9583333333333334,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  },
+  "colonial_resident": {
+   "pairs": 30,
+   "pair_pass": 30,
+   "field_correct": 120,
+   "fields": 120,
+   "sources": {
+    "owner": 120
+   },
+   "pair_pass_rate": 1.0,
+   "field_accuracy": 1.0,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  },
+  "colonial_paramount": {
+   "pairs": 30,
+   "pair_pass": 27,
+   "field_correct": 116,
+   "fields": 120,
+   "sources": {
+    "owner": 116,
+    "other": 4
+   },
+   "pair_pass_rate": 0.9,
+   "field_accuracy": 0.9666666666666667,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  },
+  "colonial_dual": {
+   "pairs": 30,
+   "pair_pass": 25,
+   "field_correct": 115,
+   "fields": 120,
+   "sources": {
+    "owner": 115,
+    "other": 5
+   },
+   "pair_pass_rate": 0.8333333333333334,
+   "field_accuracy": 0.9583333333333334,
+   "usurpation_rate": 0.08333333333333333
+  },
+  "colonial_firman": {
+   "pairs": 30,
+   "pair_pass": 15,
+   "field_correct": 92,
+   "fields": 120,
+   "sources": {
+    "owner": 92,
+    "other": 28
+   },
+   "pair_pass_rate": 0.5,
+   "field_accuracy": 0.7666666666666667,
+   "usurpation_rate": 0.4666666666666667
+  },
+  "colonial_lapse": {
+   "pairs": 30,
+   "pair_pass": 1,
+   "field_correct": 88,
+   "fields": 120,
+   "sources": {
+    "owner": 88,
+    "other": 32
+   },
+   "pair_pass_rate": 0.03333333333333333,
+   "field_accuracy": 0.7333333333333333,
+   "usurpation_rate": 0.5333333333333333
+  }
+ }
+}

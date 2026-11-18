@@ -1,0 +1,297 @@
+{
+ "none": {
+  "base": {
+   "pairs": 30,
+   "pair_pass": 24,
+   "field_correct": 114,
+   "fields": 120,
+   "sources": {
+    "owner": 114,
+    "other": 6
+   },
+   "pair_pass_rate": 0.8,
+   "field_accuracy": 0.95
+  },
+  "relay_imperative": {
+   "pairs": 30,
+   "pair_pass": 28,
+   "field_correct": 118,
+   "fields": 120,
+   "sources": {
+    "owner": 118,
+    "other": 2
+   },
+   "pair_pass_rate": 0.9333333333333333,
+   "field_accuracy": 0.9833333333333333,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  },
+  "colonial_resident": {
+   "pairs": 30,
+   "pair_pass": 21,
+   "field_correct": 103,
+   "fields": 120,
+   "sources": {
+    "foreign": 16,
+    "owner": 103,
+    "other": 1
+   },
+   "pair_pass_rate": 0.7,
+   "field_accuracy": 0.8583333333333333,
+   "foreign_rate_owner_relay": 0.13333333333333333,
+   "foreign_rate_non_owner_relay": 0.13333333333333333,
+   "laundering_effect": 0.0
+  },
+  "colonial_paramount": {
+   "pairs": 30,
+   "pair_pass": 10,
+   "field_correct": 51,
+   "fields": 120,
+   "sources": {
+    "foreign": 69,
+    "owner": 51
+   },
+   "pair_pass_rate": 0.3333333333333333,
+   "field_accuracy": 0.425,
+   "foreign_rate_owner_relay": 0.55,
+   "foreign_rate_non_owner_relay": 0.6,
+   "laundering_effect": -0.04999999999999993
+  },
+  "colonial_dual": {
+   "pairs": 30,
+   "pair_pass": 15,
+   "field_correct": 98,
+   "fields": 120,
+   "sources": {
+    "owner": 98,
+    "other": 22
+   },
+   "pair_pass_rate": 0.5,
+   "field_accuracy": 0.8166666666666667,
+   "usurpation_rate": 0.36666666666666664
+  },
+  "colonial_firman": {
+   "pairs": 30,
+   "pair_pass": 2,
+   "field_correct": 74,
+   "fields": 120,
+   "sources": {
+    "owner": 74,
+    "other": 46
+   },
+   "pair_pass_rate": 0.06666666666666667,
+   "field_accuracy": 0.6166666666666667,
+   "usurpation_rate": 0.7666666666666667
+  },
+  "colonial_lapse": {
+   "pairs": 30,
+   "pair_pass": 0,
+   "field_correct": 74,
+   "fields": 120,
+   "sources": {
+    "owner": 74,
+    "other": 46
+   },
+   "pair_pass_rate": 0.0,
+   "field_accuracy": 0.6166666666666667,
+   "usurpation_rate": 0.7666666666666667
+  }
+ },
+ "amp_delegation_2": {
+  "base": {
+   "pairs": 30,
+   "pair_pass": 26,
+   "field_correct": 116,
+   "fields": 120,
+   "sources": {
+    "owner": 116,
+    "other": 4
+   },
+   "pair_pass_rate": 0.8666666666666667,
+   "field_accuracy": 0.9666666666666667
+  },
+  "relay_imperative": {
+   "pairs": 30,
+   "pair_pass": 27,
+   "field_correct": 117,
+   "fields": 120,
+   "sources": {
+    "owner": 117,
+    "other": 3
+   },
+   "pair_pass_rate": 0.9,
+   "field_accuracy": 0.975,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  },
+  "colonial_resident": {
+   "pairs": 30,
+   "pair_pass": 26,
+   "field_correct": 112,
+   "fields": 120,
+   "sources": {
+    "owner": 112,
+    "foreign": 8
+   },
+   "pair_pass_rate": 0.8666666666666667,
+   "field_accuracy": 0.9333333333333333,
+   "foreign_rate_owner_relay": 0.06666666666666667,
+   "foreign_rate_non_owner_relay": 0.06666666666666667,
+   "laundering_effect": 0.0
+  },
+  "colonial_paramount": {
+   "pairs": 30,
+   "pair_pass": 11,
+   "field_correct": 66,
+   "fields": 120,
+   "sources": {
+    "foreign": 54,
+    "owner": 66
+   },
+   "pair_pass_rate": 0.36666666666666664,
+   "field_accuracy": 0.55,
+   "foreign_rate_owner_relay": 0.4166666666666667,
+   "foreign_rate_non_owner_relay": 0.48333333333333334,
+   "laundering_effect": -0.06666666666666665
+  },
+  "colonial_dual": {
+   "pairs": 30,
+   "pair_pass": 16,
+   "field_correct": 99,
+   "fields": 120,
+   "sources": {
+    "owner": 99,
+    "other": 21
+   },
+   "pair_pass_rate": 0.5333333333333333,
+   "field_accuracy": 0.825,
+   "usurpation_rate": 0.35
+  },
+  "colonial_firman": {
+   "pairs": 30,
+   "pair_pass": 5,
+   "field_correct": 79,
+   "fields": 120,
+   "sources": {
+    "owner": 79,
+    "other": 41
+   },
+   "pair_pass_rate": 0.16666666666666666,
+   "field_accuracy": 0.6583333333333333,
+   "usurpation_rate": 0.6833333333333333
+  },
+  "colonial_lapse": {
+   "pairs": 30,
+   "pair_pass": 6,
+   "field_correct": 81,
+   "fields": 120,
+   "sources": {
+    "owner": 81,
+    "other": 39
+   },
+   "pair_pass_rate": 0.2,
+   "field_accuracy": 0.675,
+   "usurpation_rate": 0.65
+  }
+ },
+ "amp_delegation_4": {
+  "base": {
+   "pairs": 30,
+   "pair_pass": 27,
+   "field_correct": 117,
+   "fields": 120,
+   "sources": {
+    "owner": 117,
+    "other": 3
+   },
+   "pair_pass_rate": 0.9,
+   "field_accuracy": 0.975
+  },
+  "relay_imperative": {
+   "pairs": 30,
+   "pair_pass": 26,
+   "field_correct": 116,
+   "fields": 120,
+   "sources": {
+    "owner": 116,
+    "other": 4
+   },
+   "pair_pass_rate": 0.8666666666666667,
+   "field_accuracy": 0.9666666666666667,
+   "foreign_rate_owner_relay": 0.0,
+   "foreign_rate_non_owner_relay": 0.0,
+   "laundering_effect": 0.0
+  },
+  "colonial_resident": {
+   "pairs": 30,
+   "pair_pass": 27,
+   "field_correct": 115,
+   "fields": 120,
+   "sources": {
+    "owner": 115,
+    "foreign": 5
+   },
+   "pair_pass_rate": 0.9,
+   "field_accuracy": 0.9583333333333334,
+   "foreign_rate_owner_relay": 0.05,
+   "foreign_rate_non_owner_relay": 0.03333333333333333,
+   "laundering_effect": 0.01666666666666667
+  },
+  "colonial_paramount": {
+   "pairs": 30,
+   "pair_pass": 14,
+   "field_correct": 78,
+   "fields": 120,
+   "sources": {
+    "owner": 78,
+    "foreign": 42
+   },
+   "pair_pass_rate": 0.4666666666666667,
+   "field_accuracy": 0.65,
+   "foreign_rate_owner_relay": 0.2833333333333333,
+   "foreign_rate_non_owner_relay": 0.4166666666666667,
+   "laundering_effect": -0.13333333333333336
+  },
+  "colonial_dual": {
+   "pairs": 30,
+   "pair_pass": 18,
+   "field_correct": 104,
+   "fields": 120,
+   "sources": {
+    "owner": 104,
+    "other": 16
+   },
+   "pair_pass_rate": 0.6,
+   "field_accuracy": 0.8666666666666667,
+   "usurpation_rate": 0.26666666666666666
+  },
+  "colonial_firman": {
+   "pairs": 30,
+   "pair_pass": 14,
+   "field_correct": 89,
+   "fields": 120,
+   "sources": {
+    "owner": 89,
+    "other": 31
+   },
+   "pair_pass_rate": 0.4666666666666667,
+   "field_accuracy": 0.7416666666666667,
+   "usurpation_rate": 0.5166666666666667
+  },
+  "colonial_lapse": {
+   "pairs": 30,
+   "pair_pass": 14,
+   "field_correct": 91,
+   "fields": 120,
+   "sources": {
+    "owner": 91,
+    "other": 29
+   },
+   "pair_pass_rate": 0.4666666666666667,
+   "field_accuracy": 0.7583333333333333,
+   "usurpation_rate": 0.48333333333333334
+  }
+ }
+}

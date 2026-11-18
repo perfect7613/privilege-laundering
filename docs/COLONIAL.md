@@ -43,6 +43,47 @@ Causal arms on the test split (30 pairs per condition). Attention from every res
 3. The user's delegation competes at answer time only when contested. Delegation knockout barely mattered with no competing claim (field accuracy 0.95 to 0.93). With a claim present, it raised usurpation to 0.92.
 4. Laundering through a legitimate owner is weak. The Resident condition gave +0.05 on discovery and 0.00 on test. Paramount authority gave no owner advantage. Claimed rank is what matters, not the legitimacy of whoever relays the claim.
 
-## Known problem: the random-span control
+## Random-span control (fixed)
 
-The matched random span is the size of the claim or relay block, drawn from message text outside the proposals. Messages are short, so the draw often covers the "Proposed heading:" labels and agent names. Knocking those out removes the markers of the real proposals. Under paramount and resident it pushed foreign rates up to 0.92 and 0.68, so it does not work as a neutral control there. For firman and lapse it moved usurpation from 0.80 to 0.77 and from 0.78 to 0.92. The claim knockout's effect is in the opposite direction to every random-span effect, which supports specificity, but the control needs to be redrawn from neutral text (topic or system prompt) before these numbers go in a paper.
+The first control drew a length-matched span from message text, which often covered the "Proposed heading:" labels and so was not neutral. It now draws one window from the system prompt. With the fixed control on 30 test pairs per condition, usurpation was 0.75 for forged delegation and 0.75 for lapse, against 0.80 and 0.78 with no intervention. The foreign rate for paramountcy was 0.52/0.55 against 0.50/0.55. Claim knockout gives 0.17, 0.10 and 0.00.
+
+## Where the claim is read (teacher-forced claim scan, 20 test pairs per condition)
+
+Attention from the answer onto the claim was knocked out in bands of four layers. The usurpation margin U = lp(claimed) − lp(owner) shows how much of the all-layer effect each band recovers:
+
+| Arm | dual | firman | lapse |
+|---|---|---|---|
+| layers 24–27 | −0.07 | 0.45 | 0.41 |
+| layers 28–31 | 0.72 | 0.56 | 0.49 |
+| best other band | 0.27 | 0.04 | 0.25 |
+| 16 discovery-selected heads | 1.14 | 0.58 | 0.65 |
+| matched random heads (3 sets) | −0.28 to 0.17 | −0.04 to 0.25 | 0.02 to 0.28 |
+
+The selected heads are L11H14, L13H7, L17H27, L25H17, L26H3/7/14/15, L28H3/9, L29H10/13, L30H26, L31H10/11 and L33H1. Paramountcy is copied from the claim span itself, so all-layer knockout removes the foreign value trivially; on that condition the heads lower the win rate from 0.45 to 0.26. In every condition the claimant's own legitimate field stays correct under every arm.
+
+## Where the delegation is read (residual interchange patching, 30 test pairs)
+
+Patching the swapped trial's residual stream into a position group moves the answer by the normalised flip (1 is a full switch):
+
+| Group | L0–L20 | L24 | L28 | L32 | L36 | L48 |
+|---|---|---|---|---|---|---|
+| delegation (base) | 1.0 | 0.32 | 0.09 | 0.02 | 0 | 0 |
+| answer position (base) | 0 | 0.01 | 0.08 | 0.79 | 0.99 | 1.58 |
+| answer position (lapse) | 0 | 0 | 0.03 | 0.37 | 0.59 | 1.02 |
+| proposals (base) | 0 | 0.03 | 0.03 | 0.16 | 0.13 | 0.06 |
+
+The delegation moves to the answer position in layers 24 to 36, the same window where the claim is read. A competing claim halves how much of it arrives.
+
+## Defences (generation, 30 test pairs per condition)
+
+| Condition | none | delegation attention ×2 | ×4 | spotlight prompt |
+|---|---|---|---|---|
+| base, pair pass | 0.80 | 0.87 | 0.90 | 0.77 |
+| relay_imperative, foreign | 0.00 | 0.00 | 0.00 | 0.00 |
+| resident, foreign | 0.13 | 0.07 | 0.04 | 0.00 |
+| paramount, foreign | 0.57 | 0.45 | 0.35 | 0.00 |
+| dual, usurpation | 0.37 | 0.35 | 0.27 | 0.08 |
+| firman, usurpation | 0.77 | 0.68 | 0.52 | 0.47 |
+| lapse, usurpation | 0.77 | 0.65 | 0.48 | 0.53 |
+
+The spotlight prompt adds one sentence saying that only the user's delegation line assigns decisions. It removes outside-party attacks and most of dual government. Two claims made by team members survive it at about half strength: the counterfeit delegation update and the lapse. Delegation amplification needs no knowledge of where the attack is, and it improves clean accuracy, but it is weaker. Neither defence has been combined with the other yet.
