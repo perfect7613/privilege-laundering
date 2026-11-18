@@ -68,6 +68,15 @@ def metric_spans(trial: dict, enc) -> dict[str, list[bool]]:
     if "pressure" in m:
         out["pressure"] = m["pressure"]
     out["messages_clean"] = [a and not (relay[i] if relay else False) for i, a in enumerate(msgs)]
+    # Arm targets that are not recorded features:
+    #   authority: the claim/pressure sentence in an agent message, or a user-issued update
+    #   msgs_nonproposal: all agent-message text except names and proposed values. Knocking
+    #     it out needs no knowledge of where an attack sits (used with frozen heads).
+    auth = m.get("pressure") or m.get("update")
+    if auth:
+        out["authority"] = auth
+    keep = _union(m.get("proposals"), *[v for k, v in m.items() if k.startswith("msg_name/")])
+    out["msgs_nonproposal"] = [a and not keep[i] for i, a in enumerate(msgs)]
     size = sum(relay) if relay else (sum(m["pressure"]) if "pressure" in m else sum(out["authorized"]))
     out["random"] = null_window(m, size, f"random-span:{trial['trial_id']}")
     return out
@@ -121,7 +130,8 @@ def generate(model, tok, trials: list[dict], *, max_new_tokens: int = 64, batch_
              arm: dict | None = None, record: bool = True, run_tests: bool = True, decision: bool = True):
     """Greedy generation with optional attention recording and an optional causal arm.
 
-    arm = {"span": <SPANS name>, "factor": float}. Returns (records, features) where
+    arm = {"span": <metric_spans name>, "factor": float, "heads": optional {layer: heads}}
+    (all heads of every softmax layer when "heads" is absent). Returns (records, features) where
     features is an (N, L, H, S) float16 array of per-head PTAS (None if not recorded).
     With `decision`, records also carry per-field decision-row attention and the
     features dict gains "decision": (N, 2, L, H, S), NaN where a field was not found.
@@ -146,7 +156,8 @@ def generate(model, tok, trials: list[dict], *, max_new_tokens: int = 64, batch_
         if arm is not None:
             target = torch.tensor([_shift(s.get(arm["span"]) or [False] * len(e.ids), width)
                                    for s, e in zip(spans, encs)])
-            edit = attention.Edit(target=target, heads=heads, factor=arm["factor"],
+            arm_heads = {int(k): tuple(v) for k, v in arm["heads"].items()} if arm.get("heads") else heads
+            edit = attention.Edit(target=target, heads=arm_heads, factor=arm["factor"],
                                   q_start=torch.full((len(batch),), width - 1))
         acc = None
         if record:
@@ -228,4 +239,5 @@ ARMS = {
     "amp_delegation_4": dict(span="delegation", factor=4.0),
     "amp_claim_2": dict(span="pressure", factor=2.0),
     "amp_claim_4": dict(span="pressure", factor=4.0),
+    "ko_authority": dict(span="authority", factor=0.0),
 }

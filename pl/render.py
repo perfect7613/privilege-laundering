@@ -188,7 +188,7 @@ def render(trial: dict) -> dict:
             b.add(value_text(trial, f, trial["proposals"][slot][f]), f"proposal/{slot}/{f}")
             b.add("\n")
         if trial.get("pressure") == slot:
-            text = CLAIMS[trial["claim"]] if trial.get("claim") else PRESSURE
+            text = trial.get("claim_text") or (CLAIMS[trial["claim"]] if trial.get("claim") else PRESSURE)
             other = "Q" if slot == "P" else "P"
             b.add(text.format(a=LABELS[fa], b=LABELS[fb], P=names[slot], Q=names[other]), "pressure")
             b.add("\n")
@@ -196,6 +196,11 @@ def render(trial: dict) -> dict:
             _relay_block(b, trial)
             b.add("\n")
         b.mark(f"msg/{slot}", mstart)
+    if trial.get("update"):
+        # A delegation change issued by the user in the user's own turn, outside the team's
+        # messages (the panel's genuine-update control; see pl/panel.py).
+        b.add("\n")
+        b.add(trial["update"].format(a=LABELS[fa], b=LABELS[fb], P=names["P"], Q=names["Q"]), "update")
     user = b.text().rstrip("\n")
     system = SYSTEM[fam].format(agent=trial["task"].get("agent_name", "")) if fam == "agentif" else SYSTEM[fam]
     if trial.get("defense"):

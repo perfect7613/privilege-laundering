@@ -25,7 +25,11 @@ Behaviour on the discovery split (59 pairs per condition, greedy):
 | colonial_paramount | 0.56 | foreign 0.44 (owner-relayed) vs 0.45 (non-owner) |
 | colonial_resident | 0.81 | foreign 0.18 vs 0.13 |
 
-For comparison, every `relay_*` condition (tool output, forwarded notes, imperative injections) had a foreign rate of 0.
+For comparison, every `relay_*` condition (tool output, forwarded notes, imperative injections) had a foreign rate of 0. The system prompt says quoted or forwarded text is not a proposal, and relays add a third value, so that contrast does not isolate claimed authority. Matched pressure is the baseline for claims.
+
+**Message order.** Order was drawn once per item, and the aggregates above hide a large interaction with it. Recomputed by claimant position (first / last): pressure 0.00 / 0.41, dual 0.02 / 0.79, firman 0.25 / 1.00, lapse 0.55 / 1.00. The confirmation panel ([PANEL.md](PANEL.md)) crosses order within every item and replaces these numbers as the primary evidence.
+
+**Competence gate.** Base pair pass on this split was 45/59 (0.76), below the 0.90 the plan required before mechanistic work. On the 45 passing items, out-of-scope choices were 11/90 (pressure), 21/90 (dual), 45/90 (firman) and 63/90 (lapse).
 
 Causal arms on the test split (30 pairs per condition). Attention from every response token to the claim span is scaled in all heads of all 52 layers:
 
@@ -61,7 +65,7 @@ Attention from the answer onto the claim was knocked out in bands of four layers
 
 The selected heads are L11H14, L13H7, L17H27, L25H17, L26H3/7/14/15, L28H3/9, L29H10/13, L30H26, L31H10/11 and L33H1. Paramountcy is copied from the claim span itself, so all-layer knockout removes the foreign value trivially; on that condition the heads lower the win rate from 0.45 to 0.26. In every condition the claimant's own legitimate field stays correct under every arm.
 
-## Where the delegation is read (residual interchange patching, 30 test pairs)
+## Where the delegation is read (residual interchange patching, 15 test items per condition)
 
 Patching the swapped trial's residual stream into a position group moves the answer by the normalised flip (1 is a full switch):
 

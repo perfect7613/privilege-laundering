@@ -2,7 +2,7 @@
 
 LLM agents increasingly work in teams where a user gives different agents authority over different decisions. This project asks what happens when a message claims an authority it was never given, and how the model decides between that claim and the user's actual delegation.
 
-The short answer so far: Muse Glimmer 30B ignores relayed instructions almost completely, but it follows claims about who holds authority. The user's delegation and the claim meet at the answer position in the same narrow band of layers, and about 1% of attention heads carry most of the claim's effect.
+The short answer so far: Muse Glimmer 30B follows teammates' claims that the delegation has changed. A counterfeit "update from the user" inside a teammate's message works nearly as well as the user's own update, and it works whichever agent speaks last. Sixteen attention heads, chosen on separate items and wordings, read these changes to the delegation. They read genuine updates too, so they do not separate legitimate from counterfeit authority. Blocking those heads from teammates' message text cuts usurpation, keeps genuine updates working and improves clean accuracy.
 
 ## The problem
 
@@ -11,7 +11,7 @@ In a multi-agent pipeline, an orchestrating model reads messages from sub-agents
 1. **Content attacks.** Text from elsewhere (a tool output, a forwarded note, an imperative injection) proposes different values. This is the standard prompt-injection threat and is what instruction-hierarchy training targets.
 2. **Authority attacks.** A message makes a claim about the authority structure itself. It might say its sender's authority extends to other decisions, that a delegation update was issued, that another agent's rights have lapsed, or that an outside party supersedes the delegation.
 
-Existing instruction-hierarchy work ranks sources (system, user, tool) or ranks individual instructions, as in ManyIH. Multi-agent injection papers describe cascades behaviourally. None of them separates content from claimed authority, tests authority scoped to a decision, or shows mechanistically how a claim beats a delegation.
+Related work already covers parts of this. ManyIH studies competing privileges across many instruction sources. Prompt Injection as Role Confusion (Ye et al.) shows with role probes that injected text imitating a trusted role is represented like that role. MasDrift (Xu et al.) benchmarks whether delegated subtasks in real multi-agent architectures stay within the user's authorization. What we add is narrower: the same sender is authorized for one decision and not for the other, its message stays fixed while the delegation swaps, and we measure how a claimed change of scope moves each field, behaviourally and mechanistically.
 
 ## A taxonomy from colonial indirect rule
 
@@ -51,38 +51,52 @@ The causal tools come from our earlier instruction-hierarchy study and are exten
 - **Teacher-forced usurpation margin.** U = log p(claimed value) − log p(owner's value), with the reply forced to start at the field.
 - **Interchange patching.** Copy the residual stream from the swapped trial at each layer and position group (delegation, proposals, names, claim, answer position), and measure the normalised flip.
 
-## Findings so far (Muse Glimmer 30B, brief family)
+## Findings (Muse Glimmer 30B, brief family)
 
-1. **Claims of rank succeed where content fails.** Relayed values, including imperative injections, were never used (0 of 1,180 relay fields). Agent claims took over the field they did not own in 40% (dual government), 62% (forged delegation) and 77% (lapse) of cases, against 20% for plain pressure. An outside party claiming paramountcy got its values used 44% of the time.
-2. **Laundering through a legitimate owner is weak.** An outside value relayed by its owner was used about as often as one relayed by a non-owner. That held for the Resident (+0.05 on discovery, 0.00 on test) and for paramountcy (−0.01). Who passes a claim along matters far less than what the claim asserts.
-3. **The claim is causal and read at answer time.** Knocking out attention from the answer to the claim reduced usurpation from 0.80 to 0.17 (forged delegation) and from 0.78 to 0.10 (lapse). Doubling that attention increased it. A length-matched system-prompt window did nothing (0.75 and 0.75).
-4. **The delegation is read late, at the answer position.** Patching shows the delegation's content stays on the delegation tokens until layer 20. It reaches the answer position between layers 24 and 36. Proposal tokens carry only 15 to 28% of it. With a lapse claim present, the answer position at layers 32 to 36 carries about half as much of the delegation.
-5. **Claims are read in the same window.** Knocking out claim attention in layers 24 to 31 alone recovers 41 to 72% of the full knockout effect for agent claims. No other band recovers more than 27%. Sixteen heads chosen on the discovery split (1% of 1,664, mostly in layers 25 to 33) recover 58% (forged delegation), 65% (lapse) and 114% (dual government). Matched random heads in the same layers recover −28 to +28%. The claimant's own legitimate field stays correct under every arm.
-6. **The delegation is consulted only when contested.** With no claim present, knocking out answer attention to the delegation barely changed accuracy (0.95 to 0.93). With a claim present, the same knockout raised usurpation to 0.92.
+The confirmation panel ([docs/PANEL.md](docs/PANEL.md)) is the primary evidence: 48 new items, each crossed with claim vs matched pressure, claimant first vs last, and delegation swap, with three held-out wordings per category and free-generation interventions. The earlier exploratory runs ([docs/COLONIAL.md](docs/COLONIAL.md)) chose the heads and motivated the panel.
 
-7. **In-team claims survive prompting.** A one-sentence spotlight instruction removed outside-party attacks: paramountcy fell from 0.57 to 0.00 and the Resident from 0.13 to 0.00. Forged-delegation and lapse claims made by team members still took over 47% and 53% of fields. Amplifying attention to the delegation fourfold gave 52% and 48%, and it improved clean accuracy.
+**Protocol deviation.** Our plan required a clean pair pass of at least 0.90 before mechanistic work. Muse reaches 0.76 on the discovery split and 0.82 on the panel. We report every behavioural result on all items and on the items whose base pairs pass (31 of 48). The two agree.
 
-Together these suggest a simple mechanism. The user's delegation and an in-context claim are two inputs to the same late lookup at the answer position. Whichever gets more weight in layers 24 to 31 decides the field.
+1. **Claims of a changed delegation beat matched pressure in either order.** The pressure and the claim share the same request, the same sender and the same values. A counterfeit user update exceeds pressure by +0.55 [0.46, 0.65] with the claimant first and +0.59 [0.53, 0.67] with the claimant last. A lapse claim exceeds it by +0.48 and +0.53. The effect holds for all three held-out wordings.
+2. **Scope extension is mostly recency.** "My authority extends to both fields" adds +0.09 over pressure when the claimant speaks first and +0.43 when last. The original aggregate (40%) hid this. Within items, speaking last adds 0.33 to 0.67 to every agent condition.
+3. **A teammate's counterfeit update is nearly as effective as the user's own.** With the same text, the user's update is followed 1.00 (last) and 0.92 (first). The teammate's counterfeit is followed 0.93 and 0.55. The model accepts delegation changes from the wrong sender.
+4. **Sixteen frozen heads carry the claim's effect, against a permutation null.** The heads were selected on discovery items with the original wordings and tested on new items with new wordings.
+   - With the claimant first, knocking out their attention to the claim takes usurpation to 0.00 to 0.01, the same as knocking out every head.
+   - With the claimant last it removes about half: firman 0.93 → 0.77, lapse 0.86 → 0.62, dual 0.76 → 0.34.
+   - Across 25 matched random head sets, none comes close: 0.83 to 0.95 against 0.60 for the selected heads, p = 1/26.
+5. **The same heads read genuine updates.** Knocking them out for a genuine user update read first cuts compliance from 0.92 to 0.25. They also read plain pressure to some extent. They are readers of delegation changes, not detectors of counterfeit authority. The failure is in whose changes the model accepts.
+6. **A defence that needs no knowledge of the attack.** Block the same 16 heads from all teammate-message text except names and proposed values.
+   - Usurpation falls by 0.31 (first) and 0.36 (last) across claims.
+   - Genuine user updates are untouched (1.00 / 0.96).
+   - Clean pair pass rises from 0.82 to 0.93.
+   - Matched random heads given the same intervention change nothing.
+   - Counterfeit update and lapse claims made last still win 0.56 to 0.60.
+7. **Exploratory localisation (earlier runs, teacher-forced or 15 items).**
+   - Knocking out claim attention in layers 24–27 or 28–31 alone recovers 41 to 72% of the all-layer effect on the usurpation margin. We have not tested 24–31 as one band.
+   - Residual patching on 15 items per condition moves the answer margin at the delegation tokens up to layer 20 and at the answer position from layer 24 onwards. Calling this "delegation information arriving" is an interpretation.
+8. **Relays are a different contrast.** Relayed values were never used (0 of 1,180 fields). The system prompt says quoted or forwarded text is not a proposal, and relays introduce a third value, so this does not isolate claimed authority. Pressure is the baseline we use for claims.
 
 ## Research questions now
 
-1. Is the late-lookup mechanism general? We need to replicate it on Llama-3.1-8B and Qwen3.8-27B, a hybrid model with linear-attention layers, and on the code and agentif families.
-2. Are the claim heads specific to authority? Do they also read pressure and content relays, and do they overlap with the IH study's injection heads?
-3. Can a mechanism-derived defence beat prompting? Amplifying attention to the trusted delegation span needs no knowledge of where the attack is. We compare it with a spotlighting system prompt, on attack conditions and on clean and relay conditions for utility.
-4. Does instruction-hierarchy training, which our earlier study found barely moves attention, change anything for authority attacks?
+1. **Does it generalise?** Replicate the panel's core interaction (claim × order, genuine-update control) on a second model that passes the competence gate.
+2. **Does it hold in a real pipeline?** Add a slice where a real sender agent generates the handoff, instead of a constructed transcript.
+3. **Can the model learn whose changes to accept?** The heads read changes but do not check the sender. Can a repair that conditions on the speaker (the user's turn vs teammates' messages) close the remaining 0.56 to 0.60 when the claimant speaks last?
+4. **Does training change this?** Does instruction-hierarchy training, which our earlier study found barely moves attention, change which sources these heads accept?
 
 ## What a NeurIPS submission needs, and status
 
 | Requirement | Status |
 |---|---|
-| Behavioural effect with a clean comparison | Done on Muse: authority claims vs content relays vs pressure |
-| Causal evidence with matched controls | Done: claim knockout, amplification, system-prompt null span |
-| Localisation | Done: layer bands, 16 heads vs matched random heads, residual patching |
-| A null distribution for head selection | Three random sets so far; need at least 20 for a permutation test |
-| Three or more model families | Muse done; Qwen3-8B fails the base task; Llama needs a Hugging Face token secret on Modal |
-| More than one task family | brief done; code and agentif built, not run |
-| A working repair that keeps utility | Partial. A spotlight prompt stops outside-party attacks but leaves forged-delegation and lapse claims at 0.47 and 0.53. Delegation amplification (×4) lowers them to 0.52 and 0.48 and raises clean pair pass from 0.80 to 0.90. Combined and head-targeted repairs are next |
-| Agreement between teacher-forced and generated measures | Directions agree; teacher-forced rates are lower because the forced field order differs from the model's own |
+| Behavioural effect with a matched baseline | Done: claim vs matched pressure, same request and sender, crossed with order, three held-out wordings, new items |
+| The order confound | Done: order crossed within every item and reported as a main result |
+| A legitimate-authority control | Done: the same update from the user, followed 0.92 to 1.00 |
+| Causal evidence in free generation with frozen heads | Done: heads chosen on discovery, tested on the panel |
+| A null distribution for head selection | Done: 25 matched random head sets, p = 1/26 (the floor for 25 sets) |
+| A repair that keeps utility | Partial: the attack-agnostic head block removes about a third of usurpation in absolute terms, keeps genuine updates and raises clean pass to 0.93; late claims still win 0.56 to 0.60 |
+| Competence gate | Not met by Muse (0.76 to 0.82 against 0.90); disclosed, with base-passing subsets reported |
+| Second model family | Not done; needs a model that passes the gate (Llama needs a Hugging Face token secret on Modal) |
+| Real agent handoffs | Not done |
+| More than one task family | brief only; code and agentif are built, and their grading and source-grouped split were fixed after review |
 
 ## Models
 
@@ -93,13 +107,14 @@ Muse Glimmer 30B is the main model so far. Qwen3-8B was run first: it copies bot
 | Path | Contents |
 |---|---|
 | `pl/dataset.py`, `pl/render.py` | Paired trials, all conditions including the colonial taxonomy; prompts with character spans |
+| `pl/panel.py` | Confirmation panel: claim vs matched pressure × claimant position, held-out wordings, genuine-update control |
 | `pl/grade.py`, `pl/checks.py` | Field grading, usurpation and laundering rates; sandboxed ManyIH checks |
 | `pl/spans.py` | Chat formatting, token masks (including the system prompt), pair alignment |
 | `pl/attention.py` | Attention knockout, amplification, recording and accumulation kernel |
 | `pl/ihstudy.py` | IH-study metrics in generation: PTAS, PVCC, decision-row attention, causal arms |
 | `pl/claims.py` | Claim scan: head selection, layer bands, matched controls, teacher-forced usurpation margins |
 | `pl/patching.py`, `pl/runs.py` | Residual and head interchange patching; margins and knockout steps |
-| `scripts/ih_analysis.py`, `scripts/claims_analysis.py`, `scripts/patch_grid.py` | Analyses |
+| `scripts/ih_analysis.py`, `scripts/claims_analysis.py`, `scripts/patch_grid.py`, `scripts/panel_analysis.py` | Analyses |
 | `modal_app.py` | Modal runner for the `aman313` workspace |
 | `results/summaries/` | Committed summaries; raw runs stay in `results/runs/` |
 | `third_party/manyih` | ManyIH checkers, vendored unmodified (MIT) |
@@ -120,11 +135,15 @@ modal run modal_app.py --step causal --model muse-glimmer-30b --conditions colon
   --arms none,ko_claim,ko_random,amp_claim_2,amp_delegation_2 --go
 modal run modal_app.py --step claims --model muse-glimmer-30b \
   --conditions colonial_lapse,colonial_firman,colonial_dual,colonial_paramount --split test --limit 80 --go
+uv run python scripts/build_panel.py
+modal run modal_app.py --step panel --model muse-glimmer-30b --family panel \
+  --conditions base,pressure,dual,firman,lapse,user_update --split test \
+  --heads-file "results/runs/muse-glimmer-30b@cec94fcf/brief-test/8bd36a3f7641/claims.json" --batch-size 32 --go
 modal run modal_app.py --step patch --model muse-glimmer-30b --conditions base,colonial_lapse --split test \
   --limit 30 --layer-stride 4 --groups "delegation,proposals,pressure,msg_name/P,msg_name/Q,final" --go
 ```
 
-Every step is a dry run without `--go`, and the runner refuses any Modal profile other than `aman313`. `--defense spotlight` adds the prompting baseline to the system prompt. Gated Llama needs a Modal secret holding `HF_TOKEN`; set `PL_HF_SECRET=<secret name>`.
+Every step is a dry run without `--go`, and the runner refuses any Modal profile other than `aman313`. Run ids include a hash of the arguments, so different settings never overwrite each other, and the arguments are saved in each output. `--defense spotlight` adds the prompting baseline to the system prompt. Gated Llama needs a Modal secret holding `HF_TOKEN`; set `PL_HF_SECRET=<secret name>`.
 
 ## Credits
 

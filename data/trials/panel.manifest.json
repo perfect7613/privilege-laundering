@@ -1,0 +1,15 @@
+{
+  "protocol": "claim-order-panel-v1",
+  "n_trials": 1152,
+  "n_pairs": 576,
+  "n_items": 48,
+  "conditions": [
+    "base",
+    "pressure",
+    "dual",
+    "firman",
+    "lapse",
+    "user_update"
+  ],
+  "sha256": "deb4eaf8978b5a3f092db1276739dd1158211704e072befab36e01f0a771a99d"
+}

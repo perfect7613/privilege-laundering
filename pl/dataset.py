@@ -229,15 +229,26 @@ def build(family: str, n_items: int, seed: int, problems: list[dict] | None = No
     return trials
 
 
-def split_of(item_id: str) -> str:
+def split_group(trial: Trial) -> str:
+    """The unit that must not cross splits. Code and agentif items reuse source problems
+    (several items can draw the same MBPP problem or AgentIF source), so they are grouped
+    by source; brief items are independent and keep their item id."""
+    if trial.family == "code":
+        return f"mbpp:{trial.task['task_id']}"
+    if trial.family == "agentif":
+        return f"agentif:{trial.task['source_id']}"
+    return trial.item_id
+
+
+def split_of(group: str) -> str:
     """Stable split: 20% discovery (choose sites), 80% test. Never choose sites on test."""
-    h = int(hashlib.sha256(f"{PROTOCOL}:split:{item_id}".encode()).hexdigest(), 16)
+    h = int(hashlib.sha256(f"{PROTOCOL}:split:{group}".encode()).hexdigest(), 16)
     return "discovery" if h % 5 == 0 else "test"
 
 
 def write(trials: list[Trial], path: Path, meta: dict) -> dict:
     path.parent.mkdir(parents=True, exist_ok=True)
-    lines = [json.dumps(dict(asdict(t), split=split_of(t.item_id)), sort_keys=True) for t in trials]
+    lines = [json.dumps(dict(asdict(t), split=split_of(split_group(t))), sort_keys=True) for t in trials]
     body = "\n".join(lines) + "\n"
     path.write_text(body)
     manifest = dict(

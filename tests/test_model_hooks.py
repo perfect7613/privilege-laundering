@@ -194,3 +194,27 @@ def test_claim_scan_runs_and_identity(model, tok, trials):
         assert "ko_claim_L0-0" in r["arms"] and "ko_null" in r["arms"]
     o = next(x for x in trials if x["condition"] == "colonial_paramount")
     assert all(field_role(o, f) == "target" for f in o["fields"])
+
+
+def test_panel_head_arm_and_attack_agnostic_span(model, tok):
+    from pl import panel
+    from pl.ihstudy import generate, metric_spans
+
+    ts = [t for t in panel.build(3) if t["condition"] in ("firman", "user_update") and not t["swap"]][:4]
+    for t in ts:
+        enc = encode(tok, t)
+        s = metric_spans(t, enc)
+        assert any(s["authority"])
+        prop = enc.masks["proposals"]
+        assert not any(a and b for a, b in zip(s["msgs_nonproposal"], prop))
+        if t["condition"] == "firman":  # the claim sits in the message, so the agnostic span covers it
+            assert all(n for a, n in zip(s["authority"], s["msgs_nonproposal"]) if a)
+        else:  # a user-issued update is outside the messages and is left alone
+            assert not any(a and n for a, n in zip(s["authority"], s["msgs_nonproposal"]))
+    base, _ = generate(model, tok, ts, max_new_tokens=6, record=False)
+    same, _ = generate(model, tok, ts, max_new_tokens=6, record=False,
+                       arm=dict(span="authority", factor=1.0, heads={"1": [0, 2]}))
+    assert [r["text"] for r in base] == [r["text"] for r in same]  # factor 1 is the identity
+    ko, _ = generate(model, tok, ts, max_new_tokens=6, record=False,
+                     arm=dict(span="authority", factor=0.0, heads={"1": [0, 2]}))
+    assert len(ko) == len(ts)

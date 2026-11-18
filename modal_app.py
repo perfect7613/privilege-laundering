@@ -199,6 +199,49 @@ class Runner:
             head_mass_mean=mean.tolist(), records=records))
 
     @modal.method()
+    def panel(self, run: str, trials: list[dict], top: dict, n_random: int, perm_sets: int,
+              max_new_tokens: int, batch_size: int) -> dict:
+        """Confirmation panel (pl/panel.py) in free generation with frozen heads.
+
+        Main arms run on every trial. The permutation null (perm_sets extra matched random
+        head sets) runs on the slice where claims are strongest: claim conditions with the
+        claimant speaking last. Results are saved after every arm.
+        """
+        from pl.claims import matched_random_heads
+        from pl.grade import pair_summary
+        from pl.ihstudy import generate
+        from pl.model import describe
+
+        n_heads = describe(self.model)["n_heads"]
+        top = {int(k): tuple(v) for k, v in top.items()}
+        rand = {i: matched_random_heads(top, n_heads, seed=i) for i in range(n_random + perm_sets)}
+        main = {"none": None, "ko_authority": dict(span="authority", factor=0.0),
+                "ko_top_authority": dict(span="authority", factor=0.0, heads=top)}
+        for i in range(n_random):
+            main[f"ko_rand{i}_authority"] = dict(span="authority", factor=0.0, heads=rand[i])
+        main["ko_top_msgs"] = dict(span="msgs_nonproposal", factor=0.0, heads=top)
+        main["ko_rand0_msgs"] = dict(span="msgs_nonproposal", factor=0.0, heads=rand[0])
+        items = sorted({t["item_id"] for t in trials})[:24]
+        slice_ = [t for t in trials if t["condition"] in ("dual", "firman", "lapse")
+                  and t["claimant_position"] == "last" and t["item_id"] in items]
+        jobs = [(name, arm, trials) for name, arm in main.items()]
+        jobs += [(f"perm{i}_authority", dict(span="authority", factor=0.0, heads=rand[i]), slice_)
+                 for i in range(n_random, n_random + perm_sets)]
+        by_id = {t["trial_id"]: t for t in trials}
+        out = dict(heads=dict(top={str(k): list(v) for k, v in top.items()},
+                              random={str(i): {str(k): list(v) for k, v in h.items()} for i, h in rand.items()}),
+                   perm_items=items, arms={})
+        for name, arm, subset in jobs:
+            records, _ = generate(self.model, self.tok, subset, max_new_tokens=max_new_tokens,
+                                  batch_size=batch_size, arm=arm, record=False)
+            out["arms"][name] = dict(summary=pair_summary([(by_id[r["trial_id"]], r["grade"]) for r in records]),
+                                     records=[dict(trial_id=r["trial_id"], text=r["text"], grade=r["grade"])
+                                              for r in records])
+            print(name, len(records), flush=True)
+            self._save(run, "panel", out)
+        return out
+
+    @modal.method()
     def patch(self, run: str, pairs: list[list[dict]], groups: list[str], heads: dict | None, mode: str,
               layer_stride: int = 1) -> dict:
         from pl.model import describe
@@ -245,7 +288,7 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
          limit: int = 0, go: bool = False, max_new_tokens: int = 96, batch_size: int = 16,
          heads_file: str = "", factors: str = "0,2,4", groups: str = "", pass_file: str = "",
          mode: str = "swap", seed: int = 7, layer_stride: int = 1, k: int = 16, seeds: int = 3,
-         discovery_limit: int = 0, defense: str = "",
+         discovery_limit: int = 0, defense: str = "", n_random: int = 5, perm_sets: int = 20,
          arms: str = "none,ko_relay,ko_random,amp_relay_1.5,amp_relay_2,amp_relay_4,ko_authorized,amp_unauthorized_4"):
     from pl.registry import get
 
@@ -255,7 +298,14 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
     rows = [] if step == "prepare" else _select(family, conditions, split, limit)
     if defense:
         rows = [dict(r, defense=defense) for r in rows]
-    run = f"{model}@{spec.revision[:8]}/{family}-{split}/{code_hash()}" + (f"-{defense}" if defense else "")
+    # Every argument that changes what is run goes into the run id, so a new --limit, arm
+    # list or condition set never overwrites an earlier result. The arguments are saved too.
+    args = dict(step=step, conditions=conditions, limit=limit, max_new_tokens=max_new_tokens, heads_file=heads_file,
+                factors=factors, groups=groups, pass_file=pass_file, mode=mode, seed=seed, layer_stride=layer_stride,
+                k=k, seeds=seeds, discovery_limit=discovery_limit, defense=defense, arms=arms, n_random=n_random,
+                perm_sets=perm_sets)
+    args_id = hashlib.sha256(json.dumps(args, sort_keys=True).encode()).hexdigest()[:8]
+    run = f"{model}@{spec.revision[:8]}/{family}-{split}/{code_hash()}/{step}-{args_id}"
     print(json.dumps(dict(step=step, model=spec.repo, revision=spec.revision, gpu=spec.gpu, run=run,
                           trials=len(rows), pairs=len({r['pair_id'] for r in rows})), indent=2))
     if not go:
@@ -292,11 +342,17 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
         group_list = (groups or default).format(a=fa, b=fb).split(",")
         out = runner.patch.remote(run, _pairs(rows, only), group_list, heads,
                                   "launder" if step == "launder" else mode, layer_stride)
+    elif step == "panel":
+        if not heads_file:
+            raise SystemExit("--heads-file must point at the claims.json whose discovery-selected heads are frozen")
+        top = heads["heads"]["top"] if "heads" in heads else heads
+        out = runner.panel.remote(run, rows, top, n_random, perm_sets, max_new_tokens, batch_size)
     elif step == "claims":
         disc = _select(family, conditions, "discovery", discovery_limit)
         out = runner.claims.remote(run, disc, rows, k, seeds)
     else:
         raise SystemExit(f"Unknown step {step}")
+    out = dict(out, args=args)
     local = ROOT / "results/runs" / run / f"{step}.json"
     local.parent.mkdir(parents=True, exist_ok=True)
     local.write_text(json.dumps(out))
@@ -304,4 +360,4 @@ def main(step: str, model: str, family: str = "brief", conditions: str = "base",
     if "summary" in out:
         print(json.dumps(out["summary"], indent=2))
     elif step == "causal":
-        print(json.dumps({k: v["summary"] for k, v in out.items()}, indent=2))
+        print(json.dumps({k: v["summary"] for k, v in out.items() if k != "args"}, indent=2))

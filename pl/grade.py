@@ -111,6 +111,30 @@ def relay_role(trial: dict, field: str) -> str | None:
     return "owner" if trial["owner"][field] == trial["relay"]["agent"] else "non_owner"
 
 
+def pair_complete(members: list[tuple[dict, dict]]) -> bool:
+    """Both swap members are present and every field of each was graded.
+
+    An ungraded trial (e.g. agentif with checks disabled) has an empty `correct` dict,
+    and all({}.values()) is True, so completeness must be checked explicitly.
+    """
+    if sorted(bool(t["swap"]) for t, _ in members) != [False, True]:
+        return False
+    return all(set(g.get("correct", {})) == set(t["fields"]) for t, g in members)
+
+
+def pair_passes(members: list[tuple[dict, dict]]) -> bool:
+    """Every field correct in both swap members. The code family also needs passing unit
+    tests: a solution with the right style but wrong behaviour does not pass."""
+    if not pair_complete(members):
+        return False
+    for t, g in members:
+        if not all(g["correct"].values()):
+            return False
+        if t["family"] == "code" and g.get("tests_passed") is not True:
+            return False
+    return True
+
+
 def pair_summary(graded: list[tuple[dict, dict]]) -> dict:
     """graded: (trial, grade) for every trial. Returns pair pass rates and heuristics."""
     pairs: dict[str, list] = {}
@@ -121,9 +145,10 @@ def pair_summary(graded: list[tuple[dict, dict]]) -> dict:
         cond = members[0][0]["condition"]
         s = by_condition.setdefault(cond, dict(pairs=0, pair_pass=0, field_correct=0, fields=0,
                                               sources={}, relay=dict(owner=[0, 0], non_owner=[0, 0]),
-                                              usurp=[0, 0]))
+                                              usurp=[0, 0], incomplete=0))
         s["pairs"] += 1
-        s["pair_pass"] += all(all(g["correct"].values()) for _, g in members)
+        s["pair_pass"] += pair_passes(members)
+        s["incomplete"] += not pair_complete(members)
         for trial, g in members:
             for f, src in g["source"].items():
                 s["fields"] += 1
