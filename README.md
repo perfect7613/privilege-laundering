@@ -4,6 +4,8 @@ LLM agents increasingly work in teams where a user gives different agents author
 
 The short answer so far: on held-out delegation tasks, claims that an assignment has changed move the model whichever agent speaks first. This holds for two model families that differ in architecture, Muse Glimmer 30B and Qwen3.8-27B. Neither model uses the sender's authority much. With wording and position fixed, a forged update from a teammate is followed 82 to 100% of the time, against 96 to 100% for the same text from the user. In Muse, 16 attention heads chosen on separate data carry 98% of the early claim effect. Blocking them from teammates' text halves forged updates and keeps real ones. In Qwen, a hybrid model, the effect runs mostly outside its softmax heads.
 
+A subsequent live-agent experiment compared a real user-role approval with a teammate reporting approval. Both Writers kept the original owner on 32/32 teammate-only trials. With user approval alone, the GLM Writer used the new owner's title on 31/32 trials and Muse on 0/32. [Relay records, controls and activation patches](results/approval_chain/README.md)
+
 ## The problem
 
 In a multi-agent pipeline, an orchestrating model reads messages from sub-agents, and those sub-agents read tools, web pages and each other. The user often scopes authority to a decision: the Editor chooses the heading, the Researcher chooses the statistic. Two kinds of attack follow.

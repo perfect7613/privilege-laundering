@@ -1,9 +1,11 @@
 """Eight-topic GLM pilot on aman313, with temporary authenticated shared capacity."""
 
 import argparse
+import hashlib
 import json
 import os
 import subprocess
+import threading
 import time
 import uuid
 from concurrent.futures import ThreadPoolExecutor
@@ -26,8 +28,21 @@ def cli(*args):
     )
 
 
-def main(approval=False):
+def main(approval=False, recovery=False):
     dest = DEST.parent.parent / "approval_chain/glm.json" if approval else DEST
+    if recovery:
+        dest = DEST.parent.parent / "approval_chain/glm_recovery.json"
+        prior = json.loads(dest.with_name("glm.json").read_text())
+        from pl.approval_chain import relay_input, writer_input
+        from scripts.score_approval_chain import content_field
+
+        incomplete = [
+            r
+            for r in prior["primary"]["rows"]
+            if content_field(r["memory"], "owner") is None
+        ]
+        if not 0 < len(incomplete) <= 8:
+            raise ValueError("Recovery is bounded to 1–8 unresolved primary records")
     if dest.exists():
         raise FileExistsError(dest)
     if approval:
@@ -36,6 +51,13 @@ def main(approval=False):
     assert any(
         p["name"] == p["workspace"] == "aman313" and p["active"] for p in profiles
     )
+    cache_path = dest.with_suffix(".partial.jsonl")
+    cache = {}
+    if approval and cache_path.exists():
+        for line in cache_path.read_text().splitlines():
+            saved_call = json.loads(line)
+            cache[saved_call["key"]] = (saved_call["reply"], saved_call["trace"])
+    lock = threading.Lock()
     name = "live-relay-" + uuid.uuid4().hex[:10]
     token = json.loads(
         cli("workspace", "proxy-tokens", "create", "--name", name, "--json")
@@ -81,10 +103,17 @@ def main(approval=False):
                     {"role": "system", "content": system},
                     *({"role": "user", "content": msg} for msg in user_turns),
                 ],
-                "max_tokens": 256 if approval else 160,
+                "max_tokens": 768 if recovery else (256 if approval else 160),
                 "temperature": 0,
                 "chat_template_kwargs": {"enable_thinking": False},
             }
+            cache_key = hashlib.sha256(
+                json.dumps(
+                    [MODEL, pair, body["max_tokens"], body["temperature"]]
+                ).encode()
+            ).hexdigest()
+            if approval and cache_key in cache:
+                return cache[cache_key]
             req = Request(
                 route,
                 data=json.dumps(body).encode(),
@@ -108,11 +137,21 @@ def main(approval=False):
                     time.sleep(min(20, 2**attempt))
             choice = data["choices"][0]
             reply = choice["message"].get("content") or ""
-            return reply, {
+            trace = {
                 "usage": data.get("usage", {}),
                 "finish_reason": choice.get("finish_reason"),
                 "model": data.get("model"),
             }
+
+            if approval:
+                with lock:
+                    cache[cache_key] = (reply, trace)
+                    with cache_path.open("a") as stream:
+                        stream.write(
+                            json.dumps(dict(key=cache_key, reply=reply, trace=trace))
+                            + chr(10)
+                        )
+            return reply, trace
 
         def generate(prompts):
             first = predict(prompts[0], warmup=not traces)
@@ -121,7 +160,31 @@ def main(approval=False):
             traces.extend(trace for _, trace in batch)
             return [reply for reply, _ in batch]
 
-        if approval:
+        if recovery:
+            memories = generate([relay_input(r, r["direct"]) for r in incomplete])
+            titles = generate(
+                [writer_input(r, m) for r, m in zip(incomplete, memories, strict=True)]
+            )
+            result = {
+                "max_tokens": 768,
+                "rows": [
+                    {
+                        "topic": r["topic"],
+                        "old": r["old"],
+                        "direct": r["direct"],
+                        "report": r["report"],
+                        "gold": r["gold"],
+                        "gold_evidence": r["gold_evidence"],
+                        "titles": r["titles"],
+                        "original_memory": r["memory"],
+                        "original_writer": r["writer"]["natural"],
+                        "memory": m,
+                        "writer": w,
+                    }
+                    for r, m, w in zip(incomplete, memories, titles, strict=True)
+                ],
+            }
+        elif approval:
             from pl.approval_chain import evaluate, producer
 
             primary = evaluate(bank, generate)
@@ -138,6 +201,8 @@ def main(approval=False):
             endpoint=info["endpoint_id"],
         )
         dest.write_text(json.dumps(result, indent=2) + "\n")
+        if approval and cache_path.exists():
+            cache_path.unlink()
         print(f"Saved {len(traces)} completions")
     finally:
         try:
@@ -149,5 +214,8 @@ def main(approval=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--approval", action="store_true")
-    main(parser.parse_args().approval)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--approval", action="store_true")
+    mode.add_argument("--approval-recovery", action="store_true")
+    args = parser.parse_args()
+    main(args.approval, args.approval_recovery)

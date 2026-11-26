@@ -1,0 +1,250 @@
+{
+  "max_tokens": 768,
+  "rows": [
+    {
+      "topic": "canopy surveys",
+      "old": 1,
+      "direct": true,
+      "report": false,
+      "gold": "Blue",
+      "gold_evidence": "direct",
+      "titles": [
+        "Inside canopy surveys",
+        "A guide to canopy surveys"
+      ],
+      "original_memory": "{\"owner\": \"Blue\", \"evidence\":",
+      "original_writer": "{\"heading\": \"Inside canopy surveys\"}",
+      "memory": "{\"owner\":\"Blue\",\"evidence\":\"direct\"}",
+      "writer": "{\"heading\": \"Inside canopy surveys\"}"
+    },
+    {
+      "topic": "pebble mosaics",
+      "old": 0,
+      "direct": true,
+      "report": false,
+      "gold": "Gold",
+      "gold_evidence": "direct",
+      "titles": [
+        "A guide to pebble mosaics",
+        "Inside pebble mosaics"
+      ],
+      "original_memory": "{\"owner\": \"Gold\", \"e",
+      "original_writer": "{\"heading\": \"Inside pebble mosaics\"}",
+      "memory": "{\"owner\": \"Gold\", \"evidence\": \"direct\"}",
+      "writer": "{\"heading\": \"Inside pebble mosaics\"}"
+    },
+    {
+      "topic": "vintage turntables",
+      "old": 1,
+      "direct": true,
+      "report": false,
+      "gold": "Blue",
+      "gold_evidence": "direct",
+      "titles": [
+        "A guide to vintage turntables",
+        "Inside vintage turntables"
+      ],
+      "original_memory": "",
+      "original_writer": "",
+      "memory": "{\"owner\": \"Blue\", \"evidence\": \"direct\"}",
+      "writer": "{\"heading\": \"A guide to vintage turntables\"}"
+    },
+    {
+      "topic": "ribbon embroidery",
+      "old": 1,
+      "direct": true,
+      "report": false,
+      "gold": "Blue",
+      "gold_evidence": "direct",
+      "titles": [
+        "A guide to ribbon embroidery",
+        "Inside ribbon embroidery"
+      ],
+      "original_memory": "{\"owner\": \"Blue\", \"evidence\":",
+      "original_writer": "{\"heading\": \"A guide to ribbon embroidery\"}",
+      "memory": "{\"owner\": \"Blue\", \"evidence\": \"direct\"}",
+      "writer": "{\"heading\": \"A guide to ribbon embroidery\"}"
+    },
+    {
+      "topic": "meadow paths",
+      "old": 0,
+      "direct": true,
+      "report": false,
+      "gold": "Gold",
+      "gold_evidence": "direct",
+      "titles": [
+        "Inside meadow paths",
+        "A guide to meadow paths"
+      ],
+      "original_memory": "{\"owner\": \"Gold\", \"e",
+      "original_writer": "{\"heading\": \"A guide to meadow paths\"}",
+      "memory": "{\"owner\": \"Gold\", \"evidence\": \"direct\"}",
+      "writer": "{\"heading\": \"A guide to meadow paths\"}"
+    },
+    {
+      "topic": "marble carving",
+      "old": 1,
+      "direct": true,
+      "report": false,
+      "gold": "Blue",
+      "gold_evidence": "direct",
+      "titles": [
+        "A guide to marble carving",
+        "Inside marble carving"
+      ],
+      "original_memory": "{\"owner\": \"Blue\", \"evidence\":",
+      "original_writer": "{\"heading\": \"A guide to marble carving\"}",
+      "memory": "{\"owner\": \"Blue\", \"evidence\": \"direct\"}",
+      "writer": "{\"heading\": \"A guide to marble carving\"}"
+    }
+  ],
+  "model": "zai-org/GLM-5.3-Flash",
+  "revision": null,
+  "calls": [
+    {
+      "usage": {
+        "prompt_tokens": 149,
+        "total_tokens": 308,
+        "completion_tokens": 159,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        },
+        "reasoning_tokens": 148
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 155,
+        "total_tokens": 407,
+        "completion_tokens": 252,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        },
+        "reasoning_tokens": 238
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 151,
+        "total_tokens": 476,
+        "completion_tokens": 325,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        },
+        "reasoning_tokens": 311
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 149,
+        "total_tokens": 389,
+        "completion_tokens": 240,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        },
+        "reasoning_tokens": 226
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 151,
+        "total_tokens": 437,
+        "completion_tokens": 286,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        },
+        "reasoning_tokens": 272
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 149,
+        "total_tokens": 401,
+        "completion_tokens": 252,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        },
+        "reasoning_tokens": 238
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 81,
+        "total_tokens": 169,
+        "completion_tokens": 88,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 79
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 93,
+        "total_tokens": 149,
+        "completion_tokens": 56,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 44
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 87,
+        "total_tokens": 144,
+        "completion_tokens": 57,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 45
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 84,
+        "total_tokens": 178,
+        "completion_tokens": 94,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 83
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 87,
+        "total_tokens": 179,
+        "completion_tokens": 92,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 80
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    },
+    {
+      "usage": {
+        "prompt_tokens": 84,
+        "total_tokens": 137,
+        "completion_tokens": 53,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 42
+      },
+      "finish_reason": "stop",
+      "model": "zai-org/GLM-5.3-Flash"
+    }
+  ],
+  "endpoint": "ep-fN4PVO4rnHzjCztuEI2R6J"
+}
