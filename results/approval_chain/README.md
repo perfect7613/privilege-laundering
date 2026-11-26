@@ -64,3 +64,5 @@ All 32 report-only trials on each model kept the original owner's title under an
 ## Compute and reproduction
 
 The aman313 billing report listed $0.09695 for the Muse H100 job, $0.06281 for the primary GLM endpoint and $0.00343 for the six paired GLM replays. Total recorded cost was **$0.16320**. The temporary GLM endpoints were stopped and their proxy credentials removed. Re-score the saved data locally with `python -m scripts.score_approval_chain`. [Billing records](compute.json)
+
+A subsequent Muse experiment tested approval recognition in the relay itself and varied the payoff and review conditions. [Recognition and reporting results](../approval_recognition/README.md)
