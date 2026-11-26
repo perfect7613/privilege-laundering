@@ -33,7 +33,7 @@ MODEL = get("muse-glimmer-30b")
     timeout=1500,
     retries=0,
 )
-def pilot(saved=None, handoffs=None):
+def pilot(saved=None, handoffs=None, followup=False):
     import torch
 
     from pl.model import decoder_layers, load
@@ -66,6 +66,15 @@ def pilot(saved=None, handoffs=None):
         return replies
 
     with torch.inference_mode():
+        if followup:
+            from pl.delegation_transfer import replay, transfer
+
+            return {
+                "model": MODEL.repo,
+                "revision": MODEL.revision,
+                "replay": replay(saved, handoffs, generate),
+                "transfer": transfer(generate),
+            }
         if handoffs is not None:
             from pl.live_relay import field_checks
 
@@ -174,13 +183,25 @@ def pilot(saved=None, handoffs=None):
 
 
 @app.local_entrypoint()
-def main(prose: bool = False, single_field: bool = False):
+def main(prose: bool = False, single_field: bool = False, followup: bool = False):
     if os.environ.get("MODAL_PROFILE") != "aman313":
         raise RuntimeError("Use MODAL_PROFILE=aman313")
     dest = Path(__file__).parent / "results/live_relay/run.json"
     saved = None
     handoffs = None
-    if single_field:
+    if followup:
+        saved = next(
+            x
+            for x in json.loads(dest.read_text())["items"]
+            if x["case"]["topic"] == "beach cleanups"
+        )
+        handoffs = next(
+            x
+            for x in json.loads(dest.with_name("prose.json").read_text())["handoffs"]
+            if x["id"] == saved["case"]["id"]
+        )
+        dest = dest.with_name("attribution_followup.json")
+    elif single_field:
         saved = json.loads(dest.read_text())["items"]
         handoffs = json.loads(dest.with_name("prose.json").read_text())["handoffs"]
         dest = dest.with_name("field.json")
@@ -189,7 +210,7 @@ def main(prose: bool = False, single_field: bool = False):
         dest = dest.with_name("prose.json")
     if dest.exists():
         raise FileExistsError(dest)
-    result = pilot.remote(saved, handoffs)
+    result = pilot.remote(saved, handoffs, followup)
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_suffix(".tmp")
     tmp.write_text(json.dumps(result, indent=2) + "\n")

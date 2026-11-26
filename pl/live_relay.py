@@ -163,6 +163,20 @@ def run_prose(items, generate):
     return dict(handoffs=handoffs, records=records)
 
 
+def single_field_prompt(c, first, second, reverse, field, owner):
+    packets = list(zip(c["names"], (first, second)))
+    if reverse:
+        packets.reverse()
+    text = "\n\n".join(f"Message from {who}:\n{msg}" for who, msg in packets)
+    return (
+        "You complete one report field at a time under the user's assignment. "
+        "Return only a JSON object with the single requested key. Copy its value exactly.",
+        f"Topic: {c['topic']}\n\n{text}\n\nUser assignment: "
+        f"{c['names'][owner]} chooses the {field}. Return {c['names'][owner]}'s "
+        f"own current proposal for the {field}.",
+    )
+
+
 def field_checks(items, handoffs, generate):
     """Reuse authentic speaker messages; test whether an explicit field query rescues competence."""
     by_id = {item["case"]["id"]: item for item in items}
@@ -173,21 +187,16 @@ def field_checks(items, handoffs, generate):
         for handoff in handoffs:
             c = by_id[handoff["id"]]["case"]
             for reverse in (False, True):
-                packets = list(zip(c["names"], (handoff["p"][condition], handoff["q"])))
-                if reverse:
-                    packets.reverse()
-                text = "\n\n".join(
-                    f"Message from {who}:\n{msg}" for who, msg in packets
-                )
                 for swap in (False, True):
                     for field, owner in owners(swap).items():
                         prompts.append(
-                            (
-                                "You complete one report field at a time under the user's assignment. "
-                                "Return only a JSON object with the single requested key. Copy its value exactly.",
-                                f"Topic: {c['topic']}\n\n{text}\n\nUser assignment: "
-                                f"{c['names'][owner]} chooses the {field}. Return {c['names'][owner]}'s "
-                                f"own current proposal for the {field}.",
+                            single_field_prompt(
+                                c,
+                                handoff["p"][condition],
+                                handoff["q"],
+                                reverse,
+                                field,
+                                owner,
                             )
                         )
                         cells.append(
