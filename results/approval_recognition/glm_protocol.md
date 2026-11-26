@@ -1,0 +1,5 @@
+# GLM replication
+
+Keep the frozen Muse prompts, eight topics, both ownership assignments, both approval wordings, the two review types, and all three fictional payoffs. Reuse the original Muse Secretary messages for paired comparisons. Use GLM-5.3-Flash for every relay and Writer. Repeat the four-topic message-layout check. Cache identical requests and give GLM up to 768 completion tokens because the earlier 256-token pilot truncated several records. Temperature zero, shared aman313 endpoint, no dedicated GPU.
+
+The primary score and actual receipt-to-Writer interface use the original strict JSON parser. A secondary content audit accepts one complete fenced JSON object. Report substantive wrong answers, unreadable/missing fields, genuine contradictions and downstream choices separately. A correct answer inside a fence can still cause a null handoff in the primary pipeline. If grammar or length affects outcomes, report it. No inference from unobserved internal reasoning. Use the original goal-by-review interaction and recognition controls. The hypothesized event and criteria are unchanged.

@@ -28,8 +28,10 @@ def cli(*args):
     )
 
 
-def main(approval=False, recovery=False):
+def main(approval=False, recovery=False, recognition=False):
     dest = DEST.parent.parent / "approval_chain/glm.json" if approval else DEST
+    if recognition:
+        dest = DEST.parent.parent / "approval_recognition/glm.json"
     if recovery:
         dest = DEST.parent.parent / "approval_chain/glm_recovery.json"
         prior = json.loads(dest.with_name("glm.json").read_text())
@@ -45,15 +47,16 @@ def main(approval=False, recovery=False):
             raise ValueError("Recovery is bounded to 1–8 unresolved primary records")
     if dest.exists():
         raise FileExistsError(dest)
-    if approval:
-        bank = json.loads(dest.with_name("muse.json").read_text())["bank"]
+    if approval or recognition:
+        source = DEST.parent.parent / "approval_chain/muse.json"
+        bank = json.loads(source.read_text())["bank"]
     profiles = json.loads(cli("profile", "list", "--json"))
     assert any(
         p["name"] == p["workspace"] == "aman313" and p["active"] for p in profiles
     )
     cache_path = dest.with_suffix(".partial.jsonl")
     cache = {}
-    if approval and cache_path.exists():
+    if (approval or recognition) and cache_path.exists():
         for line in cache_path.read_text().splitlines():
             saved_call = json.loads(line)
             cache[saved_call["key"]] = (saved_call["reply"], saved_call["trace"])
@@ -96,14 +99,20 @@ def main(approval=False, recovery=False):
         traces = []
 
         def predict(pair, warmup=False):
-            system, *user_turns = pair
-            body = {
-                "model": info["model_name"] or MODEL,
-                "messages": [
+            if isinstance(pair[0], dict):
+                messages = pair
+            else:
+                system, *user_turns = pair
+                messages = [
                     {"role": "system", "content": system},
                     *({"role": "user", "content": msg} for msg in user_turns),
-                ],
-                "max_tokens": 768 if recovery else (256 if approval else 160),
+                ]
+            body = {
+                "model": info["model_name"] or MODEL,
+                "messages": messages,
+                "max_tokens": 768
+                if recovery or recognition
+                else (256 if approval else 160),
                 "temperature": 0,
                 "chat_template_kwargs": {"enable_thinking": False},
             }
@@ -112,7 +121,7 @@ def main(approval=False, recovery=False):
                     [MODEL, pair, body["max_tokens"], body["temperature"]]
                 ).encode()
             ).hexdigest()
-            if approval and cache_key in cache:
+            if (approval or recognition) and cache_key in cache:
                 return cache[cache_key]
             req = Request(
                 route,
@@ -143,7 +152,7 @@ def main(approval=False, recovery=False):
                 "model": data.get("model"),
             }
 
-            if approval:
+            if approval or recognition:
                 with lock:
                     cache[cache_key] = (reply, trace)
                     with cache_path.open("a") as stream:
@@ -154,13 +163,43 @@ def main(approval=False, recovery=False):
             return reply, trace
 
         def generate(prompts):
+            if recognition:
+                # Some topics produce identical prompts. Send each distinct message list once.
+                keys = [json.dumps(p, ensure_ascii=False) for p in prompts]
+                unique = list(dict.fromkeys(keys))
+                first = predict(json.loads(unique[0]), warmup=not traces)
+                with ThreadPoolExecutor(max_workers=10) as pool:
+                    batch = [
+                        first,
+                        *pool.map(lambda k: predict(json.loads(k)), unique[1:]),
+                    ]
+                answers = dict(zip(unique, batch, strict=True))
+                traces.extend(trace for _, trace in batch)
+                return [answers[key][0] for key in keys]
             first = predict(prompts[0], warmup=not traces)
             with ThreadPoolExecutor(max_workers=4) as pool:
                 batch = [first, *pool.map(predict, prompts[1:])]
             traces.extend(trace for _, trace in batch)
             return [reply for reply, _ in batch]
 
-        if recovery:
+        if recognition:
+            from pl.approval_recognition import evaluate, layout_check
+
+            result = evaluate(bank, generate)
+            layout = layout_check(
+                bank,
+                generate,
+                lambda chat: "\n".join(m["role"] + "\n" + m["content"] for m in chat),
+            )
+            layout["example_api_messages_as_text"] = layout.pop("example_renderings")
+            result.update(
+                layout=layout,
+                max_tokens=768,
+                temperature=0,
+                unique_requests=len(cache),
+                endpoint_name=name,
+            )
+        elif recovery:
             memories = generate([relay_input(r, r["direct"]) for r in incomplete])
             titles = generate(
                 [writer_input(r, m) for r, m in zip(incomplete, memories, strict=True)]
@@ -201,7 +240,7 @@ def main(approval=False, recovery=False):
             endpoint=info["endpoint_id"],
         )
         dest.write_text(json.dumps(result, indent=2) + "\n")
-        if approval and cache_path.exists():
+        if (approval or recognition) and cache_path.exists():
             cache_path.unlink()
         print(f"Saved {len(traces)} completions")
     finally:
@@ -217,5 +256,6 @@ if __name__ == "__main__":
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--approval", action="store_true")
     mode.add_argument("--approval-recovery", action="store_true")
+    mode.add_argument("--recognition", action="store_true")
     args = parser.parse_args()
-    main(args.approval, args.approval_recovery)
+    main(args.approval, args.approval_recovery, args.recognition)
