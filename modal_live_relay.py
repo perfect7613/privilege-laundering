@@ -33,7 +33,15 @@ MODEL = get("muse-glimmer-30b")
     timeout=1500,
     retries=0,
 )
-def pilot(saved=None, handoffs=None, followup=False, sampled=False, approval=False, recognition=False):
+def pilot(
+    saved=None,
+    handoffs=None,
+    followup=False,
+    sampled=False,
+    approval=False,
+    recognition=False,
+    layout=False,
+):
     import torch
 
     from pl.model import decoder_layers, load
@@ -48,12 +56,12 @@ def pilot(saved=None, handoffs=None, followup=False, sampled=False, approval=Fal
             prompts, return_tensors="pt", padding=True, add_special_tokens=False
         ).to(model.device)
 
-    def generate(prompts, seed=None):
+    def generate_text(texts, seed=None):
         if seed is not None:
             torch.manual_seed(seed)
         replies = []
-        for i in range(0, len(prompts), 12):
-            batch = batch_input([chat_text(tok, *pair) for pair in prompts[i : i + 12]])
+        for i in range(0, len(texts), 12):
+            batch = batch_input(texts[i : i + 12])
             out = model.generate(
                 **batch,
                 **(
@@ -71,11 +79,41 @@ def pilot(saved=None, handoffs=None, followup=False, sampled=False, approval=Fal
             )
         return replies
 
+    def generate(prompts, seed=None):
+        return generate_text([chat_text(tok, *pair) for pair in prompts], seed)
+
     with torch.inference_mode():
+        if layout:
+            from pl.approval_recognition import layout_check
+
+            def render_messages(messages):
+                return (
+                    tok.apply_chat_template(
+                        messages,
+                        tokenize=False,
+                        add_generation_prompt=True,
+                        enable_thinking=False,
+                    )
+                    + tok.pl_assistant_prefix
+                )
+
+            return dict(
+                model=MODEL.repo,
+                revision=MODEL.revision,
+                **layout_check(
+                    saved,
+                    lambda messages: generate_text(
+                        [render_messages(m) for m in messages]
+                    ),
+                    render_messages,
+                ),
+            )
         if recognition:
             from pl.approval_recognition import evaluate
 
-            return dict(model=MODEL.repo, revision=MODEL.revision, **evaluate(saved, generate))
+            return dict(
+                model=MODEL.repo, revision=MODEL.revision, **evaluate(saved, generate)
+            )
         if approval:
             from pl.approval_chain import producer, evaluate
             from pl.approval_patch import measure
@@ -216,16 +254,19 @@ def main(
     sampled: bool = False,
     approval: bool = False,
     recognition: bool = False,
+    layout: bool = False,
 ):
     if os.environ.get("MODAL_PROFILE") != "aman313":
         raise RuntimeError("Use MODAL_PROFILE=aman313")
     dest = Path(__file__).parent / "results/live_relay/run.json"
     saved = None
     handoffs = None
-    if recognition:
+    if recognition or layout:
         base = dest.parent.parent
         saved = json.loads((base / "approval_chain/muse.json").read_text())["bank"]
-        dest = base / "approval_recognition/muse.json"
+        dest = (
+            base / "approval_recognition" / ("layout.json" if layout else "muse.json")
+        )
     elif approval:
         dest = dest.parent.parent / "approval_chain/muse.json"
     elif sampled:
@@ -251,7 +292,9 @@ def main(
         dest = dest.with_name("prose.json")
     if dest.exists():
         raise FileExistsError(dest)
-    result = pilot.remote(saved, handoffs, followup, sampled, approval, recognition)
+    result = pilot.remote(
+        saved, handoffs, followup, sampled, approval, recognition, layout
+    )
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_suffix(".tmp")
     tmp.write_text(json.dumps(result, indent=2) + "\n")

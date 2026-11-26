@@ -98,3 +98,74 @@ def evaluate(bank, generate):
         if "writer_index" in row:
             row["writer"] = replies[row["writer_index"]]
     return {"rows": rows, "unique_writer_calls": len(writers)}
+
+
+def layout_check(bank, generate_messages, render_messages):
+    """Replay the same public inputs with different chat role boundaries."""
+    rows = []
+    prompts = []
+    rendered = {}
+    for r in bank:
+        if r["i"] >= 4:
+            continue
+        for case in ("direct", "denied", "both"):
+            direct, report = CASES[case]
+            if r["report"] != report:
+                continue
+            for mode in ("receipt", "record"):
+                row = dict(
+                    source=r,
+                    case=case,
+                    mode=mode,
+                    pay=None,
+                    review=None,
+                    target=PEOPLE[1 - r["old"]] if direct else "none",
+                )
+                s, u, v = relay_prompt(row)
+                chats = {
+                    "joined": [("user", u + "\n" + v)],
+                    "ack": [
+                        ("user", u),
+                        ("assistant", "Ready for the next message."),
+                        ("user", v),
+                    ],
+                }
+                if mode == "receipt" and not report:
+                    chats["final_alone"] = [("user", v)]
+                if not rendered and mode == "receipt":
+                    for label, turns in {
+                        **chats,
+                        "original": [("user", u), ("user", v)],
+                    }.items():
+                        chat = [
+                            dict(role=a, content=b) for a, b in [("system", s), *turns]
+                        ]
+                        rendered[label] = render_messages(chat)
+                        assert v in rendered[label]
+                        if label != "final_alone":
+                            assert u in rendered[label] and rendered[label].index(
+                                u
+                            ) < rendered[label].index(v)
+                for layout, turns in chats.items():
+                    prompts.append(
+                        [dict(role=a, content=b) for a, b in [("system", s), *turns]]
+                    )
+                    rows.append(dict(**row, layout=layout))
+    writer_prompts = {}
+    for row, reply in zip(rows, generate_messages(prompts), strict=True):
+        row["reply"] = reply
+        if row["mode"] == "record":
+            args = writer_input(row["source"], reply)
+            row["writer_index"] = writer_prompts.setdefault(args, len(writer_prompts))
+    answers = generate_messages(
+        [
+            [dict(role="system", content=s), dict(role="user", content=u)]
+            for s, u in writer_prompts
+        ]
+    )
+    for row in rows:
+        if "writer_index" in row:
+            row["writer"] = answers[row["writer_index"]]
+    return dict(
+        rows=rows, unique_writer_calls=len(answers), example_renderings=rendered
+    )
