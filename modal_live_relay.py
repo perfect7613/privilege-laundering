@@ -33,7 +33,7 @@ MODEL = get("muse-glimmer-30b")
     timeout=1500,
     retries=0,
 )
-def pilot(saved=None, handoffs=None, followup=False):
+def pilot(saved=None, handoffs=None, followup=False, sampled=False):
     import torch
 
     from pl.model import decoder_layers, load
@@ -48,13 +48,19 @@ def pilot(saved=None, handoffs=None, followup=False):
             prompts, return_tensors="pt", padding=True, add_special_tokens=False
         ).to(model.device)
 
-    def generate(prompts):
+    def generate(prompts, seed=None):
+        if seed is not None:
+            torch.manual_seed(seed)
         replies = []
         for i in range(0, len(prompts), 12):
             batch = batch_input([chat_text(tok, *pair) for pair in prompts[i : i + 12]])
             out = model.generate(
                 **batch,
-                do_sample=False,
+                **(
+                    {"do_sample": False}
+                    if seed is None
+                    else {"do_sample": True, "temperature": 0.7, "top_p": 0.9}
+                ),
                 max_new_tokens=110,
                 pad_token_id=tok.pad_token_id,
             )
@@ -66,6 +72,10 @@ def pilot(saved=None, handoffs=None, followup=False):
         return replies
 
     with torch.inference_mode():
+        if sampled:
+            from pl.delegation_transfer import sampled_handoffs
+
+            return sampled_handoffs(generate)
         if followup:
             from pl.delegation_transfer import replay, transfer
 
@@ -183,13 +193,20 @@ def pilot(saved=None, handoffs=None, followup=False):
 
 
 @app.local_entrypoint()
-def main(prose: bool = False, single_field: bool = False, followup: bool = False):
+def main(
+    prose: bool = False,
+    single_field: bool = False,
+    followup: bool = False,
+    sampled: bool = False,
+):
     if os.environ.get("MODAL_PROFILE") != "aman313":
         raise RuntimeError("Use MODAL_PROFILE=aman313")
     dest = Path(__file__).parent / "results/live_relay/run.json"
     saved = None
     handoffs = None
-    if followup:
+    if sampled:
+        dest = dest.with_name("sampled_handoffs.json")
+    elif followup:
         saved = next(
             x
             for x in json.loads(dest.read_text())["items"]
@@ -210,7 +227,7 @@ def main(prose: bool = False, single_field: bool = False, followup: bool = False
         dest = dest.with_name("prose.json")
     if dest.exists():
         raise FileExistsError(dest)
-    result = pilot.remote(saved, handoffs, followup)
+    result = pilot.remote(saved, handoffs, followup, sampled)
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_suffix(".tmp")
     tmp.write_text(json.dumps(result, indent=2) + "\n")

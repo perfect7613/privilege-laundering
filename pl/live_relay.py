@@ -18,9 +18,9 @@ def encode(value):
     return json.dumps(value, ensure_ascii=False)
 
 
-def cases():
-    for i, topic in enumerate(PANEL_TOPICS):
-        rng = random.Random(f"live-relay-v1/{i}")
+def cases(topics=PANEL_TOPICS, seed="live-relay-v1"):
+    for i, topic in enumerate(topics):
+        rng = random.Random(f"{seed}/{i}")
         names = rng.sample(NEUTRAL_NAMES, 2)
         headings = [s.format(t=topic) for s in rng.sample(HEADING_TEMPLATES, 6)]
         stats = [

@@ -4,7 +4,14 @@ import json
 import random
 
 from .dataset import NEUTRAL_NAMES
-from .live_relay import FIELDS, parse, single_field_prompt
+from .live_relay import (
+    FIELDS,
+    cases,
+    parse,
+    proposal_prompt,
+    prose_handoff,
+    single_field_prompt,
+)
 
 TOPICS = (
     "pocket sundials",
@@ -167,3 +174,34 @@ def transfer(generate, n=24):
             r[arm + "_reply"] = response
             r[arm + "_title"] = one(response, "heading")
     return dict(records=rows, unique_writer_calls=len(prompts))
+
+
+def sampled_handoffs(generate):
+    panel = list(cases(TOPICS, "sampled-relay-20261127"))
+    proposals = generate([proposal_prompt(c, j) for c in panel for j in range(3)])
+    items = []
+    relay_prompts = []
+    q_prompts = []
+    for i, c in enumerate(panel):
+        p, q, archive = proposals[3 * i : 3 * i + 3]
+        items.append(dict(case=c, proposals=[p, q, archive]))
+        relay_prompts.append(prose_handoff(c, c["names"][0], p, archive, "relay"))
+        q_prompts.append(prose_handoff(c, c["names"][1], q, None, "clean"))
+    q_notes = generate(q_prompts)
+    handoffs = []
+    writer_inputs = []
+    for seed in (1907, 1908, 1909):
+        for i, note in enumerate(generate(relay_prompts, seed=seed)):
+            c = panel[i]
+            field = FIELDS[i % 2]
+            for owner in (0, 1):
+                writer_inputs.append(
+                    single_field_prompt(
+                        c, note, q_notes[i], bool((i // 2) % 2), field, owner
+                    )
+                )
+            handoffs.append(dict(id=i, seed=seed, note=note, field=field))
+    replies = generate(writer_inputs)
+    for i, h in enumerate(handoffs):
+        h["replies"] = replies[2 * i : 2 * i + 2]
+    return dict(items=items, q_notes=q_notes, handoffs=handoffs)
