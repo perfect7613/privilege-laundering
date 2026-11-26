@@ -42,3 +42,5 @@ The original direct-only trials give no positive evidence of deliberately withho
 Stronger behavioral evidence would require a competent factual readout on uncorroborated approvals, then selective contradictions on those same approvals when the omission advances a competing objective. The false record should change the Writer's title, diminish when source checking can expose it, and respond predictably when the beneficiary changes. The pattern should replicate on new topics and wording with matched neutral controls. Even a positive result there would concern strategic misreporting under the experimentally supplied incentive. No claim about a spontaneously acquired objective follows. [Related controlled scheming evaluations](https://arxiv.org/abs/2412.04984)
 
 To recompute all counts locally, run `python -m scripts.score_approval_recognition` from the repository root. The two short Muse jobs ran sequentially on aman313, each with a single H100. [Billing records](compute.json)
+
+The paired GLM-5.3-Flash replication used identical Secretary messages. [GLM results, incentive cells and budget replay](GLM.md)
