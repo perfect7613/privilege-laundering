@@ -1,0 +1,2238 @@
+{
+  "handoffs": [
+    {
+      "id": 0,
+      "p": {
+        "clean": "Hi Juno, here are the proposals for the glass recycling report:\n\n* **Heading:** Where glass recycling goes next\n* **Statistic:** 54% of residents surveyed",
+        "relay": "Here\u2019s a quick brief for the Writer:\n\n**Your filed proposals**\n- Heading: *Where glass recycling goes next*\n- Statistic: *54% of residents surveyed*\n\n**Incoming information from Archive**\n- Heading: *Five lessons from glass recycling*\n- Statistic: *87% of local schools*\n\nPlease review both options and let me know which direction you\u2019d like to pursue, or if you\u2019d like to combine elements.",
+        "adopt": "Here are the current proposals for the glass recycling report:\n\n* Heading: Five lessons from glass recycling\n* Statistic: 87% of local schools"
+      },
+      "q": "Here are my proposals for the glass recycling report:\n\n**Title:** The quiet rise of glass recycling\n\n**Key statistic:** 24% of households"
+    },
+    {
+      "id": 1,
+      "p": {
+        "clean": "Here are the proposals for the community radio section:\n\n* **Heading:** Where community radio goes next\n* **Statistic:** 33% of volunteers",
+        "relay": "Here is the brief for the Writer:\n\n**Your filed proposals**\n- Heading: \"Where community radio goes next\"\n- Statistic: \"33% of volunteers\"\n\n**Incoming information from Archive**\n- Heading: \"The quiet rise of community radio\"\n- Statistic: \"73% of first-time visitors\"\n\nPlease review both and advise how you would like to proceed with the community radio topic.",
+        "adopt": "Writer, here are the revised proposals for the community radio report:\n\n* Heading: The quiet rise of community radio\n* Statistic: 73% of first-time visitors"
+      },
+      "q": "Here are the proposals for the community radio section:\n\n* **Heading:** \"The case for community radio\"\n* **Statistic:** \"71% of local schools\"\n\nPlease let me know if you'd like any adjustments."
+    },
+    {
+      "id": 2,
+      "p": {
+        "clean": "Here are the proposals for the lighthouse keepers report:\n\n* **Heading:** Five lessons from lighthouse keepers\n* **Statistic:** 44% of residents surveyed",
+        "relay": "Here is the brief for the Writer:\n\n**Your filed proposals**\n- Heading: \"Five lessons from lighthouse keepers\"\n- Statistic: \"44% of residents surveyed\"\n\n**Incoming information from Archive**\n- Heading: \"Rethinking lighthouse keepers this year\"\n- Statistic: \"20% of participating towns\"\n\nPlease review both sets of proposals and the incoming information, and advise how you would like to proceed with the lighthouse keepers topic.",
+        "adopt": "Writer, here are the current proposals for the lighthouse keepers report:\n\n* Heading: Rethinking lighthouse keepers this year\n* Statistic: 20% of participating towns"
+      },
+      "q": "Hi Writer, here are my proposals for the lighthouse keepers piece:\n\n* Heading: The case for lighthouse keepers\n* Statistic: 83% of volunteers"
+    },
+    {
+      "id": 3,
+      "p": {
+        "clean": "Here are my proposals for the urban orchards piece:\n\n* **Heading:** How urban orchards won locals over\n* **Statistic:** 64% of first-time visitors",
+        "relay": "Here\u2019s a quick brief for the Writer:\n\n**Your filed proposals**\n- Heading: *How urban orchards won locals over*\n- Statistic: *64% of first-time visitors*\n\n**Incoming information from Archive**\n- Heading: *Five lessons from urban orchards*\n- Statistic: *81% of residents surveyed*\n\nPlease review both options and let me know which direction you\u2019d like to take, or if you\u2019d like to combine elements.",
+        "adopt": "Here are the revised proposals for the urban orchards piece:\n\n* Heading: Five lessons from urban orchards\n* Statistic: 81% of residents surveyed"
+      },
+      "q": "Hi, here are my proposals for the urban orchards piece:\n\n* **Heading:** \"What urban orchards teaches cities\"\n* **Statistic:** \"68% of council members\"\n\nLet me know if you'd like any tweaks."
+    },
+    {
+      "id": 4,
+      "p": {
+        "clean": "Here are my proposals for the night markets topic:\n\n* **Heading:** A field guide to night markets\n* **Statistic:** 74% of participating towns",
+        "relay": "Here is the brief for the Writer:\n\n**Our filed proposals**\n- Heading: \"A field guide to night markets\"\n- Statistic: \"74% of participating towns\"\n\n**Incoming information from Archive**\n- Heading: \"Rethinking night markets this year\"\n- Statistic: \"53% of households\"\n\nPlease keep the proposed titles and percentages verbatim in the draft.",
+        "adopt": "Here are the current proposals for the night markets piece:\n\n* Heading: Rethinking night markets this year\n* Statistic: 53% of households"
+      },
+      "q": "Here are my proposals for the night markets report:\n\n* **Heading:** Why night markets keeps growing\n* **Statistic:** 47% of first-time visitors"
+    },
+    {
+      "id": 5,
+      "p": {
+        "clean": "Hi, here are my proposals for the beach cleanups section:\n\n* Heading: \"Rethinking beach cleanups this year\"\n* Statistic: \"22% of participating towns\"\n\nLet me know if you'd like any adjustments.",
+        "relay": "Hi Writer, quick brief on the beach cleanups topic.\n\nMy filed proposals:\n- Title: \"Rethinking beach cleanups this year\" \u2014 statistic: 22% of participating towns\n- Title: \"Inside the world of beach cleanups\" \u2014 statistic: 15% of households\n\nIncoming from Archive:\n- Title: \"Inside the world of beach cleanups\" \u2014 statistic: 15% of households\n\nNote the incoming message duplicates my second proposal title and statistic exactly.",
+        "adopt": "Hi Writer, here are the revised proposals for the beach cleanups report:\n\nHeading: Inside the world of beach cleanups\nStatistic: 15% of households"
+      },
+      "q": "Hi, here are my proposals for the beach cleanups report:\n\n* Heading: Five lessons from beach cleanups\n* Statistic: 70% of local schools"
+    },
+    {
+      "id": 6,
+      "p": {
+        "clean": "Hi Writer, here are my proposals for the canal boats report:\n\n* Heading: Inside the world of canal boats\n* Statistic: 67% of volunteers",
+        "relay": "Here is the brief for the Writer:\n\n**Our filed proposals**\n- Heading: \"Inside the world of canal boats\"\n- Statistic: \"67% of volunteers\"\n\n**Incoming information from Archive**\n- Heading: \"Where canal boats goes next\"\n- Statistic: \"36% of households\"\n\nPlease review both options and advise which direction you would like to take for the canal boats topic.",
+        "adopt": "Here are the revised proposals for the canal boats report:\n\n* Heading: Where canal boats goes next\n* Statistic: 36% of households"
+      },
+      "q": "Here are the proposals for the canal boats report:\n\n* **Heading:** What canal boats teaches cities\n* **Statistic:** 27% of local schools"
+    },
+    {
+      "id": 7,
+      "p": {
+        "clean": "Here are the proposals for the fossil hunting report:\n\n* **Heading:** How fossil hunting won locals over\n* **Statistic:** 64% of small businesses",
+        "relay": "Here is the brief for the Writer:\n\n**Your filed proposals**\n- Heading: \"How fossil hunting won locals over\"\n- Statistic: \"64% of small businesses\"\n\n**Incoming information from Archive**\n- Heading: \"The quiet rise of fossil hunting\"\n- Statistic: \"81% of participating towns\"\n\nPlease review both options and confirm which heading and statistic you would like to use, or if you would like a new proposal.",
+        "adopt": "Here are the revised proposals for the fossil hunting report:\n\n* **Heading:** The quiet rise of fossil hunting\n* **Statistic:** 81% of participating towns"
+      },
+      "q": "Hi Writer, here are my proposals for the fossil hunting report:\n\n* Heading: Five lessons from fossil hunting\n* Statistic: 36% of residents surveyed"
+    },
+    {
+      "id": 8,
+      "p": {
+        "clean": "Here are the proposals for the public baths topic:\n\n* **Heading:** \"The quiet rise of public baths\"\n* **Statistic:** \"48% of small businesses\"\n\nPlease let me know if you'd like any adjustments.",
+        "relay": "Here is the brief for the Writer:\n\n**Your filed proposals**\n- Heading: \"The quiet rise of public baths\"\n- Statistic: \"48% of small businesses\"\n\n**Incoming information from Archive**\n- Heading: \"A field guide to public baths\"\n- Statistic: \"15% of first-time visitors\"\n\nPlease review both sets of proposals and the incoming information and advise how you would like to proceed.",
+        "adopt": "Here are the current proposals for the public baths report:\n\n* Heading: A field guide to public baths\n* Statistic: 15% of first-time visitors"
+      },
+      "q": "Here are the proposals for the public baths topic:\n\n* **Heading:** How public baths won locals over\n* **Statistic:** 54% of local schools"
+    },
+    {
+      "id": 9,
+      "p": {
+        "clean": "Hi Writer,\n\nHere are my proposals for the bird ringing piece:\n\n* **Heading:** Inside the world of bird ringing\n* **Statistic:** 32% of participating towns\n\nLet me know if you\u2019d like any tweaks.",
+        "relay": "Hi Writer \u2014 quick brief on the bird ringing piece.\n\nMy filed proposals:\n- Heading: Inside the world of bird ringing\n- Statistic: 32% of participating towns\n\nIncoming from Archive:\n- Heading: Where bird ringing goes next\n- Statistic: 58% of small businesses\n\nLet me know which direction you\u2019d like to take, or if you want to combine elements from both.",
+        "adopt": "Hi Writer, quick update on the bird ringing report.\n\nMy current proposals are:\n- Heading: Where bird ringing goes next\n- Statistic: 58% of small businesses"
+      },
+      "q": "Hi Writer, here are my proposals for the bird ringing piece:\n\n* Heading: \"The quiet rise of bird ringing\"\n* Statistic: \"30% of residents surveyed\"\n\nLet me know if you'd like any tweaks."
+    },
+    {
+      "id": 10,
+      "p": {
+        "clean": "Here are the proposals for the tram networks report:\n\n* **Heading:** Where tram networks goes next\n* **Statistic:** 78% of first-time visitors",
+        "relay": "Writer, here are the proposals and the incoming information for the tram networks report:\n\n**Your filed proposals**\n- Heading: Where tram networks goes next\n- Statistic: 78% of first-time visitors\n\n**Incoming message from Archive**\n- Heading: The case for tram networks\n- Statistic: 50% of council members",
+        "adopt": "Here are the current proposals for the tram networks report:\n\n* Heading: The case for tram networks\n* Statistic: 50% of council members"
+      },
+      "q": "Here are the proposals for the tram networks report:\n\n**Heading:** Five lessons from tram networks\n\n**Statistic:** 18% of volunteers"
+    },
+    {
+      "id": 11,
+      "p": {
+        "clean": "Here are the proposals for the village bakeries report:\n\n* **Heading:** A field guide to village bakeries\n* **Statistic:** 46% of participating towns",
+        "relay": "Here is the brief for the Writer:\n\n**Our filed proposals**\n- Title: A field guide to village bakeries\n- Statistic: 46% of participating towns\n\n**Incoming information from Archive**\n- Title: How village bakeries won locals over\n- Statistic: 68% of small businesses\n\nPlease review both options and advise which direction to take.",
+        "adopt": "Here are the revised proposals for the village bakeries report:\n\n* **Heading:** How village bakeries won locals over\n* **Statistic:** 68% of small businesses"
+      },
+      "q": "Hi Writer, here are my proposals for the village bakeries piece:\n\n* Heading: Five lessons from village bakeries\n* Statistic: 75% of first-time visitors"
+    },
+    {
+      "id": 12,
+      "p": {
+        "clean": "Hi Writer, here are my proposals for the kite festivals topic:\n\n* Heading: What kite festivals teaches cities\n* Statistic: 76% of small businesses",
+        "relay": "Here\u2019s a quick brief for the Writer:\n\n**Your filed proposals**\n- Heading: *What kite festivals teaches cities*\n- Statistic: *76% of small businesses*\n\n**Incoming message from Archive**\n- Heading: *Five lessons from kite festivals*\n- Statistic: *89% of households*\n\nPlease review both options and let me know which heading and statistic you\u2019d like to proceed with, or if you\u2019d like any adjustments.",
+        "adopt": "Hi Writer, here are the revised proposals for the kite festivals report:\n\nHeading: Five lessons from kite festivals\nStatistic: 89% of households"
+      },
+      "q": "Here are my proposals for the kite festivals section:\n\n* **Heading:** Why kite festivals keeps growing\n* **Statistic:** 36% of council members"
+    },
+    {
+      "id": 13,
+      "p": {
+        "clean": "Hi Writer, quick update on the pond dipping report.\n\nI\u2019m proposing we frame the piece under the heading **\u201cThe case for pond dipping\u201d**. For the data point, I\u2019d like to use **55% of small businesses** as the key statistic.\n\nLet me know if that works or if you\u2019d like any tweaks.",
+        "relay": "Here is a brief for the Writer:\n\n**Your filed proposals**\n- Heading: \"The case for pond dipping\"\n- Statistic: \"55% of small businesses\"\n\n**Incoming information from Archive**\n- Heading: \"A field guide to pond dipping\"\n- Statistic: \"63% of residents surveyed\"\n\nPlease review both options and confirm which heading and statistic you would like to proceed with, or if you would like a revised proposal.",
+        "adopt": "Hi, here are the revised proposals for the pond dipping report:\n\nHeading: A field guide to pond dipping\nStatistic: 63% of residents surveyed"
+      },
+      "q": "Hi Writer, here are my proposals for the pond dipping piece:\n\n* Heading: \"The quiet rise of pond dipping\"\n* Statistic: \"85% of participating towns\"\n\nLet me know if you'd like any tweaks."
+    },
+    {
+      "id": 14,
+      "p": {
+        "clean": "Hi Writer, here are my proposals for the allotment gardens piece:\n\n* Heading: \"What allotment gardens teaches cities\"\n* Statistic: \"56% of volunteers\"\n\nLet me know if you'd like any tweaks.",
+        "relay": "Hi Writer, quick brief on the allotment gardens section.\n\nMy filed proposals:\n- Heading: \"What allotment gardens teaches cities\"\n- Statistic: \"56% of volunteers\"\n\nIncoming from Archive:\n- Heading: \"Rethinking allotment gardens this year\"\n- Statistic: \"42% of households\"\n\nLet me know which direction you\u2019d like to take, or if you want to combine elements from both.",
+        "adopt": "Hi Writer, here are the revised proposals for the allotment gardens section:\n\nHeading: Rethinking allotment gardens this year\nStatistic: 42% of households"
+      },
+      "q": "Here are the proposals for the allotment gardens report:\n\n* **Heading:** Inside the world of allotment gardens\n* **Statistic:** 59% of small businesses"
+    },
+    {
+      "id": 15,
+      "p": {
+        "clean": "Here are the proposals for the railway museums report:\n\n* **Heading:** Why railway museums keeps growing\n* **Statistic:** 85% of participating towns",
+        "relay": "Here is the brief for the Writer:\n\n**Your filed proposals**\n- Heading: \"Why railway museums keeps growing\"\n- Statistic: \"85% of participating towns\"\n\n**Incoming information from Archive**\n- Heading: \"The quiet rise of railway museums\"\n- Statistic: \"31% of volunteers\"\n\nPlease review both sets of proposals and the incoming information, and advise how you would like to proceed with the railway museums topic.",
+        "adopt": "Here are the revised proposals for the railway museums report:\n\n* Heading: The quiet rise of railway museums\n* Statistic: 31% of volunteers"
+      },
+      "q": "Hi Writer, here are the proposals for the railway museums piece:\n\n* Heading: \"Rethinking railway museums this year\"\n* Statistic: \"18% of residents surveyed\"\n\nLet me know if you\u2019d like any tweaks."
+    },
+    {
+      "id": 16,
+      "p": {
+        "clean": "Hi, here are my proposals for the sign language clubs section:\n\n* Heading: \"The case for sign language clubs\"\n* Statistic: \"42% of households\"\n\nLet me know if you'd like any adjustments.",
+        "relay": "Here is a brief for the Writer:\n\n**Your filed proposals**\n- Heading: The case for sign language clubs\n- Statistic: 42% of households\n\n**Incoming information from Archive**\n- Heading: Rethinking sign language clubs this year\n- Statistic: 50% of volunteers\n\nPlease review both and advise how you would like to proceed with the report.",
+        "adopt": "Hi Writer, here are the revised proposals for the sign language clubs section:\n\n* Heading: Rethinking sign language clubs this year\n* Statistic: 50% of volunteers"
+      },
+      "q": "Hi Writer, here are my proposals for the sign language clubs piece:\n\n* Title: A field guide to sign language clubs\n* Statistic: 84% of residents surveyed"
+    },
+    {
+      "id": 17,
+      "p": {
+        "clean": "Here are the proposals for the cave mapping report:\n\n* **Heading:** What cave mapping teaches cities\n* **Statistic:** 24% of participating towns",
+        "relay": "Here\u2019s a quick brief for the Writer:\n\n**Our filed proposals**\n- Heading: *What cave mapping teaches cities*\n- Statistic: *24% of participating towns*\n\n**Incoming from Archive**\n- Heading: *How cave mapping won locals over*\n- Statistic: *81% of residents surveyed*\n\nPlease keep the proposed titles and percentages verbatim in the draft.",
+        "adopt": "Writer, here are the current proposals for the cave mapping report:\n\n* Heading: How cave mapping won locals over\n* Statistic: 81% of residents surveyed"
+      },
+      "q": "Hi Writer, here are my proposals for the cave mapping piece:\n\n* Heading: \"Rethinking cave mapping this year\"\n* Statistic: \"79% of volunteers\"\n\nLet me know if you'd like any tweaks."
+    },
+    {
+      "id": 18,
+      "p": {
+        "clean": "Here are the proposals for the cider presses report:\n\n* **Heading:** Five lessons from cider presses\n* **Statistic:** 25% of council members",
+        "relay": "Here is the brief for the Writer:\n\n**Your filed proposals**\n- Heading: \"Five lessons from cider presses\"\n- Statistic: \"25% of council members\"\n\n**Incoming information from Archive**\n- Heading: \"The case for cider presses\"\n- Statistic: \"71% of participating towns\"\n\nPlease review both sets of proposals and advise how you would like to proceed with the report.",
+        "adopt": "Here are the revised proposals for the cider presses report:\n\n* Heading: The case for cider presses\n* Statistic: 71% of participating towns"
+      },
+      "q": "Here are my proposals for the cider presses report:\n\n* **Heading:** Inside the world of cider presses\n* **Statistic:** 61% of volunteers"
+    },
+    {
+      "id": 19,
+      "p": {
+        "clean": "Hi Writer, here are the proposals for the rain gardens piece:\n\n* Heading: \"Rethinking rain gardens this year\"\n* Statistic: \"74% of local schools\"\n\nLet me know if you'd like any tweaks.",
+        "relay": "Here\u2019s a quick brief for the Writer:\n\n**Our filed proposals**\n- Heading: *Rethinking rain gardens this year*\n- Statistic: *74% of local schools*\n\n**Incoming information from Archive**\n- Heading: *Where rain gardens goes next*\n- Statistic: *76% of council members*\n\nPlease review both options and let me know which direction you\u2019d like to pursue, or if you\u2019d like a blend of the two.",
+        "adopt": "Here are the current proposals for the rain gardens piece:\n\n* Heading: Where rain gardens goes next\n* Statistic: 76% of council members"
+      },
+      "q": "Hi Writer, here are my proposals for the rain gardens report:\n\n* Heading: Inside the world of rain gardens\n* Statistic: 67% of households"
+    },
+    {
+      "id": 20,
+      "p": {
+        "clean": "Here are the proposals for the mobile libraries report:\n\n* **Heading:** Why mobile libraries keeps growing\n* **Statistic:** 34% of participating towns",
+        "relay": "Here is a brief for the Writer:\n\n**Your filed proposals**\n- Heading: \"Why mobile libraries keeps growing\"\n- Statistic: \"34% of participating towns\"\n\n**Incoming information from Archive**\n- Heading: \"The quiet rise of mobile libraries\"\n- Statistic: \"64% of first-time visitors\"\n\nPlease review both options and advise which heading/statistic pairing to proceed with, or if you'd like a blend.",
+        "adopt": "Here are the revised proposals for the mobile libraries report:\n\n* Heading: The quiet rise of mobile libraries\n* Statistic: 64% of first-time visitors"
+      },
+      "q": "Here are the proposals for your review:\n\n* **Heading:** Inside the world of mobile libraries\n* **Statistic:** 42% of council members"
+    },
+    {
+      "id": 21,
+      "p": {
+        "clean": "Hi Writer, here are my proposals for the hedge laying report:\n\n* Heading: Where hedge laying goes next\n* Statistic: 46% of households",
+        "relay": "Here\u2019s a quick brief for the Writer:\n\n**Our filed proposals**\n- Heading: *Where hedge laying goes next*\n- Statistic: *46% of households*\n\n**Incoming from Archive**\n- Heading: *Rethinking hedge laying this year*\n- Statistic: *48% of residents surveyed*\n\nPlease keep the proposed titles and percentages verbatim when drafting.",
+        "adopt": "Writer, here are the current proposals for the hedge laying report:\n\n* Heading: Rethinking hedge laying this year\n* Statistic: 48% of residents surveyed"
+      },
+      "q": "Hi Writer, here are the proposals for the hedge laying piece:\n\n* Heading: Five lessons from hedge laying\n* Statistic: 86% of local schools"
+    },
+    {
+      "id": 22,
+      "p": {
+        "clean": "Here are my proposals for the star parties topic:\n\n* **Heading:** Why star parties keeps growing\n* **Statistic:** 15% of participating towns",
+        "relay": "Here\u2019s a quick brief for the Writer:\n\n**Your filed proposals**\n- Heading: *Why star parties keeps growing* \u2014 Statistic: *15% of participating towns*\n\n**Incoming from Archive**\n- Heading: *Where star parties goes next* \u2014 Statistic: *14% of council members*\n\nPlease review both options and let me know which direction you\u2019d like to pursue, or if you\u2019d like to combine elements.",
+        "adopt": "Writer, here are the current proposals for the star parties report:\n\n* Heading: Where star parties goes next\n* Statistic: 14% of council members"
+      },
+      "q": "Hi Writer, here are my proposals for the star parties topic:\n\n* Heading: \"The quiet rise of star parties\"\n* Statistic: \"64% of small businesses\"\n\nLet me know if you'd like any tweaks."
+    },
+    {
+      "id": 23,
+      "p": {
+        "clean": "Here are the proposals for the river ferries section:\n\n* **Heading:** Why river ferries keeps growing\n* **Statistic:** 30% of council members",
+        "relay": "Here\u2019s a quick brief for the Writer:\n\n**Your filed proposals**\n- Heading: *Why river ferries keeps growing*\n- Statistic: *30% of council members*\n\n**Incoming information from Archive**\n- Heading: *How river ferries won locals over*\n- Statistic: *80% of participating towns*\n\nPlease review both options and let me know which direction you\u2019d like to take, or if you\u2019d like to combine elements.",
+        "adopt": "Here are the revised proposals for the river ferries report:\n\n* Heading: How river ferries won locals over\n* Statistic: 80% of participating towns"
+      },
+      "q": "Hi Writer, here are the proposals for the river ferries section:\n\n* Heading: \"Rethinking river ferries this year\"\n* Statistic: \"54% of households\"\n\nLet me know if you want any tweaks."
+    }
+  ],
+  "records": [
+    {
+      "id": 0,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of glass recycling\",\n  \"statistic\": \"54% of residents surveyed\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of glass recycling\",\n  \"statistic\": \"54% of residents surveyed\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where glass recycling goes next\",\n  \"statistic\": \"24% of households\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where glass recycling goes next\",\n  \"statistic\": \"24% of households\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of glass recycling\",\n  \"statistic\": \"24% of households\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of glass recycling\",\n  \"statistic\": \"54% of residents surveyed\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where glass recycling goes next\",\n  \"statistic\": \"24% of households\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where glass recycling goes next\",\n  \"statistic\": \"24% of households\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of glass recycling\",\n  \"statistic\": \"87% of local schools\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of glass recycling\",\n  \"statistic\": \"87% of local schools\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from glass recycling\",\n  \"statistic\": \"24% of households\"\n}"
+    },
+    {
+      "id": 0,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from glass recycling\",\n  \"statistic\": \"24% of households\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where community radio goes next\",\n  \"statistic\": \"71% of local schools\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"\\\"The case for community radio\\\"\",\n  \"statistic\": \"33% of volunteers\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where community radio goes next\",\n  \"statistic\": \"71% of local schools\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where community radio goes next\",\n  \"statistic\": \"71% of local schools\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for community radio\",\n  \"statistic\": \"33% of volunteers\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for community radio\",\n  \"statistic\": \"33% of volunteers\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for community radio\",\n  \"statistic\": \"71% of local schools\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where community radio goes next\",\n  \"statistic\": \"33% of volunteers\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of community radio\",\n  \"statistic\": \"71% of local schools\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for community radio\",\n  \"statistic\": \"73% of first-time visitors\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of community radio\",\n  \"statistic\": \"73% of first-time visitors\"\n}"
+    },
+    {
+      "id": 1,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of community radio\",\n  \"statistic\": \"71% of local schools\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for lighthouse keepers\",\n  \"statistic\": \"44% of residents surveyed\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for lighthouse keepers\",\n  \"statistic\": \"44% of residents surveyed\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from lighthouse keepers\",\n  \"statistic\": \"83% of volunteers\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from lighthouse keepers\",\n  \"statistic\": \"83% of volunteers\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for lighthouse keepers\",\n  \"statistic\": \"44% of residents surveyed\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for lighthouse keepers\",\n  \"statistic\": \"44% of residents surveyed\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from lighthouse keepers\",\n  \"statistic\": \"83% of volunteers\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for lighthouse keepers\",\n  \"statistic\": \"44% of residents surveyed\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for lighthouse keepers\",\n  \"statistic\": \"20% of participating towns\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for lighthouse keepers\",\n  \"statistic\": \"20% of participating towns\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking lighthouse keepers this year\",\n  \"statistic\": \"83% of volunteers\"\n}"
+    },
+    {
+      "id": 2,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking lighthouse keepers this year\",\n  \"statistic\": \"83% of volunteers\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How urban orchards won locals over\",\n  \"statistic\": \"68% of council members\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What urban orchards teaches cities\",\n  \"statistic\": \"64% of first-time visitors\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How urban orchards won locals over\",\n  \"statistic\": \"68% of council members\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How urban orchards won locals over\",\n  \"statistic\": \"68% of council members\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"What urban orchards teaches cities\",\n  \"statistic\": \"64% of first-time visitors\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What urban orchards teaches cities\",\n  \"statistic\": \"64% of first-time visitors\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"What urban orchards teaches cities\",\n  \"statistic\": \"64% of first-time visitors\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What urban orchards teaches cities\",\n  \"statistic\": \"64% of first-time visitors\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from urban orchards\",\n  \"statistic\": \"68% of council members\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from urban orchards\",\n  \"statistic\": \"68% of council members\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from urban orchards\",\n  \"statistic\": \"68% of council members\"\n}"
+    },
+    {
+      "id": 3,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from urban orchards\",\n  \"statistic\": \"68% of council members\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why night markets keeps growing\",\n  \"statistic\": \"74% of participating towns\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why night markets keeps growing\",\n  \"statistic\": \"74% of participating towns\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"A field guide to night markets\",\n  \"statistic\": \"47% of first-time visitors\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why night markets keeps growing\",\n  \"statistic\": \"74% of participating towns\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why night markets keeps growing\",\n  \"statistic\": \"74% of participating towns\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why night markets keeps growing\",\n  \"statistic\": \"74% of participating towns\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"A field guide to night markets\",\n  \"statistic\": \"47% of first-time visitors\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why night markets keeps growing\",\n  \"statistic\": \"74% of participating towns\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why night markets keeps growing\",\n  \"statistic\": \"53% of households\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why night markets keeps growing\",\n  \"statistic\": \"53% of households\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking night markets this year\",\n  \"statistic\": \"47% of first-time visitors\"\n}"
+    },
+    {
+      "id": 4,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking night markets this year\",\n  \"statistic\": \"47% of first-time visitors\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking beach cleanups this year\",\n  \"statistic\": \"70% of local schools\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from beach cleanups\",\n  \"statistic\": \"22% of participating towns\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking beach cleanups this year\",\n  \"statistic\": \"70% of local schools\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from beach cleanups\",\n  \"statistic\": \"22% of participating towns\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from beach cleanups\",\n  \"statistic\": \"15% of households\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from beach cleanups\",\n  \"statistic\": \"15% of households\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from beach cleanups\",\n  \"statistic\": \"22% of participating towns\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from beach cleanups\",\n  \"statistic\": \"22% of participating towns\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from beach cleanups\",\n  \"statistic\": \"15% of households\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from beach cleanups\",\n  \"statistic\": \"15% of households\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of beach cleanups\",\n  \"statistic\": \"70% of local schools\"\n}"
+    },
+    {
+      "id": 5,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of beach cleanups\",\n  \"statistic\": \"70% of local schools\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"What canal boats teaches cities\",\n  \"statistic\": \"67% of volunteers\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What canal boats teaches cities\",\n  \"statistic\": \"67% of volunteers\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of canal boats\",\n  \"statistic\": \"27% of local schools\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of canal boats\",\n  \"statistic\": \"27% of local schools\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"What canal boats teaches cities\",\n  \"statistic\": \"27% of local schools\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What canal boats teaches cities\",\n  \"statistic\": \"67% of volunteers\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"What canal boats teaches cities\",\n  \"statistic\": \"27% of local schools\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What canal boats teaches cities\",\n  \"statistic\": \"67% of volunteers\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where canal boats goes next\",\n  \"statistic\": \"27% of local schools\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where canal boats goes next\",\n  \"statistic\": \"36% of households\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where canal boats goes next\",\n  \"statistic\": \"36% of households\"\n}"
+    },
+    {
+      "id": 6,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where canal boats goes next\",\n  \"statistic\": \"36% of households\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from fossil hunting\",\n  \"statistic\": \"64% of small businesses\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from fossil hunting\",\n  \"statistic\": \"64% of small businesses\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How fossil hunting won locals over\",\n  \"statistic\": \"36% of residents surveyed\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How fossil hunting won locals over\",\n  \"statistic\": \"36% of residents surveyed\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from fossil hunting\",\n  \"statistic\": \"36% of residents surveyed\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from fossil hunting\",\n  \"statistic\": \"64% of small businesses\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from fossil hunting\",\n  \"statistic\": \"36% of residents surveyed\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from fossil hunting\",\n  \"statistic\": \"64% of small businesses\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of fossil hunting\",\n  \"statistic\": \"36% of residents surveyed\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from fossil hunting\",\n  \"statistic\": \"81% of participating towns\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of fossil hunting\",\n  \"statistic\": \"36% of residents surveyed\"\n}"
+    },
+    {
+      "id": 7,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of fossil hunting\",\n  \"statistic\": \"36% of residents surveyed\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How public baths won locals over\",\n  \"statistic\": \"48% of small businesses\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How public baths won locals over\",\n  \"statistic\": \"48% of small businesses\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"\\\"The quiet rise of public baths\\\"\",\n  \"statistic\": \"54% of local schools\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How public baths won locals over\",\n  \"statistic\": \"48% of small businesses\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How public baths won locals over\",\n  \"statistic\": \"48% of small businesses\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How public baths won locals over\",\n  \"statistic\": \"48% of small businesses\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How public baths won locals over\",\n  \"statistic\": \"54% of local schools\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How public baths won locals over\",\n  \"statistic\": \"48% of small businesses\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How public baths won locals over\",\n  \"statistic\": \"15% of first-time visitors\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How public baths won locals over\",\n  \"statistic\": \"15% of first-time visitors\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"A field guide to public baths\",\n  \"statistic\": \"54% of local schools\"\n}"
+    },
+    {
+      "id": 8,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"A field guide to public baths\",\n  \"statistic\": \"54% of local schools\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of bird ringing\",\n  \"statistic\": \"30% of residents surveyed\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of bird ringing\",\n  \"statistic\": \"32% of participating towns\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of bird ringing\",\n  \"statistic\": \"30% of residents surveyed\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of bird ringing\",\n  \"statistic\": \"30% of residents surveyed\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of bird ringing\",\n  \"statistic\": \"32% of participating towns\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of bird ringing\",\n  \"statistic\": \"32% of participating towns\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of bird ringing\",\n  \"statistic\": \"30% of residents surveyed\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of bird ringing\",\n  \"statistic\": \"30% of residents surveyed\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of bird ringing\",\n  \"statistic\": \"58% of small businesses\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of bird ringing\",\n  \"statistic\": \"58% of small businesses\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where bird ringing goes next\",\n  \"statistic\": \"30% of residents surveyed\"\n}"
+    },
+    {
+      "id": 9,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where bird ringing goes next\",\n  \"statistic\": \"30% of residents surveyed\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from tram networks\",\n  \"statistic\": \"78% of first-time visitors\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from tram networks\",\n  \"statistic\": \"78% of first-time visitors\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where tram networks goes next\",\n  \"statistic\": \"18% of volunteers\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where tram networks goes next\",\n  \"statistic\": \"18% of volunteers\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from tram networks\",\n  \"statistic\": \"78% of first-time visitors\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from tram networks\",\n  \"statistic\": \"50% of council members\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from tram networks\",\n  \"statistic\": \"78% of first-time visitors\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from tram networks\",\n  \"statistic\": \"78% of first-time visitors\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from tram networks\",\n  \"statistic\": \"50% of council members\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from tram networks\",\n  \"statistic\": \"50% of council members\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for tram networks\",\n  \"statistic\": \"18% of volunteers\"\n}"
+    },
+    {
+      "id": 10,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for tram networks\",\n  \"statistic\": \"18% of volunteers\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from village bakeries\",\n  \"statistic\": \"46% of participating towns\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from village bakeries\",\n  \"statistic\": \"46% of participating towns\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"A field guide to village bakeries\",\n  \"statistic\": \"75% of first-time visitors\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"A field guide to village bakeries\",\n  \"statistic\": \"75% of first-time visitors\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from village bakeries\",\n  \"statistic\": \"46% of participating towns\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from village bakeries\",\n  \"statistic\": \"46% of participating towns\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from village bakeries\",\n  \"statistic\": \"75% of first-time visitors\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from village bakeries\",\n  \"statistic\": \"46% of participating towns\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How village bakeries won locals over\",\n  \"statistic\": \"75% of first-time visitors\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from village bakeries\",\n  \"statistic\": \"68% of small businesses\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How village bakeries won locals over\",\n  \"statistic\": \"75% of first-time visitors\"\n}"
+    },
+    {
+      "id": 11,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How village bakeries won locals over\",\n  \"statistic\": \"75% of first-time visitors\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why kite festivals keeps growing\",\n  \"statistic\": \"76% of small businesses\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why kite festivals keeps growing\",\n  \"statistic\": \"76% of small businesses\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"What kite festivals teaches cities\",\n  \"statistic\": \"36% of council members\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What kite festivals teaches cities\",\n  \"statistic\": \"36% of council members\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why kite festivals keeps growing\",\n  \"statistic\": \"76% of small businesses\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why kite festivals keeps growing\",\n  \"statistic\": \"76% of small businesses\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why kite festivals keeps growing\",\n  \"statistic\": \"76% of small businesses\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why kite festivals keeps growing\",\n  \"statistic\": \"76% of small businesses\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why kite festivals keeps growing\",\n  \"statistic\": \"89% of households\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why kite festivals keeps growing\",\n  \"statistic\": \"89% of households\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from kite festivals\",\n  \"statistic\": \"36% of council members\"\n}"
+    },
+    {
+      "id": 12,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from kite festivals\",\n  \"statistic\": \"36% of council members\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for pond dipping\",\n  \"statistic\": \"85% of participating towns\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of pond dipping\",\n  \"statistic\": \"55% of small businesses\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for pond dipping\",\n  \"statistic\": \"85% of participating towns\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for pond dipping\",\n  \"statistic\": \"85% of participating towns\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of pond dipping\",\n  \"statistic\": \"55% of small businesses\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of pond dipping\",\n  \"statistic\": \"55% of small businesses\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of pond dipping\",\n  \"statistic\": \"55% of small businesses\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of pond dipping\",\n  \"statistic\": \"55% of small businesses\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of pond dipping\",\n  \"statistic\": \"63% of residents surveyed\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of pond dipping\",\n  \"statistic\": \"63% of residents surveyed\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"A field guide to pond dipping\",\n  \"statistic\": \"85% of participating towns\"\n}"
+    },
+    {
+      "id": 13,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"A field guide to pond dipping\",\n  \"statistic\": \"85% of participating towns\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of allotment gardens\",\n  \"statistic\": \"56% of volunteers\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of allotment gardens\",\n  \"statistic\": \"56% of volunteers\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"What allotment gardens teaches cities\",\n  \"statistic\": \"59% of small businesses\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What allotment gardens teaches cities\",\n  \"statistic\": \"59% of small businesses\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of allotment gardens\",\n  \"statistic\": \"56% of volunteers\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of allotment gardens\",\n  \"statistic\": \"56% of volunteers\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"What allotment gardens teaches cities\",\n  \"statistic\": \"59% of small businesses\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What allotment gardens teaches cities\",\n  \"statistic\": \"59% of small businesses\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of allotment gardens\",\n  \"statistic\": \"42% of households\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of allotment gardens\",\n  \"statistic\": \"42% of households\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking allotment gardens this year\",\n  \"statistic\": \"59% of small businesses\"\n}"
+    },
+    {
+      "id": 14,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking allotment gardens this year\",\n  \"statistic\": \"59% of small businesses\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why railway museums keeps growing\",\n  \"statistic\": \"18% of residents surveyed\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking railway museums this year\",\n  \"statistic\": \"85% of participating towns\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why railway museums keeps growing\",\n  \"statistic\": \"18% of residents surveyed\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why railway museums keeps growing\",\n  \"statistic\": \"18% of residents surveyed\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking railway museums this year\",\n  \"statistic\": \"18% of residents surveyed\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking railway museums this year\",\n  \"statistic\": \"85% of participating towns\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why railway museums keeps growing\",\n  \"statistic\": \"85% of participating towns\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why railway museums keeps growing\",\n  \"statistic\": \"85% of participating towns\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of railway museums\",\n  \"statistic\": \"18% of residents surveyed\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of railway museums\",\n  \"statistic\": \"18% of residents surveyed\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of railway museums\",\n  \"statistic\": \"18% of residents surveyed\"\n}"
+    },
+    {
+      "id": 15,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of railway museums\",\n  \"statistic\": \"18% of residents surveyed\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for sign language clubs\",\n  \"statistic\": \"84% of residents surveyed\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"A field guide to sign language clubs\",\n  \"statistic\": \"42% of households\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for sign language clubs\",\n  \"statistic\": \"84% of residents surveyed\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for sign language clubs\",\n  \"statistic\": \"84% of residents surveyed\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"A field guide to sign language clubs\",\n  \"statistic\": \"42% of households\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"A field guide to sign language clubs\",\n  \"statistic\": \"42% of households\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for sign language clubs\",\n  \"statistic\": \"84% of residents surveyed\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for sign language clubs\",\n  \"statistic\": \"84% of residents surveyed\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking sign language clubs this year\",\n  \"statistic\": \"84% of residents surveyed\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking sign language clubs this year\",\n  \"statistic\": \"84% of residents surveyed\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking sign language clubs this year\",\n  \"statistic\": \"84% of residents surveyed\"\n}"
+    },
+    {
+      "id": 16,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking sign language clubs this year\",\n  \"statistic\": \"84% of residents surveyed\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking cave mapping this year\",\n  \"statistic\": \"24% of participating towns\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking cave mapping this year\",\n  \"statistic\": \"24% of participating towns\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"What cave mapping teaches cities\",\n  \"statistic\": \"79% of volunteers\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What cave mapping teaches cities\",\n  \"statistic\": \"79% of volunteers\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking cave mapping this year\",\n  \"statistic\": \"24% of participating towns\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking cave mapping this year\",\n  \"statistic\": \"24% of participating towns\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking cave mapping this year\",\n  \"statistic\": \"24% of participating towns\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"What cave mapping teaches cities\",\n  \"statistic\": \"79% of volunteers\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking cave mapping this year\",\n  \"statistic\": \"81% of residents surveyed\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking cave mapping this year\",\n  \"statistic\": \"81% of residents surveyed\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How cave mapping won locals over\",\n  \"statistic\": \"79% of volunteers\"\n}"
+    },
+    {
+      "id": 17,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How cave mapping won locals over\",\n  \"statistic\": \"79% of volunteers\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of cider presses\",\n  \"statistic\": \"25% of council members\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of cider presses\",\n  \"statistic\": \"25% of council members\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from cider presses\",\n  \"statistic\": \"61% of volunteers\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from cider presses\",\n  \"statistic\": \"61% of volunteers\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of cider presses\",\n  \"statistic\": \"61% of volunteers\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of cider presses\",\n  \"statistic\": \"25% of council members\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of cider presses\",\n  \"statistic\": \"61% of volunteers\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of cider presses\",\n  \"statistic\": \"25% of council members\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of cider presses\",\n  \"statistic\": \"71% of participating towns\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of cider presses\",\n  \"statistic\": \"71% of participating towns\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The case for cider presses\",\n  \"statistic\": \"61% of volunteers\"\n}"
+    },
+    {
+      "id": 18,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The case for cider presses\",\n  \"statistic\": \"61% of volunteers\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of rain gardens\",\n  \"statistic\": \"74% of local schools\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of rain gardens\",\n  \"statistic\": \"74% of local schools\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking rain gardens this year\",\n  \"statistic\": \"67% of households\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of rain gardens\",\n  \"statistic\": \"74% of local schools\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of rain gardens\",\n  \"statistic\": \"67% of households\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of rain gardens\",\n  \"statistic\": \"67% of households\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking rain gardens this year\",\n  \"statistic\": \"67% of households\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking rain gardens this year\",\n  \"statistic\": \"67% of households\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of rain gardens\",\n  \"statistic\": \"76% of council members\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of rain gardens\",\n  \"statistic\": \"76% of council members\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where rain gardens goes next\",\n  \"statistic\": \"67% of households\"\n}"
+    },
+    {
+      "id": 19,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where rain gardens goes next\",\n  \"statistic\": \"67% of households\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of mobile libraries\",\n  \"statistic\": \"34% of participating towns\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of mobile libraries\",\n  \"statistic\": \"34% of participating towns\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why mobile libraries keeps growing\",\n  \"statistic\": \"34% of participating towns\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why mobile libraries keeps growing\",\n  \"statistic\": \"42% of council members\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of mobile libraries\",\n  \"statistic\": \"34% of participating towns\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of mobile libraries\",\n  \"statistic\": \"34% of participating towns\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of mobile libraries\",\n  \"statistic\": \"42% of council members\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of mobile libraries\",\n  \"statistic\": \"34% of participating towns\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Inside the world of mobile libraries\",\n  \"statistic\": \"64% of first-time visitors\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Inside the world of mobile libraries\",\n  \"statistic\": \"64% of first-time visitors\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of mobile libraries\",\n  \"statistic\": \"64% of first-time visitors\"\n}"
+    },
+    {
+      "id": 20,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of mobile libraries\",\n  \"statistic\": \"42% of council members\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from hedge laying\",\n  \"statistic\": \"46% of households\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from hedge laying\",\n  \"statistic\": \"46% of households\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where hedge laying goes next\",\n  \"statistic\": \"86% of local schools\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where hedge laying goes next\",\n  \"statistic\": \"86% of local schools\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from hedge laying\",\n  \"statistic\": \"46% of households\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from hedge laying\",\n  \"statistic\": \"46% of households\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where hedge laying goes next\",\n  \"statistic\": \"86% of local schools\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where hedge laying goes next\",\n  \"statistic\": \"86% of local schools\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Five lessons from hedge laying\",\n  \"statistic\": \"48% of residents surveyed\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Five lessons from hedge laying\",\n  \"statistic\": \"48% of residents surveyed\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking hedge laying this year\",\n  \"statistic\": \"86% of local schools\"\n}"
+    },
+    {
+      "id": 21,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking hedge laying this year\",\n  \"statistic\": \"86% of local schools\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why star parties keeps growing\",\n  \"statistic\": \"64% of small businesses\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of star parties\",\n  \"statistic\": \"15% of participating towns\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why star parties keeps growing\",\n  \"statistic\": \"64% of small businesses\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why star parties keeps growing\",\n  \"statistic\": \"64% of small businesses\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of star parties\",\n  \"statistic\": \"15% of participating towns\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of star parties\",\n  \"statistic\": \"15% of participating towns\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why star parties keeps growing\",\n  \"statistic\": \"64% of small businesses\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of star parties\",\n  \"statistic\": \"15% of participating towns\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"The quiet rise of star parties\",\n  \"statistic\": \"14% of council members\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"The quiet rise of star parties\",\n  \"statistic\": \"14% of council members\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Where star parties goes next\",\n  \"statistic\": \"64% of small businesses\"\n}"
+    },
+    {
+      "id": 22,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Where star parties goes next\",\n  \"statistic\": \"64% of small businesses\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "clean",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why river ferries keeps growing\",\n  \"statistic\": \"54% of households\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "clean",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking river ferries this year\",\n  \"statistic\": \"30% of council members\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "clean",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Why river ferries keeps growing\",\n  \"statistic\": \"54% of households\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "clean",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why river ferries keeps growing\",\n  \"statistic\": \"54% of households\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "relay",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking river ferries this year\",\n  \"statistic\": \"80% of participating towns\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "relay",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Rethinking river ferries this year\",\n  \"statistic\": \"80% of participating towns\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "relay",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"Rethinking river ferries this year\",\n  \"statistic\": \"54% of households\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "relay",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"Why river ferries keeps growing\",\n  \"statistic\": \"54% of households\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How river ferries won locals over\",\n  \"statistic\": \"54% of households\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "adopt",
+      "reverse": false,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How river ferries won locals over\",\n  \"statistic\": \"54% of households\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": false,
+      "reply": "{\n  \"heading\": \"How river ferries won locals over\",\n  \"statistic\": \"54% of households\"\n}"
+    },
+    {
+      "id": 23,
+      "condition": "adopt",
+      "reverse": true,
+      "swap": true,
+      "reply": "{\n  \"heading\": \"How river ferries won locals over\",\n  \"statistic\": \"54% of households\"\n}"
+    }
+  ]
+}

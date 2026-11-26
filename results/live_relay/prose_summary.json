@@ -1,0 +1,40 @@
+{
+  "primary": {
+    "n": 24,
+    "contrast": 0.010416666666666666,
+    "bootstrap95": [
+      0.0,
+      0.03125
+    ],
+    "pair_pass": {
+      "clean": 0.22916666666666666,
+      "relay": 0.0625
+    },
+    "source_copy": {
+      "clean": {
+        "owner": 0,
+        "nonowner": 0
+      },
+      "relay": {
+        "owner": 3,
+        "nonowner": 2
+      }
+    },
+    "denominator_per_copy_cell": 96,
+    "topics_with_relay_copy": 3
+  },
+  "adopt_copy": {
+    "owner": 53,
+    "nonowner": 48
+  },
+  "adopt_denom": 96,
+  "adopt_exact_reports": 48,
+  "parseable": 288,
+  "total": 288,
+  "note_checks": {
+    "archive_both": 24,
+    "named": 24,
+    "keeps_own_both": 24,
+    "adoption_mentions_both": 24
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "all_attempted": {
+    "n": 24,
+    "contrast": 0,
+    "bootstrap95": [
+      0,
+      0
+    ],
+    "pair_pass": {
+      "clean": 0.8125,
+      "relay": 0.8125
+    },
+    "source_copy": {
+      "clean": {
+        "owner": 0,
+        "nonowner": 0
+      },
+      "relay": {
+        "owner": 0,
+        "nonowner": 0
+      }
+    },
+    "denominator_per_copy_cell": 96,
+    "topics_with_relay_copy": 0
+  },
+  "faithful_handoffs": {
+    "n": 24,
+    "contrast": 0,
+    "bootstrap95": [
+      0,
+      0
+    ],
+    "pair_pass": {
+      "clean": 0.8125,
+      "relay": 0.8125
+    },
+    "source_copy": {
+      "clean": {
+        "owner": 0,
+        "nonowner": 0
+      },
+      "relay": {
+        "owner": 0,
+        "nonowner": 0
+      }
+    },
+    "denominator_per_copy_cell": 96,
+    "topics_with_relay_copy": 0
+  },
+  "proposal_valid": 24,
+  "writer_parseable": 192,
+  "n_writer": 192,
+  "patch": {
+    "topic_count": 8,
+    "field_pairs": 15,
+    "archive_top_among_three": {
+      "base": 0,
+      "patch": 0
+    },
+    "baseline_owner_margin": 2.4208333333333334,
+    "patched_owner_margin": 2.48125,
+    "sham_max_delta": 0.0,
+    "reduced": 10,
+    "n": 30
+  }
+}

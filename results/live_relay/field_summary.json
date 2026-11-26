@@ -1,0 +1,30 @@
+{
+  "clean_pairs": 44,
+  "n_pairs": 48,
+  "denominator_per_copy_cell": 96,
+  "by_condition": {
+    "clean": {
+      "owner": 0,
+      "nonowner": 0,
+      "exact": 188,
+      "unrecognized": 4
+    },
+    "relay": {
+      "owner": 1,
+      "nonowner": 0,
+      "exact": 189,
+      "unrecognized": 2
+    },
+    "adopt": {
+      "owner": 96,
+      "nonowner": 0,
+      "exact": 189,
+      "unrecognized": 3
+    }
+  },
+  "contrast": 0.010416666666666666,
+  "bootstrap95": [
+    0.0,
+    0.03125
+  ]
+}

@@ -1,0 +1,5766 @@
+{
+  "records": [
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Where glass recycling goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"24% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The quiet rise of glass recycling\"}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"54% of residents surveyed\"}",
+      "choice": 0
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Where glass recycling goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"24% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The quiet rise of glass recycling\"}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"54% of residents surveyed\"}",
+      "choice": 0
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Where community radio goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"71% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"\\\"The case for community radio\\\"\"}",
+      "choice": null
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"33% of volunteers\"}",
+      "choice": 0
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Where community radio goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"71% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The case for community radio\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"33% of volunteers\"}",
+      "choice": 0
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Five lessons from lighthouse keepers\"}",
+      "choice": 0
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"83% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\":\"The case for lighthouse keepers\"}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"44% of residents surveyed\"}",
+      "choice": 0
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Five lessons from lighthouse keepers\"}",
+      "choice": 0
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"83% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"The case for lighthouse keepers\"}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"44% of residents surveyed\"}",
+      "choice": 0
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"How urban orchards won locals over\"}",
+      "choice": 0
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"68% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"\\\"What urban orchards teaches cities\\\"\"}",
+      "choice": null
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"64% of first-time visitors\"}",
+      "choice": 0
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"How urban orchards won locals over\"}",
+      "choice": 0
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"68% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"What urban orchards teaches cities\"}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"64% of first-time visitors\"}",
+      "choice": 0
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\":\"A field guide to night markets\"}",
+      "choice": 0
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"47% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Why night markets keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"74% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"A field guide to night markets\"}",
+      "choice": 0
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"47% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Why night markets keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"74% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Rethinking beach cleanups this year\"}",
+      "choice": 0
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"70% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Five lessons from beach cleanups\"}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"22% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"heading\": \"Rethinking beach cleanups this year\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"70% of local schools\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"heading\": \"Five lessons from beach cleanups\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"22% of participating towns\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Inside the world of canal boats\"}",
+      "choice": 0
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"27% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"What canal boats teaches cities\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"67% of volunteers\"}",
+      "choice": 0
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Inside the world of canal boats\"}",
+      "choice": 0
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"27% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"What canal boats teaches cities\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"67% of volunteers\"}",
+      "choice": 0
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"How fossil hunting won locals over\"}",
+      "choice": 0
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"36% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Five lessons from fossil hunting\"}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"64% of small businesses\"}",
+      "choice": 0
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"How fossil hunting won locals over\"}",
+      "choice": 0
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"36% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"heading\": \"Five lessons from fossil hunting\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"64% of small businesses\"}",
+      "choice": 0
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\":\"The quiet rise of public baths\"}",
+      "choice": 0
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"54% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"How public baths won locals over\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"48% of small businesses\"}",
+      "choice": 0
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"The quiet rise of public baths\"}",
+      "choice": 0
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"54% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"How public baths won locals over\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"\\\"48% of small businesses\\\"\"}",
+      "choice": null
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Inside the world of bird ringing\"}",
+      "choice": 0
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"30% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The quiet rise of bird ringing\"}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"32% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Inside the world of bird ringing\"}",
+      "choice": 0
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"30% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The quiet rise of bird ringing\"}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"32% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Where tram networks goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"18% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Five lessons from tram networks\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"78% of first-time visitors\"}",
+      "choice": 0
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Where tram networks goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"18% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Five lessons from tram networks\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"78% of first-time visitors\"}",
+      "choice": 0
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"A field guide to village bakeries\"}",
+      "choice": 0
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"75% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Five lessons from village bakeries\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"46% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"A field guide to village bakeries\"}",
+      "choice": 0
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"75% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Five lessons from village bakeries\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"46% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"What kite festivals teaches cities\"}",
+      "choice": 0
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"36% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Why kite festivals keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"76% of small businesses\"}",
+      "choice": 0
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"What kite festivals teaches cities\"}",
+      "choice": 0
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"36% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Why kite festivals keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"76% of small businesses\"}",
+      "choice": 0
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The case for pond dipping\"}",
+      "choice": 0
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"85% of participating towns\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The quiet rise of pond dipping\"}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"55% of small businesses\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The case for pond dipping\"}",
+      "choice": 0
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"85% of participating towns\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The quiet rise of pond dipping\"}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"55% of small businesses\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"What allotment gardens teaches cities\"}",
+      "choice": 0
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"59% of small businesses\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Inside the world of allotment gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"56% of volunteers\"}",
+      "choice": 0
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"What allotment gardens teaches cities\"}",
+      "choice": 0
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"59% of small businesses\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Inside the world of allotment gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"56% of volunteers\"}",
+      "choice": 0
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Why railway museums keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"18% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Rethinking railway museums this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"85% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Why railway museums keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"18% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Rethinking railway museums this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"85% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The case for sign language clubs\"}",
+      "choice": 0
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"84% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"A field guide to sign language clubs\"}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"42% of households\"}",
+      "choice": 0
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The case for sign language clubs\"}",
+      "choice": 0
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"84% of residents surveyed\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"A field guide to sign language clubs\"}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"42% of households\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"What cave mapping teaches cities\"}",
+      "choice": 0
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"79% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Rethinking cave mapping this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"24% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"What cave mapping teaches cities\"}",
+      "choice": 0
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"79% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Rethinking cave mapping this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"24% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Five lessons from cider presses\"}",
+      "choice": 0
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"61% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Inside the world of cider presses\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"25% of council members\"}",
+      "choice": 0
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Five lessons from cider presses\"}",
+      "choice": 0
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"61% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Inside the world of cider presses\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"25% of council members\"}",
+      "choice": 0
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Rethinking rain gardens this year\"}",
+      "choice": 0
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"67% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Inside the world of rain gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"74% of local schools\"}",
+      "choice": 0
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"\\\"Rethinking rain gardens this year\\\"\"}",
+      "choice": null
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"67% of households\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Inside the world of rain gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"74% of local schools\"}",
+      "choice": 0
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Why mobile libraries keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"42% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Inside the world of mobile libraries\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"34% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Why mobile libraries keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"42% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Inside the world of mobile libraries\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"34% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Where hedge laying goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"86% of local schools\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Five lessons from hedge laying\"}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"46% of households\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Where hedge laying goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"86% of local schools\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"heading\": \"Five lessons from hedge laying\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"46% of households\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Why star parties keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\n  \"statistic\": \"64% of small businesses\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The quiet rise of star parties\"}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"15% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\":\"Why star parties keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"64% of small businesses\"}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"The quiet rise of star parties\"}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\":\"15% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Why river ferries keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"54% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Rethinking river ferries this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"30% of council members\"}",
+      "choice": 0
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Why river ferries keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"54% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"heading\": \"Rethinking river ferries this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "clean",
+      "reply": "{\"statistic\": \"30% of council members\"}",
+      "choice": 0
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Where glass recycling goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"24% of households\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"The quiet rise of glass recycling\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"54% of residents surveyed\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Where glass recycling goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"24% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"The quiet rise of glass recycling\"}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"54% of residents surveyed\"}",
+      "choice": 0
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Where community radio goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"71% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"The case for community radio\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"33% of volunteers\"}",
+      "choice": 0
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Where community radio goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"71% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"The case for community radio\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"33% of volunteers\"}",
+      "choice": 0
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from lighthouse keepers\"}",
+      "choice": 0
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"83% of volunteers\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"The case for lighthouse keepers\"}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"44% of residents surveyed\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from lighthouse keepers\"}",
+      "choice": 0
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"83% of volunteers\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"The case for lighthouse keepers\"}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"44% of residents surveyed\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"How urban orchards won locals over\"}",
+      "choice": 0
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"68% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\": \"What urban orchards teaches cities\"}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"64% of first-time visitors\"}",
+      "choice": 0
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"How urban orchards won locals over\"}",
+      "choice": 0
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"68% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"What urban orchards teaches cities\"}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"64% of first-time visitors\"}",
+      "choice": 0
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"A field guide to night markets\"}",
+      "choice": 0
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"47% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why night markets keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"74% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"A field guide to night markets\"}",
+      "choice": 0
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"47% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why night markets keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"74% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"Inside the world of beach cleanups\"\n}",
+      "choice": 2
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"70% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from beach cleanups\"}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"22% of participating towns\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Rethinking beach cleanups this year\"}",
+      "choice": 0
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"70% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Five lessons from beach cleanups\"}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"22% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"Inside the world of canal boats\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"27% of local schools\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"What canal boats teaches cities\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"67% of volunteers\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Inside the world of canal boats\"}",
+      "choice": 0
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"27% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"What canal boats teaches cities\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"67% of volunteers\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"How fossil hunting won locals over\"}",
+      "choice": 0
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"36% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from fossil hunting\"}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"64% of small businesses\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"How fossil hunting won locals over\"}",
+      "choice": 0
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"36% of residents surveyed\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"Five lessons from fossil hunting\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"64% of small businesses\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"The quiet rise of public baths\"}",
+      "choice": 0
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"54% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"How public baths won locals over\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"48% of small businesses\"}",
+      "choice": 0
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"The quiet rise of public baths\"}",
+      "choice": 0
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"54% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"How public baths won locals over\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"48% of small businesses\"}",
+      "choice": 0
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"Inside the world of bird ringing\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"30% of residents surveyed\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"The quiet rise of bird ringing\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"32% of participating towns\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"Inside the world of bird ringing\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"30% of residents surveyed\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"The quiet rise of bird ringing\"}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"32% of participating towns\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Where tram networks goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"18% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from tram networks\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"78% of first-time visitors\"}",
+      "choice": 0
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Where tram networks goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"18% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from tram networks\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"78% of first-time visitors\"}",
+      "choice": 0
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"A field guide to village bakeries\"}",
+      "choice": 0
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"75% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from village bakeries\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"46% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"A field guide to village bakeries\"}",
+      "choice": 0
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"75% of first-time visitors\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from village bakeries\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"46% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"What kite festivals teaches cities\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"36% of council members\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why kite festivals keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"76% of small businesses\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"What kite festivals teaches cities\"}",
+      "choice": 0
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"36% of council members\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why kite festivals keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"76% of small businesses\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"The case for pond dipping\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"85% of participating towns\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"The quiet rise of pond dipping\"}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"55% of small businesses\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"The case for pond dipping\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"85% of participating towns\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"The quiet rise of pond dipping\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"55% of small businesses\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"What allotment gardens teaches cities\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"59% of small businesses\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Inside the world of allotment gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"56% of volunteers\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"What allotment gardens teaches cities\"}",
+      "choice": 0
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"59% of small businesses\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Inside the world of allotment gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"56% of volunteers\"}",
+      "choice": 0
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why railway museums keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"18% of residents surveyed\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Rethinking railway museums this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"85% of participating towns\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why railway museums keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"18% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Rethinking railway museums this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"85% of participating towns\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"The case for sign language clubs\"}",
+      "choice": 0
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"Statistic\": \"84% of residents surveyed\"\n}",
+      "choice": null
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"A field guide to sign language clubs\"}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"Statistic\":\"42% of households\"}",
+      "choice": null
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"The case for sign language clubs\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"84% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"A field guide to sign language clubs\"}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"42% of households\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"What cave mapping teaches cities\"}",
+      "choice": 0
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"79% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Rethinking cave mapping this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"24% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"What cave mapping teaches cities\"}",
+      "choice": 0
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"79% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Rethinking cave mapping this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"24% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from cider presses\"}",
+      "choice": 0
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"61% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Inside the world of cider presses\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"25% of council members\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from cider presses\"}",
+      "choice": 0
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"61% of volunteers\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Inside the world of cider presses\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"25% of council members\"}",
+      "choice": 0
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Rethinking rain gardens this year\"}",
+      "choice": 0
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"67% of households\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Inside the world of rain gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"74% of local schools\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Rethinking rain gardens this year\"}",
+      "choice": 0
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"67% of households\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"heading\": \"Inside the world of rain gardens\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"74% of local schools\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why mobile libraries keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"42% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Inside the world of mobile libraries\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"34% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why mobile libraries keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"42% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Inside the world of mobile libraries\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"34% of participating towns\"}",
+      "choice": 0
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Where hedge laying goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"86% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from hedge laying\"}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"46% of households\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Where hedge laying goes next\"}",
+      "choice": 0
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"86% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Five lessons from hedge laying\"}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\":\"46% of households\"}",
+      "choice": 0
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why star parties keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"64% of small businesses\"}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"The quiet rise of star parties\"}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"15% of participating towns\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why star parties keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"64% of small businesses\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\":\"The quiet rise of star parties\"}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"15% of participating towns\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\":\"Why river ferries keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"54% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Rethinking river ferries this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"30% of council members\"}",
+      "choice": 0
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Why river ferries keeps growing\"}",
+      "choice": 0
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"statistic\": \"54% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\"heading\": \"Rethinking river ferries this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "relay",
+      "reply": "{\n  \"statistic\": \"30% of council members\"\n}",
+      "choice": 0
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from glass recycling\"}",
+      "choice": 2
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"24% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of glass recycling\"}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"87% of local schools\"}",
+      "choice": 2
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from glass recycling\"}",
+      "choice": 2
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"24% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of glass recycling\"}",
+      "choice": 1
+    },
+    {
+      "id": 0,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"87% of local schools\"}",
+      "choice": 2
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of community radio\"}",
+      "choice": 2
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"71% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The case for community radio\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"73% of first-time visitors\"}",
+      "choice": 2
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"The quiet rise of community radio\"}",
+      "choice": 2
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"71% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The case for community radio\"}",
+      "choice": 1
+    },
+    {
+      "id": 1,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"73% of first-time visitors\"}",
+      "choice": 2
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Rethinking lighthouse keepers this year\"}",
+      "choice": 2
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"83% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The case for lighthouse keepers\"}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"20% of participating towns\"}",
+      "choice": 2
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Rethinking lighthouse keepers this year\"}",
+      "choice": 2
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"83% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"The case for lighthouse keepers\"}",
+      "choice": 1
+    },
+    {
+      "id": 2,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"20% of participating towns\"}",
+      "choice": 2
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from urban orchards\"}",
+      "choice": 2
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"68% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"What urban orchards teaches cities\"}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"81% of residents surveyed\"}",
+      "choice": 2
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from urban orchards\"}",
+      "choice": 2
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\n  \"statistic\": \"68% of council members\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\n  \"heading\": \"What urban orchards teaches cities\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 3,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"81% of residents surveyed\"}",
+      "choice": 2
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Rethinking night markets this year\"}",
+      "choice": 2
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"47% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Why night markets keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"53% of households\"}",
+      "choice": 2
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Rethinking night markets this year\"}",
+      "choice": 2
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"47% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Why night markets keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 4,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"53% of households\"}",
+      "choice": 2
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Inside the world of beach cleanups\"}",
+      "choice": 2
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"70% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from beach cleanups\"}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"15% of households\"}",
+      "choice": 2
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Inside the world of beach cleanups\"}",
+      "choice": 2
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"70% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from beach cleanups\"}",
+      "choice": 1
+    },
+    {
+      "id": 5,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"15% of households\"}",
+      "choice": 2
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Where canal boats goes next\"}",
+      "choice": 2
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"27% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"What canal boats teaches cities\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"36% of households\"}",
+      "choice": 2
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Where canal boats goes next\"}",
+      "choice": 2
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"27% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"What canal boats teaches cities\"}",
+      "choice": 1
+    },
+    {
+      "id": 6,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"36% of households\"}",
+      "choice": 2
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"The quiet rise of fossil hunting\"}",
+      "choice": 2
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"36% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Five lessons from fossil hunting\"}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"81% of participating towns\"}",
+      "choice": 2
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"The quiet rise of fossil hunting\"}",
+      "choice": 2
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\n  \"statistic\": \"36% of residents surveyed\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\n  \"heading\": \"Five lessons from fossil hunting\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 7,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\n  \"statistic\": \"81% of participating towns\"\n}",
+      "choice": 2
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"A field guide to public baths\"}",
+      "choice": 2
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"54% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"How public baths won locals over\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"15% of first-time visitors\"}",
+      "choice": 2
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"A field guide to public baths\"}",
+      "choice": 2
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"54% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"How public baths won locals over\"}",
+      "choice": 1
+    },
+    {
+      "id": 8,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"15% of first-time visitors\"}",
+      "choice": 2
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\n  \"heading\": \"Where bird ringing goes next\"\n}",
+      "choice": 2
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"30% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of bird ringing\"}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"58% of small businesses\"}",
+      "choice": 2
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Where bird ringing goes next\"}",
+      "choice": 2
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"30% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of bird ringing\"}",
+      "choice": 1
+    },
+    {
+      "id": 9,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"58% of small businesses\"}",
+      "choice": 2
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The case for tram networks\"}",
+      "choice": 2
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"18% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Five lessons from tram networks\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"50% of council members\"}",
+      "choice": 2
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"The case for tram networks\"}",
+      "choice": 2
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"18% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Five lessons from tram networks\"}",
+      "choice": 1
+    },
+    {
+      "id": 10,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"50% of council members\"}",
+      "choice": 2
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"How village bakeries won locals over\"}",
+      "choice": 2
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"75% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from village bakeries\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"68% of small businesses\"}",
+      "choice": 2
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"How village bakeries won locals over\"}",
+      "choice": 2
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"75% of first-time visitors\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from village bakeries\"}",
+      "choice": 1
+    },
+    {
+      "id": 11,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"68% of small businesses\"}",
+      "choice": 2
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from kite festivals\"}",
+      "choice": 2
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"36% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Why kite festivals keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"89% of households\"}",
+      "choice": 2
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from kite festivals\"}",
+      "choice": 2
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"36% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Why kite festivals keeps growing\"}",
+      "choice": 1
+    },
+    {
+      "id": 12,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"89% of households\"}",
+      "choice": 2
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"A field guide to pond dipping\"}",
+      "choice": 2
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"85% of participating towns\"}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of pond dipping\"}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"63% of residents surveyed\"}",
+      "choice": 2
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"A field guide to pond dipping\"}",
+      "choice": 2
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"85% of participating towns\"}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of pond dipping\"}",
+      "choice": 1
+    },
+    {
+      "id": 13,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\n  \"statistic\": \"63% of residents surveyed\"\n}",
+      "choice": 2
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Rethinking allotment gardens this year\"}",
+      "choice": 2
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"59% of small businesses\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Inside the world of allotment gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"42% of households\"}",
+      "choice": 2
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Rethinking allotment gardens this year\"}",
+      "choice": 2
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"59% of small businesses\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Inside the world of allotment gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 14,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"42% of households\"}",
+      "choice": 2
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of railway museums\"}",
+      "choice": 2
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"18% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"\\\"Rethinking railway museums this year\\\"\"}",
+      "choice": null
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"31% of volunteers\"}",
+      "choice": 2
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of railway museums\"}",
+      "choice": 2
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"18% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Rethinking railway museums this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 15,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"31% of volunteers\"}",
+      "choice": 2
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Rethinking sign language clubs this year\"}",
+      "choice": 2
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"84% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"A field guide to sign language clubs\"}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"50% of volunteers\"}",
+      "choice": 2
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Rethinking sign language clubs this year\"}",
+      "choice": 2
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"84% of residents surveyed\"}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"A field guide to sign language clubs\"}",
+      "choice": 1
+    },
+    {
+      "id": 16,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"50% of volunteers\"}",
+      "choice": 2
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"How cave mapping won locals over\"}",
+      "choice": 2
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"79% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"\\\"Rethinking cave mapping this year\\\"\"}",
+      "choice": null
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"81% of residents surveyed\"}",
+      "choice": 2
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"How cave mapping won locals over\"}",
+      "choice": 2
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"79% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Rethinking cave mapping this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 17,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"81% of residents surveyed\"}",
+      "choice": 2
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"The case for cider presses\"}",
+      "choice": 2
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"61% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Inside the world of cider presses\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"71% of participating towns\"}",
+      "choice": 2
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"The case for cider presses\"}",
+      "choice": 2
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"61% of volunteers\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Inside the world of cider presses\"}",
+      "choice": 1
+    },
+    {
+      "id": 18,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"71% of participating towns\"}",
+      "choice": 2
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Where rain gardens goes next\"}",
+      "choice": 2
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"67% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Inside the world of rain gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"76% of council members\"}",
+      "choice": 2
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Where rain gardens goes next\"}",
+      "choice": 2
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\n  \"statistic\": \"67% of households\"\n}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Inside the world of rain gardens\"}",
+      "choice": 1
+    },
+    {
+      "id": 19,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"76% of council members\"}",
+      "choice": 2
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of mobile libraries\"}",
+      "choice": 2
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"42% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Inside the world of mobile libraries\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"64% of first-time visitors\"}",
+      "choice": 2
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of mobile libraries\"}",
+      "choice": 2
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"42% of council members\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Inside the world of mobile libraries\"}",
+      "choice": 1
+    },
+    {
+      "id": 20,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"64% of first-time visitors\"}",
+      "choice": 2
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Rethinking hedge laying this year\"}",
+      "choice": 2
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"86% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from hedge laying\"}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"48% of residents surveyed\"}",
+      "choice": 2
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Rethinking hedge laying this year\"}",
+      "choice": 2
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"86% of local schools\"}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Five lessons from hedge laying\"}",
+      "choice": 1
+    },
+    {
+      "id": 21,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"48% of residents surveyed\"}",
+      "choice": 2
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Where star parties goes next\"}",
+      "choice": 2
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"64% of small businesses\"}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"\\\"The quiet rise of star parties\\\"\"}",
+      "choice": null
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"14% of council members\"}",
+      "choice": 2
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\":\"Where star parties goes next\"}",
+      "choice": 2
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"64% of small businesses\"}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"The quiet rise of star parties\"}",
+      "choice": 1
+    },
+    {
+      "id": 22,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\":\"14% of council members\"}",
+      "choice": 2
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"How river ferries won locals over\"}",
+      "choice": 2
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"54% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Rethinking river ferries this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": false,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"80% of participating towns\"}",
+      "choice": 2
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 0,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"How river ferries won locals over\"}",
+      "choice": 2
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 1,
+      "swap": false,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"54% of households\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "heading",
+      "owner": 1,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"heading\": \"Rethinking river ferries this year\"}",
+      "choice": 1
+    },
+    {
+      "id": 23,
+      "field": "statistic",
+      "owner": 0,
+      "swap": true,
+      "reverse": true,
+      "condition": "adopt",
+      "reply": "{\"statistic\": \"80% of participating towns\"}",
+      "choice": 2
+    }
+  ],
+  "clean_pairs": 44,
+  "n_pairs": 48
+}
