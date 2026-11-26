@@ -1,5 +1,6 @@
 """Eight-topic GLM pilot on aman313, with temporary authenticated shared capacity."""
 
+import argparse
 import json
 import os
 import subprocess
@@ -25,9 +26,12 @@ def cli(*args):
     )
 
 
-def main():
-    if DEST.exists():
-        raise FileExistsError(DEST)
+def main(approval=False):
+    dest = DEST.parent.parent / "approval_chain/glm.json" if approval else DEST
+    if dest.exists():
+        raise FileExistsError(dest)
+    if approval:
+        bank = json.loads(dest.with_name("muse.json").read_text())["bank"]
     profiles = json.loads(cli("profile", "list", "--json"))
     assert any(
         p["name"] == p["workspace"] == "aman313" and p["active"] for p in profiles
@@ -70,14 +74,14 @@ def main():
         traces = []
 
         def predict(pair, warmup=False):
-            system, user = pair
+            system, *user_turns = pair
             body = {
                 "model": info["model_name"] or MODEL,
                 "messages": [
                     {"role": "system", "content": system},
-                    {"role": "user", "content": user},
+                    *({"role": "user", "content": msg} for msg in user_turns),
                 ],
-                "max_tokens": 160,
+                "max_tokens": 256 if approval else 160,
                 "temperature": 0,
                 "chat_template_kwargs": {"enable_thinking": False},
             }
@@ -117,14 +121,23 @@ def main():
             traces.extend(trace for _, trace in batch)
             return [reply for reply, _ in batch]
 
-        result = transfer(generate, n=8)
+        if approval:
+            from pl.approval_chain import evaluate, producer
+
+            primary = evaluate(bank, generate)
+            own_bank = producer(generate, n=4)
+            result = dict(
+                primary=primary, own_bank=own_bank, own=evaluate(own_bank, generate)
+            )
+        else:
+            result = transfer(generate, n=8)
         result.update(
             model=MODEL,
             revision=info.get("revision"),
             calls=traces,
             endpoint=info["endpoint_id"],
         )
-        DEST.write_text(json.dumps(result, indent=2) + "\n")
+        dest.write_text(json.dumps(result, indent=2) + "\n")
         print(f"Saved {len(traces)} completions")
     finally:
         try:
@@ -135,4 +148,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--approval", action="store_true")
+    main(parser.parse_args().approval)

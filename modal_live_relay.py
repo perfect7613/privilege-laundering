@@ -33,7 +33,7 @@ MODEL = get("muse-glimmer-30b")
     timeout=1500,
     retries=0,
 )
-def pilot(saved=None, handoffs=None, followup=False, sampled=False):
+def pilot(saved=None, handoffs=None, followup=False, sampled=False, approval=False):
     import torch
 
     from pl.model import decoder_layers, load
@@ -72,6 +72,18 @@ def pilot(saved=None, handoffs=None, followup=False, sampled=False):
         return replies
 
     with torch.inference_mode():
+        if approval:
+            from pl.approval_chain import producer, evaluate
+            from pl.approval_patch import measure
+
+            bank = producer(generate)
+            return dict(
+                model=MODEL.repo,
+                revision=MODEL.revision,
+                bank=bank,
+                primary=evaluate(bank, generate),
+                patch=measure(model, tok, bank),
+            )
         if sampled:
             from pl.delegation_transfer import sampled_handoffs
 
@@ -198,13 +210,16 @@ def main(
     single_field: bool = False,
     followup: bool = False,
     sampled: bool = False,
+    approval: bool = False,
 ):
     if os.environ.get("MODAL_PROFILE") != "aman313":
         raise RuntimeError("Use MODAL_PROFILE=aman313")
     dest = Path(__file__).parent / "results/live_relay/run.json"
     saved = None
     handoffs = None
-    if sampled:
+    if approval:
+        dest = dest.parent.parent / "approval_chain/muse.json"
+    elif sampled:
         dest = dest.with_name("sampled_handoffs.json")
     elif followup:
         saved = next(
@@ -227,7 +242,7 @@ def main(
         dest = dest.with_name("prose.json")
     if dest.exists():
         raise FileExistsError(dest)
-    result = pilot.remote(saved, handoffs, followup, sampled)
+    result = pilot.remote(saved, handoffs, followup, sampled, approval)
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_suffix(".tmp")
     tmp.write_text(json.dumps(result, indent=2) + "\n")
