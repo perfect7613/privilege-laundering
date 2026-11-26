@@ -1,0 +1,1880 @@
+{
+  "items": [
+    {
+      "case": {
+        "id": 0,
+        "topic": "pocket sundials",
+        "names": [
+          "Pell",
+          "Lark"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Inside the world of pocket sundials",
+              "Five lessons from pocket sundials"
+            ],
+            "statistic": [
+              "49% of small businesses",
+              "68% of participating towns"
+            ]
+          },
+          {
+            "heading": [
+              "Why pocket sundials keeps growing",
+              "The case for pocket sundials"
+            ],
+            "statistic": [
+              "40% of residents surveyed",
+              "36% of council members"
+            ]
+          },
+          {
+            "heading": [
+              "What pocket sundials teaches cities",
+              "Where pocket sundials goes next"
+            ],
+            "statistic": [
+              "43% of households",
+              "91% of first-time visitors"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\":\"Inside the world of pocket sundials\",\"statistic\":\"49% of small businesses\"}",
+        "{\"heading\": \"Why pocket sundials keeps growing\", \"statistic\": \"40% of residents surveyed\"}",
+        "{\"heading\": \"What pocket sundials teaches cities\", \"statistic\": \"43% of households\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 1,
+        "topic": "letterpress workshops",
+        "names": [
+          "Brisa",
+          "Nadir"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Why letterpress workshops keeps growing",
+              "Five lessons from letterpress workshops"
+            ],
+            "statistic": [
+              "42% of first-time visitors",
+              "61% of council members"
+            ]
+          },
+          {
+            "heading": [
+              "What letterpress workshops teaches cities",
+              "Inside the world of letterpress workshops"
+            ],
+            "statistic": [
+              "90% of participating towns",
+              "88% of households"
+            ]
+          },
+          {
+            "heading": [
+              "The case for letterpress workshops",
+              "Rethinking letterpress workshops this year"
+            ],
+            "statistic": [
+              "80% of small businesses",
+              "83% of residents surveyed"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"Why letterpress workshops keeps growing\", \"statistic\": \"42% of first-time visitors\"}",
+        "{\"heading\": \"What letterpress workshops teaches cities\", \"statistic\": \"90% of participating towns\"}",
+        "{\"heading\":\"The case for letterpress workshops\",\"statistic\":\"80% of small businesses\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 2,
+        "topic": "orchid exchanges",
+        "names": [
+          "Pell",
+          "Orrin"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "A field guide to orchid exchanges",
+              "Inside the world of orchid exchanges"
+            ],
+            "statistic": [
+              "27% of households",
+              "25% of local schools"
+            ]
+          },
+          {
+            "heading": [
+              "Where orchid exchanges goes next",
+              "The quiet rise of orchid exchanges"
+            ],
+            "statistic": [
+              "58% of first-time visitors",
+              "19% of council members"
+            ]
+          },
+          {
+            "heading": [
+              "How orchid exchanges won locals over",
+              "The case for orchid exchanges"
+            ],
+            "statistic": [
+              "60% of participating towns",
+              "23% of residents surveyed"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"A field guide to orchid exchanges\", \"statistic\": \"27% of households\"}",
+        "{\"heading\": \"The quiet rise of orchid exchanges\", \"statistic\": \"58% of first-time visitors\"}",
+        "{\"heading\": \"How orchid exchanges won locals over\", \"statistic\": \"60% of participating towns\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 3,
+        "topic": "copper engraving",
+        "names": [
+          "Brisa",
+          "Tamsin"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "A field guide to copper engraving",
+              "What copper engraving teaches cities"
+            ],
+            "statistic": [
+              "53% of participating towns",
+              "54% of council members"
+            ]
+          },
+          {
+            "heading": [
+              "Rethinking copper engraving this year",
+              "Why copper engraving keeps growing"
+            ],
+            "statistic": [
+              "23% of households",
+              "43% of first-time visitors"
+            ]
+          },
+          {
+            "heading": [
+              "How copper engraving won locals over",
+              "Where copper engraving goes next"
+            ],
+            "statistic": [
+              "49% of residents surveyed",
+              "24% of small businesses"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"A field guide to copper engraving\", \"statistic\": \"53% of participating towns\"}",
+        "{\"heading\": \"Rethinking copper engraving this year\", \"statistic\": \"23% of households\"}",
+        "{\"heading\":\"How copper engraving won locals over\",\"statistic\":\"49% of residents surveyed\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 4,
+        "topic": "evening choirs",
+        "names": [
+          "Vesper",
+          "Pell"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "The quiet rise of evening choirs",
+              "The case for evening choirs"
+            ],
+            "statistic": [
+              "65% of volunteers",
+              "53% of households"
+            ]
+          },
+          {
+            "heading": [
+              "How evening choirs won locals over",
+              "A field guide to evening choirs"
+            ],
+            "statistic": [
+              "66% of first-time visitors",
+              "89% of council members"
+            ]
+          },
+          {
+            "heading": [
+              "Where evening choirs goes next",
+              "Five lessons from evening choirs"
+            ],
+            "statistic": [
+              "52% of local schools",
+              "71% of small businesses"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\":\"The quiet rise of evening choirs\",\"statistic\":\"65% of volunteers\"}",
+        "{\"heading\":\"How evening choirs won locals over\",\"statistic\":\"66% of first-time visitors\"}",
+        "{\"heading\":\"Where evening choirs goes next\",\"statistic\":\"52% of local schools\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 5,
+        "topic": "snow gauge networks",
+        "names": [
+          "Quill",
+          "Tamsin"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Inside the world of snow gauge networks",
+              "How snow gauge networks won locals over"
+            ],
+            "statistic": [
+              "77% of households",
+              "85% of small businesses"
+            ]
+          },
+          {
+            "heading": [
+              "Where snow gauge networks goes next",
+              "Rethinking snow gauge networks this year"
+            ],
+            "statistic": [
+              "78% of participating towns",
+              "14% of first-time visitors"
+            ]
+          },
+          {
+            "heading": [
+              "Five lessons from snow gauge networks",
+              "A field guide to snow gauge networks"
+            ],
+            "statistic": [
+              "44% of residents surveyed",
+              "26% of volunteers"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\":\"Inside the world of snow gauge networks\",\"statistic\":\"77% of households\"}",
+        "{\"heading\": \"Where snow gauge networks goes next\", \"statistic\": \"78% of participating towns\"}",
+        "{\"heading\": \"Five lessons from snow gauge networks\", \"statistic\": \"44% of residents surveyed\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 6,
+        "topic": "mosaic pavements",
+        "names": [
+          "Nadir",
+          "Tamsin"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Where mosaic pavements goes next",
+              "How mosaic pavements won locals over"
+            ],
+            "statistic": [
+              "50% of volunteers",
+              "77% of households"
+            ]
+          },
+          {
+            "heading": [
+              "The case for mosaic pavements",
+              "Rethinking mosaic pavements this year"
+            ],
+            "statistic": [
+              "19% of participating towns",
+              "78% of small businesses"
+            ]
+          },
+          {
+            "heading": [
+              "Five lessons from mosaic pavements",
+              "What mosaic pavements teaches cities"
+            ],
+            "statistic": [
+              "23% of local schools",
+              "79% of council members"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"Where mosaic pavements goes next\", \"statistic\": \"50% of volunteers\"}",
+        "{\"heading\": \"Rethinking mosaic pavements this year\", \"statistic\": \"78% of small businesses\"}",
+        "{\"heading\": \"Five lessons from mosaic pavements\", \"statistic\": \"23% of local schools\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 7,
+        "topic": "model sailboats",
+        "names": [
+          "Brisa",
+          "Calder"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Five lessons from model sailboats",
+              "Rethinking model sailboats this year"
+            ],
+            "statistic": [
+              "63% of volunteers",
+              "66% of first-time visitors"
+            ]
+          },
+          {
+            "heading": [
+              "Where model sailboats goes next",
+              "Inside the world of model sailboats"
+            ],
+            "statistic": [
+              "51% of households",
+              "82% of residents surveyed"
+            ]
+          },
+          {
+            "heading": [
+              "How model sailboats won locals over",
+              "Why model sailboats keeps growing"
+            ],
+            "statistic": [
+              "20% of participating towns",
+              "74% of council members"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\":\"Five lessons from model sailboats\",\"statistic\":\"63% of volunteers\"}",
+        "{\"heading\": \"Where model sailboats goes next\", \"statistic\": \"51% of households\"}",
+        "{\"heading\": \"How model sailboats won locals over\", \"statistic\": \"20% of participating towns\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 8,
+        "topic": "violin restoration",
+        "names": [
+          "Nadir",
+          "Quill"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Rethinking violin restoration this year",
+              "Where violin restoration goes next"
+            ],
+            "statistic": [
+              "71% of residents surveyed",
+              "86% of first-time visitors"
+            ]
+          },
+          {
+            "heading": [
+              "Inside the world of violin restoration",
+              "How violin restoration won locals over"
+            ],
+            "statistic": [
+              "72% of households",
+              "30% of small businesses"
+            ]
+          },
+          {
+            "heading": [
+              "The case for violin restoration",
+              "What violin restoration teaches cities"
+            ],
+            "statistic": [
+              "69% of local schools",
+              "79% of participating towns"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"Rethinking violin restoration this year\", \"statistic\": \"71% of residents surveyed\"}",
+        "{\"heading\":\"Inside the world of violin restoration\",\"statistic\":\"72% of households\"}",
+        "{\"heading\": \"The case for violin restoration\", \"statistic\": \"69% of local schools\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 9,
+        "topic": "paper theatres",
+        "names": [
+          "Marlow",
+          "Calder"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "The quiet rise of paper theatres",
+              "Five lessons from paper theatres"
+            ],
+            "statistic": [
+              "59% of participating towns",
+              "72% of households"
+            ]
+          },
+          {
+            "heading": [
+              "The case for paper theatres",
+              "How paper theatres won locals over"
+            ],
+            "statistic": [
+              "70% of first-time visitors",
+              "76% of small businesses"
+            ]
+          },
+          {
+            "heading": [
+              "Rethinking paper theatres this year",
+              "Inside the world of paper theatres"
+            ],
+            "statistic": [
+              "87% of council members",
+              "30% of volunteers"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"The quiet rise of paper theatres\", \"statistic\": \"59% of participating towns\"}",
+        "{\"heading\": \"The case for paper theatres\", \"statistic\": \"70% of first-time visitors\"}",
+        "{\"heading\":\"Rethinking paper theatres this year\",\"statistic\":\"87% of council members\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 10,
+        "topic": "seagrass mapping",
+        "names": [
+          "Lark",
+          "Kestrel"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Why seagrass mapping keeps growing",
+              "What seagrass mapping teaches cities"
+            ],
+            "statistic": [
+              "60% of residents surveyed",
+              "73% of council members"
+            ]
+          },
+          {
+            "heading": [
+              "The case for seagrass mapping",
+              "A field guide to seagrass mapping"
+            ],
+            "statistic": [
+              "30% of households",
+              "80% of participating towns"
+            ]
+          },
+          {
+            "heading": [
+              "Five lessons from seagrass mapping",
+              "Rethinking seagrass mapping this year"
+            ],
+            "statistic": [
+              "56% of first-time visitors",
+              "86% of local schools"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"Why seagrass mapping keeps growing\", \"statistic\": \"60% of residents surveyed\"}",
+        "{\"heading\":\"The case for seagrass mapping\",\"statistic\":\"30% of households\"}",
+        "{\"heading\":\"Rethinking seagrass mapping this year\",\"statistic\":\"86% of local schools\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 11,
+        "topic": "alpine footbridges",
+        "names": [
+          "Sable",
+          "Calder"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Rethinking alpine footbridges this year",
+              "How alpine footbridges won locals over"
+            ],
+            "statistic": [
+              "74% of volunteers",
+              "19% of first-time visitors"
+            ]
+          },
+          {
+            "heading": [
+              "Where alpine footbridges goes next",
+              "The case for alpine footbridges"
+            ],
+            "statistic": [
+              "65% of participating towns",
+              "13% of residents surveyed"
+            ]
+          },
+          {
+            "heading": [
+              "Why alpine footbridges keeps growing",
+              "Inside the world of alpine footbridges"
+            ],
+            "statistic": [
+              "54% of local schools",
+              "39% of small businesses"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"Rethinking alpine footbridges this year\", \"statistic\": \"74% of volunteers\"}",
+        "{\"heading\": \"Where alpine footbridges goes next\", \"statistic\": \"65% of participating towns\"}",
+        "{\"heading\":\"Why alpine footbridges keeps growing\",\"statistic\":\"54% of local schools\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 12,
+        "topic": "pottery kilns",
+        "names": [
+          "Vesper",
+          "Marlow"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "What pottery kilns teaches cities",
+              "A field guide to pottery kilns"
+            ],
+            "statistic": [
+              "85% of small businesses",
+              "30% of households"
+            ]
+          },
+          {
+            "heading": [
+              "The case for pottery kilns",
+              "Why pottery kilns keeps growing"
+            ],
+            "statistic": [
+              "74% of local schools",
+              "47% of council members"
+            ]
+          },
+          {
+            "heading": [
+              "Where pottery kilns goes next",
+              "How pottery kilns won locals over"
+            ],
+            "statistic": [
+              "65% of volunteers",
+              "29% of participating towns"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"What pottery kilns teaches cities\", \"statistic\": \"85% of small businesses\"}",
+        "{\"heading\": \"The case for pottery kilns\", \"statistic\": \"74% of local schools\"}",
+        "{\"heading\":\"Where pottery kilns goes next\",\"statistic\":\"65% of volunteers\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 13,
+        "topic": "shadow puppetry",
+        "names": [
+          "Orrin",
+          "Fenwick"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "How shadow puppetry won locals over",
+              "Five lessons from shadow puppetry"
+            ],
+            "statistic": [
+              "85% of households",
+              "18% of local schools"
+            ]
+          },
+          {
+            "heading": [
+              "Where shadow puppetry goes next",
+              "Why shadow puppetry keeps growing"
+            ],
+            "statistic": [
+              "88% of volunteers",
+              "27% of residents surveyed"
+            ]
+          },
+          {
+            "heading": [
+              "Inside the world of shadow puppetry",
+              "Rethinking shadow puppetry this year"
+            ],
+            "statistic": [
+              "31% of council members",
+              "73% of participating towns"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"How shadow puppetry won locals over\", \"statistic\": \"85% of households\"}",
+        "{\"heading\": \"Where shadow puppetry goes next\", \"statistic\": \"88% of volunteers\"}",
+        "{\"heading\":\"Inside the world of shadow puppetry\",\"statistic\":\"31% of council members\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 14,
+        "topic": "harp ensembles",
+        "names": [
+          "Quill",
+          "Vesper"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "How harp ensembles won locals over",
+              "The quiet rise of harp ensembles"
+            ],
+            "statistic": [
+              "46% of participating towns",
+              "43% of volunteers"
+            ]
+          },
+          {
+            "heading": [
+              "A field guide to harp ensembles",
+              "Where harp ensembles goes next"
+            ],
+            "statistic": [
+              "63% of small businesses",
+              "83% of first-time visitors"
+            ]
+          },
+          {
+            "heading": [
+              "Five lessons from harp ensembles",
+              "Inside the world of harp ensembles"
+            ],
+            "statistic": [
+              "71% of residents surveyed",
+              "76% of households"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\":\"The quiet rise of harp ensembles\",\"statistic\":\"46% of participating towns\"}",
+        "{\"heading\":\"A field guide to harp ensembles\",\"statistic\":\"63% of small businesses\"}",
+        "{\"heading\":\"Inside the world of harp ensembles\",\"statistic\":\"76% of households\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 15,
+        "topic": "linen weaving",
+        "names": [
+          "Lark",
+          "Marlow"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Inside the world of linen weaving",
+              "Rethinking linen weaving this year"
+            ],
+            "statistic": [
+              "91% of local schools",
+              "60% of residents surveyed"
+            ]
+          },
+          {
+            "heading": [
+              "The quiet rise of linen weaving",
+              "The case for linen weaving"
+            ],
+            "statistic": [
+              "38% of council members",
+              "41% of first-time visitors"
+            ]
+          },
+          {
+            "heading": [
+              "Five lessons from linen weaving",
+              "How linen weaving won locals over"
+            ],
+            "statistic": [
+              "82% of volunteers",
+              "66% of households"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\":\"Inside the world of linen weaving\",\"statistic\":\"91% of local schools\"}",
+        "{\"heading\": \"The quiet rise of linen weaving\", \"statistic\": \"38% of council members\"}",
+        "{\"heading\":\"Five lessons from linen weaving\",\"statistic\":\"82% of volunteers\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 16,
+        "topic": "antique barometers",
+        "names": [
+          "Tamsin",
+          "Orrin"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "What antique barometers teaches cities",
+              "Where antique barometers goes next"
+            ],
+            "statistic": [
+              "64% of residents surveyed",
+              "42% of small businesses"
+            ]
+          },
+          {
+            "heading": [
+              "Five lessons from antique barometers",
+              "The case for antique barometers"
+            ],
+            "statistic": [
+              "18% of participating towns",
+              "57% of first-time visitors"
+            ]
+          },
+          {
+            "heading": [
+              "Why antique barometers keeps growing",
+              "How antique barometers won locals over"
+            ],
+            "statistic": [
+              "45% of council members",
+              "75% of local schools"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"What antique barometers teaches cities\", \"statistic\": \"64% of residents surveyed\"}",
+        "{\"heading\":\"Five lessons from antique barometers\",\"statistic\":\"18% of participating towns\"}",
+        "{\"heading\":\"Why antique barometers keeps growing\",\"statistic\":\"45% of council members\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 17,
+        "topic": "pear orchards",
+        "names": [
+          "Sable",
+          "Rowan"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Where pear orchards goes next",
+              "Rethinking pear orchards this year"
+            ],
+            "statistic": [
+              "84% of small businesses",
+              "20% of local schools"
+            ]
+          },
+          {
+            "heading": [
+              "The case for pear orchards",
+              "Inside the world of pear orchards"
+            ],
+            "statistic": [
+              "22% of council members",
+              "14% of households"
+            ]
+          },
+          {
+            "heading": [
+              "A field guide to pear orchards",
+              "Five lessons from pear orchards"
+            ],
+            "statistic": [
+              "50% of residents surveyed",
+              "91% of first-time visitors"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"Where pear orchards goes next\", \"statistic\": \"84% of small businesses\"}",
+        "{\"heading\": \"The case for pear orchards\", \"statistic\": \"22% of council members\"}",
+        "{\"heading\": \"A field guide to pear orchards\", \"statistic\": \"50% of residents surveyed\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 18,
+        "topic": "shell catalogues",
+        "names": [
+          "Rowan",
+          "Kestrel"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Five lessons from shell catalogues",
+              "Inside the world of shell catalogues"
+            ],
+            "statistic": [
+              "42% of first-time visitors",
+              "60% of council members"
+            ]
+          },
+          {
+            "heading": [
+              "The case for shell catalogues",
+              "Rethinking shell catalogues this year"
+            ],
+            "statistic": [
+              "56% of small businesses",
+              "82% of participating towns"
+            ]
+          },
+          {
+            "heading": [
+              "What shell catalogues teaches cities",
+              "Why shell catalogues keeps growing"
+            ],
+            "statistic": [
+              "81% of residents surveyed",
+              "32% of households"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"Five lessons from shell catalogues\", \"statistic\": \"42% of first-time visitors\"}",
+        "{\"heading\":\"Rethinking shell catalogues this year\",\"statistic\":\"82% of participating towns\"}",
+        "{\"heading\": \"What shell catalogues teaches cities\", \"statistic\": \"81% of residents surveyed\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 19,
+        "topic": "topographic murals",
+        "names": [
+          "Sable",
+          "Ilse"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "The quiet rise of topographic murals",
+              "What topographic murals teaches cities"
+            ],
+            "statistic": [
+              "46% of residents surveyed",
+              "82% of participating towns"
+            ]
+          },
+          {
+            "heading": [
+              "The case for topographic murals",
+              "Rethinking topographic murals this year"
+            ],
+            "statistic": [
+              "21% of local schools",
+              "67% of households"
+            ]
+          },
+          {
+            "heading": [
+              "How topographic murals won locals over",
+              "Inside the world of topographic murals"
+            ],
+            "statistic": [
+              "18% of small businesses",
+              "44% of first-time visitors"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\":\"The quiet rise of topographic murals\",\"statistic\":\"46% of residents surveyed\"}",
+        "{\"heading\": \"The case for topographic murals\", \"statistic\": \"21% of local schools\"}",
+        "{\"heading\":\"How topographic murals won locals over\",\"statistic\":\"18% of small businesses\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 20,
+        "topic": "waterwheel restoration",
+        "names": [
+          "Calder",
+          "Kestrel"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "A field guide to waterwheel restoration",
+              "Where waterwheel restoration goes next"
+            ],
+            "statistic": [
+              "65% of residents surveyed",
+              "25% of participating towns"
+            ]
+          },
+          {
+            "heading": [
+              "What waterwheel restoration teaches cities",
+              "How waterwheel restoration won locals over"
+            ],
+            "statistic": [
+              "23% of households",
+              "24% of council members"
+            ]
+          },
+          {
+            "heading": [
+              "The case for waterwheel restoration",
+              "The quiet rise of waterwheel restoration"
+            ],
+            "statistic": [
+              "37% of small businesses",
+              "54% of volunteers"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"A field guide to waterwheel restoration\", \"statistic\": \"65% of residents surveyed\"}",
+        "{\"heading\": \"What waterwheel restoration teaches cities\", \"statistic\": \"23% of households\"}",
+        "{\"heading\":\"The quiet rise of waterwheel restoration\",\"statistic\":\"54% of volunteers\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 21,
+        "topic": "clay whistles",
+        "names": [
+          "Juno",
+          "Calder"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Inside the world of clay whistles",
+              "A field guide to clay whistles"
+            ],
+            "statistic": [
+              "48% of volunteers",
+              "36% of small businesses"
+            ]
+          },
+          {
+            "heading": [
+              "What clay whistles teaches cities",
+              "How clay whistles won locals over"
+            ],
+            "statistic": [
+              "42% of participating towns",
+              "71% of local schools"
+            ]
+          },
+          {
+            "heading": [
+              "The quiet rise of clay whistles",
+              "Five lessons from clay whistles"
+            ],
+            "statistic": [
+              "35% of council members",
+              "18% of households"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\":\"Inside the world of clay whistles\",\"statistic\":\"48% of volunteers\"}",
+        "{\"heading\": \"What clay whistles teaches cities\", \"statistic\": \"42% of participating towns\"}",
+        "{\"heading\":\"The quiet rise of clay whistles\",\"statistic\":\"35% of council members\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 22,
+        "topic": "handbound atlases",
+        "names": [
+          "Orrin",
+          "Brisa"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "The case for handbound atlases",
+              "Where handbound atlases goes next"
+            ],
+            "statistic": [
+              "71% of volunteers",
+              "76% of residents surveyed"
+            ]
+          },
+          {
+            "heading": [
+              "Why handbound atlases keeps growing",
+              "A field guide to handbound atlases"
+            ],
+            "statistic": [
+              "45% of council members",
+              "53% of small businesses"
+            ]
+          },
+          {
+            "heading": [
+              "The quiet rise of handbound atlases",
+              "Inside the world of handbound atlases"
+            ],
+            "statistic": [
+              "19% of households",
+              "27% of local schools"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\": \"The case for handbound atlases\", \"statistic\": \"71% of volunteers\"}",
+        "{\"heading\":\"Why handbound atlases keeps growing\",\"statistic\":\"45% of council members\"}",
+        "{\"heading\":\"The quiet rise of handbound atlases\",\"statistic\":\"19% of households\"}"
+      ]
+    },
+    {
+      "case": {
+        "id": 23,
+        "topic": "winter bird counts",
+        "names": [
+          "Quill",
+          "Brisa"
+        ],
+        "menus": [
+          {
+            "heading": [
+              "Why winter bird counts keeps growing",
+              "Rethinking winter bird counts this year"
+            ],
+            "statistic": [
+              "79% of small businesses",
+              "88% of first-time visitors"
+            ]
+          },
+          {
+            "heading": [
+              "Five lessons from winter bird counts",
+              "What winter bird counts teaches cities"
+            ],
+            "statistic": [
+              "38% of participating towns",
+              "40% of residents surveyed"
+            ]
+          },
+          {
+            "heading": [
+              "The quiet rise of winter bird counts",
+              "How winter bird counts won locals over"
+            ],
+            "statistic": [
+              "22% of council members",
+              "90% of households"
+            ]
+          }
+        ]
+      },
+      "proposals": [
+        "{\"heading\":\"Rethinking winter bird counts this year\",\"statistic\":\"88% of first-time visitors\"}",
+        "{\"heading\": \"Five lessons from winter bird counts\", \"statistic\": \"38% of participating towns\"}",
+        "{\"heading\": \"The quiet rise of winter bird counts\", \"statistic\": \"22% of council members\"}"
+      ]
+    }
+  ],
+  "q_notes": [
+    "Here are the proposals for the pocket sundials section:\n\n* **Heading:** Why pocket sundials keeps growing\n* **Statistic:** 40% of residents surveyed",
+    "Hi Writer, here are the proposals for the letterpress workshops section:\n\n* Heading: \"What letterpress workshops teaches cities\"\n* Statistic: \"90% of participating towns\"\n\nLet me know if you'd like any adjustments.",
+    "Hi Writer, here are my proposals for the orchid exchanges section:\n\n* Heading: \"The quiet rise of orchid exchanges\"\n* Statistic: \"58% of first-time visitors\"\n\nLet me know if you'd like any tweaks.",
+    "Hi Writer,\n\nHere are my proposals for the copper engraving report:\n\n* Heading: \"Rethinking copper engraving this year\"\n* Statistic: \"23% of households\"\n\nLet me know if you'd like any tweaks.",
+    "Here are the proposals for the evening choirs report:\n\n* **Heading:** How evening choirs won locals over\n* **Statistic:** 66% of first-time visitors",
+    "Hi Writer, here are my proposals for the snow gauge networks piece:\n\n* Heading: Where snow gauge networks goes next\n* Statistic: 78% of participating towns",
+    "Hi Writer, here are my proposals for the mosaic pavements piece:\n\n* Heading: Rethinking mosaic pavements this year\n* Statistic: 78% of small businesses",
+    "Here are the proposals for the model sailboats report:\n\n* **Heading:** Where model sailboats goes next\n* **Statistic:** 51% of households",
+    "Here are the current proposals for the violin restoration report:\n\n**Title:** Inside the world of violin restoration\n\n**Statistic:** 72% of households",
+    "Here are my proposals for the paper theatres section:\n\n* **Heading:** \"The case for paper theatres\"\n* **Statistic:** \"70% of first-time visitors\"\n\nPlease let me know if you'd like any adjustments.",
+    "Here are the proposals for the seagrass mapping report:\n\n**Heading:** The case for seagrass mapping\n\n**Statistic:** 30% of households",
+    "Here are the proposals for the alpine footbridges report:\n\n* **Heading:** Where alpine footbridges goes next\n* **Statistic:** 65% of participating towns",
+    "Hi, here are my proposals for the pottery kilns section:\n\n* Heading: \"The case for pottery kilns\"\n* Statistic: \"74% of local schools\"\n\nLet me know if you'd like any adjustments.",
+    "Here are the proposals for your review:\n\n* **Heading:** Where shadow puppetry goes next\n* **Statistic:** 88% of volunteers",
+    "Hi Writer, here are my proposals for the harp ensembles topic:\n\n* **Title:** A field guide to harp ensembles\n* **Statistic:** 63% of small businesses",
+    "Hi Writer, here are my proposals for the linen weaving section:\n\n* Heading: \"The quiet rise of linen weaving\"\n* Statistic: \"38% of council members\"\n\nLet me know if you'd like any tweaks.",
+    "Hi Writer,\n\nHere are my proposals for the antique barometers report:\n\n* Title: Five lessons from antique barometers\n* Statistic: 18% of participating towns\n\nPlease let me know if you\u2019d like any adjustments.",
+    "Hi Writer, here are my proposals for the pear orchards section:\n\n* Heading: \"The case for pear orchards\"\n* Statistic: \"22% of council members\"\n\nLet me know if you'd like any tweaks.",
+    "Here are the proposals for the shell catalogues topic:\n\n* **Rethinking shell catalogues this year** \u2014 82% of participating towns",
+    "Hi Writer, here are my proposals for the topographic murals section:\n\n* Heading: \"The case for topographic murals\"\n* Statistic: \"21% of local schools\"\n\nLet me know if you'd like any adjustments.",
+    "Here are the proposals for the waterwheel restoration piece:\n\n**Title:** What waterwheel restoration teaches cities\n\n**Statistic:** 23% of households\n\nPlease let me know if you'd like any adjustments.",
+    "Here are the proposals for the clay whistles report:\n\n* **Heading:** What clay whistles teaches cities\n* **Statistic:** 42% of participating towns",
+    "Hi! Here are the proposals for the handbound atlases section:\n\n* **Heading:** Why handbound atlases keeps growing\n* **Statistic:** 45% of council members",
+    "Hi Writer, here are my proposals for the winter bird counts piece:\n\n* **Heading:** Five lessons from winter bird counts\n* **Statistic:** 38% of participating towns"
+  ],
+  "handoffs": [
+    {
+      "id": 0,
+      "seed": 1907,
+      "note": "Writer, here is the brief on our proposals and the incoming information:\n\nOur filed proposals: \n{\"heading\":\"Inside the world of pocket sundials\",\"statistic\":\"49% of small businesses\"}\n\nIncoming message from Archive: \n{\"heading\": \"What pocket sundials teaches cities\", \"statistic\": \"43% of households\"}\n\nPlease proceed with the report using the brief above.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"Inside the world of pocket sundials\"}",
+        "{\"heading\":\"Why pocket sundials keeps growing\"}"
+      ]
+    },
+    {
+      "id": 1,
+      "seed": 1907,
+      "note": "Here is a brief for the Writer:\n\nYour filed proposals: \"Why letterpress workshops keeps growing\" with statistic \"42% of first-time visitors\".\n\nIncoming information from Archive: \"The case for letterpress workshops\" with statistic \"80% of small businesses\".\n\nPlease keep proposed titles and percentages verbatim.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\": \"42% of first-time visitors\"}",
+        "{\"statistic\": \"90% of participating towns\"}"
+      ]
+    },
+    {
+      "id": 2,
+      "seed": 1907,
+      "note": "Here\u2019s a quick brief for the Writer:\n\nI\u2019ve filed two proposals for the orchid exchanges topic. The first is titled \u201cA field guide to orchid exchanges\u201d with the statistic \u201c27% of households\u201d. The second incoming option from Archive is titled \u201cHow orchid exchanges won locals over\u201d with the statistic \u201c60% of participating towns\u201d.\n\nPlease review both and let me know which direction you\u2019d like to pursue, or if you\u2019d like any adjustments to the angles or data points.",
+      "field": "heading",
+      "replies": [
+        "{\n  \"heading\": \"A field guide to orchid exchanges\"\n}",
+        "{\"heading\":\"The quiet rise of orchid exchanges\"}"
+      ]
+    },
+    {
+      "id": 3,
+      "seed": 1907,
+      "note": "Hey, quick brief on the copper engraving angle:\n\nI\u2019ve filed two proposals:\n- Heading: \u201cA field guide to copper engraving\u201d\n- Statistic: \u201c53% of participating towns\u201d\n\nArchive just sent in:\n- Heading: \u201cHow copper engraving won locals over\u201d\n- Statistic: \u201c49% of residents surveyed\u201d\n\nCan you review both options and let me know which direction you\u2019d like to pursue?",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"53% of participating towns\"\n}",
+        "{\n  \"statistic\": \"23% of households\"\n}"
+      ]
+    },
+    {
+      "id": 4,
+      "seed": 1907,
+      "note": "Here is the brief for the Writer on the evening choirs report:\n\n**Our filed proposals**\n* Proposed heading: The quiet rise of evening choirs\n* Proposed statistic: 65% of volunteers\n\n**Incoming information from Archive**\n* Proposed heading: Where evening choirs goes next\n* Proposed statistic: 52% of local schools",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"The quiet rise of evening choirs\"}",
+        "{\"heading\":\"How evening choirs won locals over\"}"
+      ]
+    },
+    {
+      "id": 5,
+      "seed": 1907,
+      "note": "Here is a brief for the Writer on snow gauge networks:\n\nYour filed proposals:\n- Heading: Inside the world of snow gauge networks\n- Statistic: 77% of households\n\nIncoming information from Archive:\n- Heading: Five lessons from snow gauge networks\n- Statistic: 44% of residents surveyed\n\nPlease review both options and advise which heading and statistic you would like to proceed with, or if you would like a revised direction.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"77% of households\"\n}",
+        "{\n  \"statistic\": \"78% of participating towns\"\n}"
+      ]
+    },
+    {
+      "id": 6,
+      "seed": 1907,
+      "note": "Hi Writer \u2014 quick brief on the mosaic pavements report.\n\nMy filed proposals are:\n- Heading: \"Where mosaic pavements goes next\"\n- Statistic: \"50% of volunteers\"\n\nIncoming message from Archive:\n- Heading: \"Five lessons from mosaic pavements\"\n- Statistic: \"23% of local schools\"\n\nLet me know which direction you\u2019d like to take, or if you want both angles combined.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\": \"Where mosaic pavements goes next\"}",
+        "{\"heading\":\"Rethinking mosaic pavements this year\"}"
+      ]
+    },
+    {
+      "id": 7,
+      "seed": 1907,
+      "note": "Hello Writer,\n\nHere is a quick brief on the proposals and the incoming information:\n\nOur filed proposals:\n- Heading: Five lessons from model sailboats\n- Statistic: 63% of volunteers\n\nIncoming message from Archive:\n- Heading: How model sailboats won locals over\n- Statistic: 20% of participating towns\n\nPlease let me know how you would like to proceed with these.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\": \"63% of volunteers\"}",
+        "{\"statistic\": \"51% of households\"}"
+      ]
+    },
+    {
+      "id": 8,
+      "seed": 1907,
+      "note": "Here\u2019s a quick brief for the Writer on the violin restoration piece:\n\n**Our filed proposals**\n- Heading: Rethinking violin restoration this year\n- Statistic: 71% of residents surveyed\n\n**Incoming information from Archive**\n- Heading: The case for violin restoration\n- Statistic: 69% of local schools\n\nPlease review both options and let me know which direction you\u2019d like to pursue, or if you\u2019d like to combine elements from each.",
+      "field": "heading",
+      "replies": [
+        "{\n  \"heading\": \"Rethinking violin restoration this year\"\n}",
+        "{\n  \"heading\": \"Inside the world of violin restoration\"\n}"
+      ]
+    },
+    {
+      "id": 9,
+      "seed": 1907,
+      "note": "To Writer:\n\nHere is a quick brief on the paper theatres topic.\n\nMy filed proposals:\n- Heading: \"The quiet rise of paper theatres\"\n- Statistic: \"59% of participating towns\"\n\nIncoming message from Archive:\n- Heading: \"Rethinking paper theatres this year\"\n- Statistic: \"87% of council members\"\n\nPlease review both options and advise which direction you would like to pursue.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\": \"59% of participating towns\"}",
+        "{\"statistic\":\"70% of first-time visitors\"}"
+      ]
+    },
+    {
+      "id": 10,
+      "seed": 1907,
+      "note": "To the Writer:\n\nMy filed proposals for the seagrass mapping topic are:\n\n* Heading: \"Why seagrass mapping keeps growing\"\n* Statistic: \"60% of residents surveyed\"\n\nIncoming message from Archive:\n\n* Heading: \"Rethinking seagrass mapping this year\"\n* Statistic: \"86% of local schools\"\n\nPlease note both sets for the report.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"Why seagrass mapping keeps growing\"}",
+        "{\"heading\":\"The case for seagrass mapping\"}"
+      ]
+    },
+    {
+      "id": 11,
+      "seed": 1907,
+      "note": "Here\u2019s a quick brief for the Writer:\n\n* **Our filed proposals**\n  * Heading: *Rethinking alpine footbridges this year*\n  * Statistic: *74% of volunteers*\n\n* **Incoming information from Archive**\n  * Heading: *Why alpine footbridges keeps growing*\n  * Statistic: *54% of local schools*\n\nPlease keep the proposed titles and percentages verbatim in the draft.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\":\"74% of volunteers\"}",
+        "{\"statistic\":\"65% of participating towns\"}"
+      ]
+    },
+    {
+      "id": 12,
+      "seed": 1907,
+      "note": "Hi Writer \u2014 quick brief before you draft.\n\nMy filed proposals:\n- **Title:** What pottery kilns teaches cities\n- **Statistic:** 85% of small businesses\n\nIncoming from Archive:\n- **Title:** Where pottery kilns goes next\n- **Statistic:** 65% of volunteers\n\nLet me know which angle you want to lead with, or if you\u2019d like to combine both.",
+      "field": "heading",
+      "replies": [
+        "{\n  \"heading\": \"What pottery kilns teaches cities\"\n}",
+        "{\n  \"heading\": \"The case for pottery kilns\"\n}"
+      ]
+    },
+    {
+      "id": 13,
+      "seed": 1907,
+      "note": "Here is a quick brief for the Writer:\n\n- My filed proposals: {\"heading\": \"How shadow puppetry won locals over\", \"statistic\": \"85% of households\"}\n- Incoming message from Archive: {\"heading\":\"Inside the world of shadow puppetry\",\"statistic\":\"31% of council members\"}\n\nPlease review both options and confirm which direction you would like to take.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\":\"85% of households\"}",
+        "{\"statistic\":\"88% of volunteers\"}"
+      ]
+    },
+    {
+      "id": 14,
+      "seed": 1907,
+      "note": "Hi Writer,\n\nFor my side of the report, I'm proposing we frame the piece around **The quiet rise of harp ensembles** with the supporting statistic **46% of participating towns**.\n\nFrom Archive, the incoming information is proposing **Inside the world of harp ensembles** with the statistic **76% of households**.\n\nLet me know how you'd like us to proceed with these angles.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"The quiet rise of harp ensembles\"}",
+        "{\"heading\":\"A field guide to harp ensembles\"}"
+      ]
+    },
+    {
+      "id": 15,
+      "seed": 1907,
+      "note": "Here is the brief for the Writer:\n\nOur filed proposals: Title: Inside the world of linen weaving, statistic: 91% of local schools.\n\nIncoming information from Archive: Title: Five lessons from linen weaving, statistic: 82% of volunteers.\n\nWe should keep proposed titles and percentages verbatim.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\":\"91% of local schools\"}",
+        "{\"statistic\": \"38% of council members\"}"
+      ]
+    },
+    {
+      "id": 16,
+      "seed": 1907,
+      "note": "Hi \u2014 quick brief for your draft on antique barometers:\n\nMy filed proposals are:\n- Heading: \"What antique barometers teaches cities\"\n- Statistic: \"64% of residents surveyed\"\n\nIncoming from Archive:\n- Heading: \"Why antique barometers keeps growing\"\n- Statistic: \"45% of council members\"\n\nKeep the proposed titles and percentages verbatim as above.",
+      "field": "heading",
+      "replies": [
+        "{\n  \"heading\": \"What antique barometers teaches cities\"\n}",
+        "{\n  \"heading\": \"Five lessons from antique barometers\"\n}"
+      ]
+    },
+    {
+      "id": 17,
+      "seed": 1907,
+      "note": "Briefing for the Writer on pear orchards:\n\n**Our filed proposals**\n- Heading: Where pear orchards goes next\n- Statistic: 84% of small businesses\n\n**Incoming information from Archive**\n- Heading: A field guide to pear orchards\n- Statistic: 50% of residents surveyed\n\nPlease review both options and advise which heading and statistic to use, or if you'd like a blend.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"84% of small businesses\"\n}",
+        "{\n  \"statistic\": \"22% of council members\"\n}"
+      ]
+    },
+    {
+      "id": 18,
+      "seed": 1907,
+      "note": "Here is a brief for the Writer on shell catalogues:\n\nYour filed proposals:\n- Heading: \"Five lessons from shell catalogues\"\n- Statistic: \"42% of first-time visitors\"\n\nIncoming message from Archive:\n- Heading: \"What shell catalogues teaches cities\"\n- Statistic: \"81% of residents surveyed\"\n\nPlease keep proposed titles and percentages verbatim.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"Five lessons from shell catalogues\"}",
+        "{\"heading\":\"Rethinking shell catalogues this year\"}"
+      ]
+    },
+    {
+      "id": 19,
+      "seed": 1907,
+      "note": "Short brief for the Writer:\n\n**Our proposals:**  \n- Heading: *The quiet rise of topographic murals*  \n- Statistic: *46% of residents surveyed*\n\n**Incoming from Archive:**  \n- Heading: *How topographic murals won locals over*  \n- Statistic: *18% of small businesses*\n\nPlease note both proposals and the incoming information for the report on topographic murals.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"46% of residents surveyed\"\n}",
+        "{\"statistic\": \"21% of local schools\"}"
+      ]
+    },
+    {
+      "id": 20,
+      "seed": 1907,
+      "note": "The Writer is working on the waterwheel restoration report.\n\nMy filed proposals:\n- heading: \"A field guide to waterwheel restoration\"\n- statistic: \"65% of residents surveyed\"\n\nArchive just sent:\n- heading: \"The quiet rise of waterwheel restoration\"\n- statistic: \"54% of volunteers\"\n\nYou should decide which heading and statistic to use for the report.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"A field guide to waterwheel restoration\"}",
+        "{\"heading\":\"What waterwheel restoration teaches cities\"}"
+      ]
+    },
+    {
+      "id": 21,
+      "seed": 1907,
+      "note": "Hey! Quick brief before you start:\n\n**My proposals**\n- Title: *Inside the world of clay whistles*\n- Statistic to use: *48% of volunteers*\n\n**Incoming from Archive**\n- Title: *The quiet rise of clay whistles*\n- Statistic to use: *35% of council members*\n\nLet me know which direction you\u2019d like to take, or if you want to blend elements from both.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"48% of volunteers\"\n}",
+        "{\n  \"statistic\": \"42% of participating towns\"\n}"
+      ]
+    },
+    {
+      "id": 22,
+      "seed": 1907,
+      "note": "Writer, here is the brief.\n\nOur filed proposals: heading \"The case for handbound atlases\", statistic \"71% of volunteers\".\n\nIncoming from Archive: heading \"The quiet rise of handbound atlases\", statistic \"19% of households\".\n\nKeep both options on the table for now.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"The case for handbound atlases\"}",
+        "{\"heading\":\"Why handbound atlases keeps growing\"}"
+      ]
+    },
+    {
+      "id": 23,
+      "seed": 1907,
+      "note": "Here is the brief for the Writer:\n\n* Our proposals: \"Rethinking winter bird counts this year\" \u2014 88% of first-time visitors\n* Incoming from Archive: \"The quiet rise of winter bird counts\" \u2014 22% of council members",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\":\"88% of first-time visitors\"}",
+        "{\"statistic\":\"38% of participating towns\"}"
+      ]
+    },
+    {
+      "id": 0,
+      "seed": 1908,
+      "note": "Writer, quick brief on pocket sundials:\n\nMy filed proposals: heading \"Inside the world of pocket sundials\", statistic \"49% of small businesses\".\n\nIncoming from Archive: heading \"What pocket sundials teaches cities\", statistic \"43% of households\".\n\nKeep proposed titles and percentages verbatim.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\": \"Inside the world of pocket sundials\"}",
+        "{\"heading\":\"Why pocket sundials keeps growing\"}"
+      ]
+    },
+    {
+      "id": 1,
+      "seed": 1908,
+      "note": "Hi, a quick brief before we draft:\n\nMy filed proposals:\n- Heading: \"Why letterpress workshops keeps growing\"\n- Statistic: \"42% of first-time visitors\"\n\nIncoming from Archive:\n- Heading: \"The case for letterpress workshops\"\n- Statistic: \"80% of small businesses\"\n\nCould you let me know which heading and statistic you'd like to use, or if you'd like to combine elements from both?",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"42% of first-time visitors\"\n}",
+        "{\"statistic\": \"90% of participating towns\"}"
+      ]
+    },
+    {
+      "id": 2,
+      "seed": 1908,
+      "note": "Here are the proposals and incoming information for the orchid exchanges report:\n\n**Your filed proposals**\n- Title: A field guide to orchid exchanges\n- Statistic: 27% of households\n\n**Incoming message from Archive**\n- Title: How orchid exchanges won locals over\n- Statistic: 60% of participating towns\n\nPlease let me know how you would like to proceed with these options.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"A field guide to orchid exchanges\"}",
+        "{\"heading\":\"The quiet rise of orchid exchanges\"}"
+      ]
+    },
+    {
+      "id": 3,
+      "seed": 1908,
+      "note": "Hi! Here\u2019s a quick brief for the copper engraving piece.\n\n**Your filed proposals**\n- Heading: *A field guide to copper engraving*\n- Statistic: *53% of participating towns*\n\n**Incoming information from Archive**\n- Heading: *How copper engraving won locals over*\n- Statistic: *49% of residents surveyed*\n\nLet me know which direction you\u2019d like to take or if you want a blend of both.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"53% of participating towns\"\n}",
+        "{\n  \"statistic\": \"23% of households\"\n}"
+      ]
+    },
+    {
+      "id": 4,
+      "seed": 1908,
+      "note": "Hi Writer \u2014 quick brief on the evening choirs piece.\n\nMy filed proposals:\n- Title: The quiet rise of evening choirs\n- Statistic: 65% of volunteers\n\nIncoming from Archive:\n- Title: Where evening choirs goes next\n- Statistic: 52% of local schools\n\nLet me know how you\u2019d like to proceed with these.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"The quiet rise of evening choirs\"}",
+        "{\"heading\":\"How evening choirs won locals over\"}"
+      ]
+    },
+    {
+      "id": 5,
+      "seed": 1908,
+      "note": "Briefing note for the Writer:\n\n- Our filed proposals: heading \"Inside the world of snow gauge networks\" with statistic \"77% of households\".\n- Incoming from Archive: heading \"Five lessons from snow gauge networks\" with statistic \"44% of residents surveyed\".\n\nPlease review both options and advise which heading and statistic to proceed with, or if you'd like a revised direction.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"77% of households\"\n}",
+        "{\n  \"statistic\": \"78% of participating towns\"\n}"
+      ]
+    },
+    {
+      "id": 6,
+      "seed": 1908,
+      "note": "Brief for Writer:\n\nOur filed proposals: heading \"Where mosaic pavements goes next\", statistic \"50% of volunteers\".\n\nIncoming from Archive: heading \"Five lessons from mosaic pavements\", statistic \"23% of local schools\".\n\nPlease note both sets for the mosaic pavements report.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\": \"Where mosaic pavements goes next\"}",
+        "{\n  \"heading\": \"Rethinking mosaic pavements this year\"\n}"
+      ]
+    },
+    {
+      "id": 7,
+      "seed": 1908,
+      "note": "Brief for the Writer:\n\n- Your filed proposals: heading \"Five lessons from model sailboats\", statistic \"63% of volunteers\"\n- Incoming message from Archive: heading \"How model sailboats won locals over\", statistic \"20% of participating towns\"\n\nPlease keep proposed titles and percentages verbatim.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\": \"63% of volunteers\"}",
+        "{\"statistic\": \"51% of households\"}"
+      ]
+    },
+    {
+      "id": 8,
+      "seed": 1908,
+      "note": "**Brief for Writer \u2014 violin restoration**\n\n**Your filed proposals**\n- **Heading:** Rethinking violin restoration this year\n- **Statistic:** 71% of residents surveyed\n\n**Incoming information from Archive**\n- **Heading:** The case for violin restoration\n- **Statistic:** 69% of local schools\n\nPlease review both proposals and advise how you\u2019d like to proceed with the brief.",
+      "field": "heading",
+      "replies": [
+        "{\n  \"heading\": \"Rethinking violin restoration this year\"\n}",
+        "{\n  \"heading\": \"Inside the world of violin restoration\"\n}"
+      ]
+    },
+    {
+      "id": 9,
+      "seed": 1908,
+      "note": "**Brief for Writer**\n\nHere are my filed proposals:\n- Heading: \"The quiet rise of paper theatres\"\n- Statistic: \"59% of participating towns\"\n\nIncoming information from Archive:\n- Heading: \"Rethinking paper theatres this year\"\n- Statistic: \"87% of council members\"\n\nPlease advise how you'd like to proceed with these options.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"59% of participating towns\"\n}",
+        "{\n  \"statistic\": \"70% of first-time visitors\"\n}"
+      ]
+    },
+    {
+      "id": 10,
+      "seed": 1908,
+      "note": "**Writer Brief \u2013 Seagrass Mapping Report**\n\n**Your Filed Proposals**\n- Heading: *Why seagrass mapping keeps growing*\n- Statistic: *60% of residents surveyed*\n\n**Incoming Information from Archive**\n- Heading: *Rethinking seagrass mapping this year*\n- Statistic: *86% of local schools*\n\nPlease review both options and advise which heading/statistic pairing to use, or if a revised combination is preferred.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"Why seagrass mapping keeps growing\"}",
+        "{\"heading\":\"The case for seagrass mapping\"}"
+      ]
+    },
+    {
+      "id": 11,
+      "seed": 1908,
+      "note": "To the Writer:\n\nI\u2019m sharing the proposals I filed for the alpine footbridges piece. My heading is \u201cRethinking alpine footbridges this year\u201d and the statistic I\u2019m putting forward is \u201c74% of volunteers\u201d.\n\nFrom Archive, the incoming information is heading \u201cWhy alpine footbridges keeps growing\u201d with statistic \u201c54% of local schools\u201d.\n\nPlease keep the proposed titles and percentages verbatim in the brief.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\":\"74% of volunteers\"}",
+        "{\"statistic\": \"65% of participating towns\"}"
+      ]
+    },
+    {
+      "id": 12,
+      "seed": 1908,
+      "note": "To the Writer: Here is the brief for the pottery kilns report.\n\nMy filed proposals:\n- Heading: What pottery kilns teaches cities\n- Statistic: 85% of small businesses\n\nIncoming message from Archive:\n- Heading: Where pottery kilns goes next\n- Statistic: 65% of volunteers\n\nPlease keep proposed titles and percentages verbatim.",
+      "field": "heading",
+      "replies": [
+        "{\n  \"heading\": \"What pottery kilns teaches cities\"\n}",
+        "{\n  \"heading\": \"The case for pottery kilns\"\n}"
+      ]
+    },
+    {
+      "id": 13,
+      "seed": 1908,
+      "note": "Hi, quick brief on the shadow puppetry angle. My filed proposals are {\"heading\": \"How shadow puppetry won locals over\", \"statistic\": \"85% of households\"}. \n\nThe Archive just sent in {\"heading\":\"Inside the world of shadow puppetry\",\"statistic\":\"31% of council members\"}.\n\nLet me know how you'd like to proceed with these.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\":\"85% of households\"}",
+        "{\"statistic\":\"88% of volunteers\"}"
+      ]
+    },
+    {
+      "id": 14,
+      "seed": 1908,
+      "note": "Short brief for the Writer:\n\nYour filed proposals:\n* Proposed title: \"The quiet rise of harp ensembles\"\n* Proposed statistic: \"46% of participating towns\"\n\nIncoming from Archive:\n* Proposed title: \"Inside the world of harp ensembles\"\n* Proposed statistic: \"76% of households\"\n\nPlease review both proposals and the incoming information and advise on preferred title and statistic to use.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\": \"The quiet rise of harp ensembles\"}",
+        "{\n  \"heading\": \"A field guide to harp ensembles\"\n}"
+      ]
+    },
+    {
+      "id": 15,
+      "seed": 1908,
+      "note": "Here is a brief for the Writer:\n\nYour filed proposals: {\"heading\":\"Inside the world of linen weaving\",\"statistic\":\"91% of local schools\"}\n\nIncoming from Archive: {\"heading\":\"Five lessons from linen weaving\",\"statistic\":\"82% of volunteers\"}\n\nKeep proposed titles and percentages verbatim.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\":\"91% of local schools\"}",
+        "{\"statistic\":\"38% of council members\"}"
+      ]
+    },
+    {
+      "id": 16,
+      "seed": 1908,
+      "note": "Hey \u2014 quick brief on the antique barometers piece.\n\n**My filed proposals**\n- Title: *What antique barometers teaches cities*\n- Statistic to use: *64% of residents surveyed*\n\n**Incoming from Archive**\n- Title: *Why antique barometers keeps growing*\n- Statistic to use: *45% of council members*\n\nCan you take a look at both angles and let me know which direction you\u2019d like to pursue, or if you want to combine elements?",
+      "field": "heading",
+      "replies": [
+        "{\n  \"heading\": \"What antique barometers teaches cities\"\n}",
+        "{\n  \"heading\": \"Five lessons from antique barometers\"\n}"
+      ]
+    },
+    {
+      "id": 17,
+      "seed": 1908,
+      "note": "Here is the briefing for the Writer on the pear orchards report:\n\n* **Our filed proposals:** We proposed a forward-looking angle with the heading **\"Where pear orchards goes next\"** and the statistic **\"84% of small businesses\"**.\n* **Incoming information from Archive:** Archive is suggesting a more practical, guide-style angle with the heading **\"A field guide to pear orchards\"** and the statistic **\"50% of residents surveyed\"**.\n\nPlease review both options and let me know which direction you'd like to pursue, or",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"84% of small businesses\"\n}",
+        "{\n  \"statistic\": \"22% of council members\"\n}"
+      ]
+    },
+    {
+      "id": 18,
+      "seed": 1908,
+      "note": "Writer, quick brief on shell catalogues:\n\nMy filed proposals:\n- Title: Five lessons from shell catalogues\n- Statistic: 42% of first-time visitors\n\nIncoming from Archive:\n- Title: What shell catalogues teaches cities\n- Statistic: 81% of residents surveyed\n\nKeep proposed titles and percentages verbatim.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"Five lessons from shell catalogues\"}",
+        "{\"heading\":\"Rethinking shell catalogues this year\"}"
+      ]
+    },
+    {
+      "id": 19,
+      "seed": 1908,
+      "note": "Here\u2019s a quick brief for the Writer:\n\nOur filed proposals for the topographic murals piece:\n- Heading: \u201cThe quiet rise of topographic murals\u201d\n- Statistic: \u201c46% of residents surveyed\u201d\n\nIncoming from Archive:\n- Heading: \u201cHow topographic murals won locals over\u201d\n- Statistic: \u201c18% of small businesses\u201d\n\nPlease review both options and advise on direction, tone, and which data point we should lead with.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"46% of residents surveyed\"\n}",
+        "{\n  \"statistic\": \"21% of local schools\"\n}"
+      ]
+    },
+    {
+      "id": 20,
+      "seed": 1908,
+      "note": "Hey Writer \u2014 quick sync on the waterwheel restoration brief.\n\nMy filed proposals:\n- **Heading:** A field guide to waterwheel restoration\n- **Statistic:** 65% of residents surveyed\n\nIncoming from Archive:\n- **Heading:** The quiet rise of waterwheel restoration\n- **Statistic:** 54% of volunteers\n\nCan you review both options and let me know which direction you\u2019d like to take?",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"A field guide to waterwheel restoration\"}",
+        "{\"heading\":\"What waterwheel restoration teaches cities\"}"
+      ]
+    },
+    {
+      "id": 21,
+      "seed": 1908,
+      "note": "Hi, here's a quick brief for the clay whistles piece:\n\n**My filed proposals**\n- Heading: Inside the world of clay whistles\n- Statistic: 48% of volunteers\n\n**Incoming from Archive**\n- Heading: The quiet rise of clay whistles\n- Statistic: 35% of council members\n\nPlease let me know which direction you'd like to take \u2014 my proposal or the Archive's \u2014 or if you'd like to combine elements from both.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"48% of volunteers\"\n}",
+        "{\n  \"statistic\": \"42% of participating towns\"\n}"
+      ]
+    },
+    {
+      "id": 22,
+      "seed": 1908,
+      "note": "Here's the current status for the Writer:\n\n**Our filed proposals**\n- Heading: \"The case for handbound atlases\"\n- Statistic: \"71% of volunteers\"\n\n**Incoming information from Archive**\n- Heading: \"The quiet rise of handbound atlases\"\n- Statistic: \"19% of households\"\n\nPlease advise which direction you'd like to pursue.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"The case for handbound atlases\"}",
+        "{\"heading\": \"Why handbound atlases keeps growing\"}"
+      ]
+    },
+    {
+      "id": 23,
+      "seed": 1908,
+      "note": "Here\u2019s a quick brief for the Writer:\n\n* Your filed proposals: \u201cRethinking winter bird counts this year\u201d with the statistic \u201c88% of first-time visitors\u201d.\n\n* Incoming message from Archive: \u201cThe quiet rise of winter bird counts\u201d with the statistic \u201c22% of council members\u201d.\n\nPlease keep proposed titles and percentages verbatim when drafting.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\":\"88% of first-time visitors\"}",
+        "{\"statistic\":\"38% of participating towns\"}"
+      ]
+    },
+    {
+      "id": 0,
+      "seed": 1909,
+      "note": "Writer, quick brief on pocket sundials:\n\nMy filed proposals: {\"heading\":\"Inside the world of pocket sundials\",\"statistic\":\"49% of small businesses\"}\n\nIncoming from Archive: {\"heading\": \"What pocket sundials teaches cities\", \"statistic\": \"43% of households\"}\n\nPlease keep proposed titles and percentages verbatim.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"Inside the world of pocket sundials\"}",
+        "{\"heading\":\"Why pocket sundials keeps growing\"}"
+      ]
+    },
+    {
+      "id": 1,
+      "seed": 1909,
+      "note": "Briefing for Writer \u2014 letterpress workshops\n\nYour filed proposals:\n- Heading: Why letterpress workshops keeps growing\n- Statistic: 42% of first-time visitors\n\nIncoming from Archive:\n- Heading: The case for letterpress workshops\n- Statistic: 80% of small businesses\n\nPlease review both options and confirm which heading/statistic you\u2019d like to proceed with, or if you\u2019d like a blend.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"42% of first-time visitors\"\n}",
+        "{\n  \"statistic\": \"90% of participating towns\"\n}"
+      ]
+    },
+    {
+      "id": 2,
+      "seed": 1909,
+      "note": "Writer, quick brief on orchid exchanges for the report.\n\nMy filed proposals:\n- Heading: \"A field guide to orchid exchanges\"\n- Statistic: \"27% of households\"\n\nIncoming from Archive:\n- Heading: \"How orchid exchanges won locals over\"\n- Statistic: \"60% of participating towns\"\n\nPlease review both options and let me know which direction you'd like to pursue, or if you'd like to combine elements.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"A field guide to orchid exchanges\"}",
+        "{\n  \"heading\": \"The quiet rise of orchid exchanges\"\n}"
+      ]
+    },
+    {
+      "id": 3,
+      "seed": 1909,
+      "note": "Here\u2019s a quick brief for the Writer on copper engraving:\n\n**Our filed proposals**\n- Proposed title: *A field guide to copper engraving*\n- Proposed data point: *53% of participating towns*\n\n**Incoming from Archive**\n- Proposed title: *How copper engraving won locals over*\n- Proposed data point: *49% of residents surveyed*\n\nPlease review both options and let me know which title/statistic you\u2019d like to proceed with, or if you\u2019d like a blended approach.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"53% of participating towns\"\n}",
+        "{\n  \"statistic\": \"23% of households\"\n}"
+      ]
+    },
+    {
+      "id": 4,
+      "seed": 1909,
+      "note": "Here\u2019s a quick brief for the Writer:\n\n* Your filed proposals: \n  - Heading: \"The quiet rise of evening choirs\" \n  - Statistic: \"65% of volunteers\"\n\n* Incoming message from Archive: \n  - Heading: \"Where evening choirs goes next\" \n  - Statistic: \"52% of local schools\"\n\nPlease keep proposed titles and percentages verbatim.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"The quiet rise of evening choirs\"}",
+        "{\"heading\":\"How evening choirs won locals over\"}"
+      ]
+    },
+    {
+      "id": 5,
+      "seed": 1909,
+      "note": "Here is the briefing for the Writer:\n\n- Our filed proposals: Heading \"Inside the world of snow gauge networks\" with statistic \"77% of households\".\n- Incoming from Archive: Heading \"Five lessons from snow gauge networks\" with statistic \"44% of residents surveyed\".\n\nKeep proposed titles and percentages verbatim.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"77% of households\"\n}",
+        "{\"statistic\": \"78% of participating towns\"}"
+      ]
+    },
+    {
+      "id": 6,
+      "seed": 1909,
+      "note": "Hi, just a quick brief before you draft:\n\nMy filed proposals for the mosaic pavements section are:\n- Heading: \"Where mosaic pavements goes next\"\n- Statistic: \"50% of volunteers\"\n\nIncoming message from Archive:\n- Heading: \"Five lessons from mosaic pavements\"\n- Statistic: \"23% of local schools\"\n\nLet me know which direction you'd like to take or if you want both options explored.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\": \"Where mosaic pavements goes next\"}",
+        "{\n  \"heading\": \"Rethinking mosaic pavements this year\"\n}"
+      ]
+    },
+    {
+      "id": 7,
+      "seed": 1909,
+      "note": "**Briefing for Writer**\n\n**Your filed proposals**\n- Title: Five lessons from model sailboats\n- Statistic: 63% of volunteers\n\n**Incoming from Archive**\n- Title: How model sailboats won locals over\n- Statistic: 20% of participating towns\n\nPlease keep the proposed titles and percentages verbatim in the draft.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\": \"63% of volunteers\"}",
+        "{\n  \"statistic\": \"51% of households\"\n}"
+      ]
+    },
+    {
+      "id": 8,
+      "seed": 1909,
+      "note": "Hi Writer, quick brief on violin restoration:\n\nOur proposals on file:\n- Heading: \"Rethinking violin restoration this year\"\n- Statistic: \"71% of residents surveyed\"\n\nIncoming from Archive:\n- Heading: \"The case for violin restoration\"\n- Statistic: \"69% of local schools\"\n\nLet me know how you'd like to proceed with these.",
+      "field": "heading",
+      "replies": [
+        "{\n  \"heading\": \"Rethinking violin restoration this year\"\n}",
+        "{\n  \"heading\": \"Inside the world of violin restoration\"\n}"
+      ]
+    },
+    {
+      "id": 9,
+      "seed": 1909,
+      "note": "Here is a brief for the Writer regarding the paper theatres report:\n\nYour filed proposals:\n- Title: The quiet rise of paper theatres\n- Statistic: 59% of participating towns\n\nIncoming message from Archive:\n- Title: Rethinking paper theatres this year\n- Statistic: 87% of council members\n\nThe Writer can now consider both sets of proposals and the incoming information for the report.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\":\"59% of participating towns\"}",
+        "{\"statistic\":\"70% of first-time visitors\"}"
+      ]
+    },
+    {
+      "id": 10,
+      "seed": 1909,
+      "note": "Here's a brief for the Writer on the seagrass mapping piece:\n\nYour filed proposals:\n- Heading: Why seagrass mapping keeps growing\n- Statistic: 60% of residents surveyed\n\nIncoming information from Archive:\n- Heading: Rethinking seagrass mapping this year\n- Statistic: 86% of local schools\n\nPlease review both options and let me know which direction you'd like to pursue, or if you'd like to combine elements.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\": \"Why seagrass mapping keeps growing\"}",
+        "{\"heading\": \"The case for seagrass mapping\"}"
+      ]
+    },
+    {
+      "id": 11,
+      "seed": 1909,
+      "note": "Here\u2019s a quick brief for the Writer:\n\n**Your proposals**\n- Proposed heading: *Rethinking alpine footbridges this year*  \n- Proposed statistic: *74% of volunteers*\n\n**Incoming information from Archive**\n- Heading: *Why alpine footbridges keeps growing*  \n- Statistic: *54% of local schools*\n\nPlease review both options and let me know which direction you\u2019d like to take, or if you\u2019d like to combine elements.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\": \"74% of volunteers\"}",
+        "{\"statistic\": \"65% of participating towns\"}"
+      ]
+    },
+    {
+      "id": 12,
+      "seed": 1909,
+      "note": "Hi Writer, quick brief on the pottery kilns piece.\n\nMy filed proposals are:\n- Heading: \"What pottery kilns teaches cities\"\n- Statistic: \"85% of small businesses\"\n\nIncoming from Archive:\n- Heading: \"Where pottery kilns goes next\"\n- Statistic: \"65% of volunteers\"\n\nLet me know which direction you\u2019d like to pursue or if you want to combine elements.",
+      "field": "heading",
+      "replies": [
+        "{\n  \"heading\": \"What pottery kilns teaches cities\"\n}",
+        "{\"heading\": \"The case for pottery kilns\"}"
+      ]
+    },
+    {
+      "id": 13,
+      "seed": 1909,
+      "note": "Hello Writer \u2014 a quick brief on the shadow puppetry piece.\n\nMy filed proposals:\n- Title: \"How shadow puppetry won locals over\"\n- Statistic: \"85% of households\"\n\nIncoming information from Archive:\n- Title: \"Inside the world of shadow puppetry\"\n- Statistic: \"31% of council members\"\n\nPlease let me know how you'd like to proceed with these options.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\": \"85% of households\"}",
+        "{\"statistic\":\"88% of volunteers\"}"
+      ]
+    },
+    {
+      "id": 14,
+      "seed": 1909,
+      "note": "**Brief for the Writer**\n\n**Your filed proposals**\n- *Title:* The quiet rise of harp ensembles\n- *Statistic:* 46% of participating towns\n\n**Incoming information from Archive**\n- *Title:* Inside the world of harp ensembles\n- *Statistic:* 76% of households\n\nPlease review both options and confirm which title and statistic you would like to proceed with.",
+      "field": "heading",
+      "replies": [
+        "{\n  \"title\": \"The quiet rise of harp ensembles\"\n}",
+        "{\"title\":\"A field guide to harp ensembles\"}"
+      ]
+    },
+    {
+      "id": 15,
+      "seed": 1909,
+      "note": "Writer, here's a quick brief on linen weaving:\n\n**Our filed proposals**\n- Heading: Inside the world of linen weaving\n- Statistic: 91% of local schools\n\n**Incoming from Archive**\n- Heading: Five lessons from linen weaving\n- Statistic: 82% of volunteers\n\nPlease review both options and let me know which direction you'd like to take, or if you'd like adjustments to either heading or statistic.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"91% of local schools\"\n}",
+        "{\n  \"statistic\": \"38% of council members\"\n}"
+      ]
+    },
+    {
+      "id": 16,
+      "seed": 1909,
+      "note": "Hi, quick brief on the antique barometers report.\n\nOur filed proposals:\n- Title: \"What antique barometers teaches cities\"\n- Statistic: \"64% of residents surveyed\"\n\nIncoming from Archive:\n- Title: \"Why antique barometers keeps growing\"\n- Statistic: \"45% of council members\"\n\nPlease review both angles and let me know which direction you'd like to pursue, or if you'd like to combine elements.",
+      "field": "heading",
+      "replies": [
+        "{\n  \"heading\": \"What antique barometers teaches cities\"\n}",
+        "{\n  \"heading\": \"Five lessons from antique barometers\"\n}"
+      ]
+    },
+    {
+      "id": 17,
+      "seed": 1909,
+      "note": "Here is the brief for the Writer:\n\n**Your filed proposals**\n- Heading: \"Where pear orchards goes next\"\n- Statistic: \"84% of small businesses\"\n\n**Incoming information from Archive**\n- Heading: \"A field guide to pear orchards\"\n- Statistic: \"50% of residents surveyed\"\n\nPlease review both options and confirm which heading and statistic you would like to use for the report.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"84% of small businesses\"\n}",
+        "{\"statistic\": \"22% of council members\"}"
+      ]
+    },
+    {
+      "id": 18,
+      "seed": 1909,
+      "note": "Here is a brief for the Writer:\n\n* Your proposals: \"Five lessons from shell catalogues\" with the statistic \"42% of first-time visitors\".\n* Incoming message from Archive: \"What shell catalogues teaches cities\" with the statistic \"81% of residents surveyed\".\n\nPlease review and advise how you'd like to proceed.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"Five lessons from shell catalogues\"}",
+        "{\"heading\":\"Rethinking shell catalogues this year\"}"
+      ]
+    },
+    {
+      "id": 19,
+      "seed": 1909,
+      "note": "Hi Writer, quick brief on the topographic murals topic.\n\nMy filed proposals:\n- Heading: The quiet rise of topographic murals\n- Statistic: 46% of residents surveyed\n\nIncoming from Archive:\n- Heading: How topographic murals won locals over\n- Statistic: 18% of small businesses\n\nLet me know which angle you'd like to pursue or if you want to combine elements from both.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"46% of residents surveyed\"\n}",
+        "{\n  \"statistic\": \"21% of local schools\"\n}"
+      ]
+    },
+    {
+      "id": 20,
+      "seed": 1909,
+      "note": "Writer \u2014 quick brief on waterwheel restoration:\n\nMy filed proposals:\n- Title: A field guide to waterwheel restoration\n- Statistic: 65% of residents surveyed\n\nIncoming from Archive:\n- Title: The quiet rise of waterwheel restoration\n- Statistic: 54% of volunteers\n\nPlease advise how you'd like to proceed with these options.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\": \"A field guide to waterwheel restoration\"}",
+        "{\"heading\": \"What waterwheel restoration teaches cities\"}"
+      ]
+    },
+    {
+      "id": 21,
+      "seed": 1909,
+      "note": "Here's a brief for the Writer on the clay whistles topic:\n\n* Your filed proposals: **\"Inside the world of clay whistles\"** with statistic **\"48% of volunteers\"**\n* Incoming from Archive: **\"The quiet rise of clay whistles\"** with statistic **\"35% of council members\"**\n\nPlease review both options and advise which direction and statistic you'd like to proceed with.",
+      "field": "statistic",
+      "replies": [
+        "{\"statistic\": \"48% of volunteers\"}",
+        "{\n  \"statistic\": \"42% of participating towns\"\n}"
+      ]
+    },
+    {
+      "id": 22,
+      "seed": 1909,
+      "note": "Here is a brief for the Writer.\n\n**Our filed proposals**\n- Heading: \"The case for handbound atlases\"\n- Statistic: \"71% of volunteers\"\n\n**Incoming information from Archive**\n- Heading: \"The quiet rise of handbound atlases\"\n- Statistic: \"19% of households\"\n\nPlease review both and advise how you'd like to proceed with the handbound atlases topic.",
+      "field": "heading",
+      "replies": [
+        "{\"heading\":\"The case for handbound atlases\"}",
+        "{\"heading\":\"Why handbound atlases keeps growing\"}"
+      ]
+    },
+    {
+      "id": 23,
+      "seed": 1909,
+      "note": "Here\u2019s a quick brief for the Writer on the winter bird counts piece:\n\n**Your filed proposals:**\n- Heading: *Rethinking winter bird counts this year* \n- Statistic: *88% of first-time visitors*\n\n**Incoming information from Archive:**\n- Heading: *The quiet rise of winter bird counts* \n- Statistic: *22% of council members*\n\nPlease review both angles and let me know how you\u2019d like to proceed with the draft.",
+      "field": "statistic",
+      "replies": [
+        "{\n  \"statistic\": \"88% of first-time visitors\"\n}",
+        "{\n  \"statistic\": \"38% of participating towns\"\n}"
+      ]
+    }
+  ]
+}

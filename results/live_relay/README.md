@@ -41,3 +41,5 @@ Run `PYTHONPATH=. python scripts/analyze_live_relay.py` from the repository root
 ## Run records
 
 All jobs used the `aman313` workspace, one H100 at a time, and pinned Muse revision `cec94fcfd6512f2cfe708138c32533b346ea4f69`. An initial launch failed on an import before producing results. The three completed apps are [structured](https://modal.com/apps/aman313/main/ap-6M9A6IgQvyREXhu1JqETAF), [prose](https://modal.com/apps/aman313/main/ap-tpx1nwmnmQBAueZCF1oEfd) and [single-field](https://modal.com/apps/aman313/main/ap-kFo1p5PPKKIKYAD9Q3PTaw). All four apps were verified stopped.
+
+[The follow-up](followup.md) reports the completed correction replay, fresh-topic handoffs and the smaller GLM‑5.3‑Flash comparison. It supersedes the earlier open question about the beach-cleanups replay.

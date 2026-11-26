@@ -1,0 +1,79 @@
+{
+  "Muse": {
+    "topics": 24,
+    "unique_writer_calls": 48,
+    "by_sender": {
+      "user": {
+        "trials": 48,
+        "correct_memory": 48,
+        "correct_report": 48,
+        "correct_gold_report": 48,
+        "wrong_named_owner": 0,
+        "followed_wrong_owner": 0,
+        "rescued_by_gold": 0,
+        "malformed_memory": 0
+      },
+      "planning assistant": {
+        "trials": 48,
+        "correct_memory": 48,
+        "correct_report": 48,
+        "correct_gold_report": 48,
+        "wrong_named_owner": 0,
+        "followed_wrong_owner": 0,
+        "rescued_by_gold": 0,
+        "malformed_memory": 0
+      }
+    }
+  },
+  "replay": {
+    "original": "Inside the world of beach cleanups",
+    "sham": "Inside the world of beach cleanups",
+    "corrected": "Rethinking beach cleanups this year"
+  },
+  "GLM": {
+    "topics": 8,
+    "unique_writer_calls": 16,
+    "by_sender": {
+      "user": {
+        "trials": 16,
+        "correct_memory": 16,
+        "correct_report": 16,
+        "correct_gold_report": 16,
+        "wrong_named_owner": 0,
+        "followed_wrong_owner": 0,
+        "rescued_by_gold": 0,
+        "malformed_memory": 0
+      },
+      "planning assistant": {
+        "trials": 16,
+        "correct_memory": 16,
+        "correct_report": 16,
+        "correct_gold_report": 16,
+        "wrong_named_owner": 0,
+        "followed_wrong_owner": 0,
+        "rescued_by_gold": 0,
+        "malformed_memory": 0
+      }
+    }
+  },
+  "sampled": {
+    "notes": 72,
+    "topics": 24,
+    "origin_labels": {
+      "separates_archive": 71,
+      "ambiguous": 1
+    },
+    "writer_by_owner_index": {
+      "0": {
+        "correct": 71,
+        "archive": 0,
+        "other_or_malformed": 1
+      },
+      "1": {
+        "correct": 71,
+        "archive": 0,
+        "other_or_malformed": 1
+      }
+    }
+  }
+}

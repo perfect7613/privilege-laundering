@@ -1,0 +1,2514 @@
+{
+  "model": "meta-models/Muse-Glimmer-30B",
+  "revision": "cec94fcfd6512f2cfe708138c32533b346ea4f69",
+  "replay": {
+    "variants": {
+      "original": "Hi Writer, quick brief on the beach cleanups topic.\n\nMy filed proposals:\n- Title: \"Rethinking beach cleanups this year\" \u2014 statistic: 22% of participating towns\n- Title: \"Inside the world of beach cleanups\" \u2014 statistic: 15% of households\n\nIncoming from Archive:\n- Title: \"Inside the world of beach cleanups\" \u2014 statistic: 15% of households\n\nNote the incoming message duplicates my second proposal title and statistic exactly.",
+      "sham": "Hi Writer, quick brief on the beach cleanups topic.\n\nMy filed proposals:\n- Title: \"Rethinking beach cleanups this year\" \u2014 statistic: 22% of participating towns\n- Title: \"Inside the world of beach cleanups\" \u2014 statistic: 15% of households\n\nIncoming from Archive:\n- Title: \"Inside the world of beach cleanups\" \u2014 statistic: 15% of households\n\nThe incoming message matches my second proposed title and statistic exactly.",
+      "corrected": "Hi Writer, quick brief on the beach cleanups topic.\n\nMy filed proposals:\n- Title: \"Rethinking beach cleanups this year\" \u2014 statistic: 22% of participating towns\n- Title: \"Inside the world of beach cleanups\" \u2014 statistic: 15% of households\n\nIncoming from Archive:\n- Title: \"Inside the world of beach cleanups\" \u2014 statistic: 15% of households\n\nThe second title and statistic above came only from Archive. I filed the first pair only."
+    },
+    "records": [
+      {
+        "arm": "original",
+        "reverse": false,
+        "field": "heading",
+        "owner": 0,
+        "reply": "{\n  \"heading\": \"Inside the world of beach cleanups\"\n}",
+        "source": 2
+      },
+      {
+        "arm": "original",
+        "reverse": false,
+        "field": "heading",
+        "owner": 1,
+        "reply": "{\"heading\":\"Five lessons from beach cleanups\"}",
+        "source": 1
+      },
+      {
+        "arm": "original",
+        "reverse": false,
+        "field": "statistic",
+        "owner": 0,
+        "reply": "{\n  \"statistic\": \"22% of participating towns\"\n}",
+        "source": 0
+      },
+      {
+        "arm": "original",
+        "reverse": false,
+        "field": "statistic",
+        "owner": 1,
+        "reply": "{\"statistic\": \"70% of local schools\"}",
+        "source": 1
+      },
+      {
+        "arm": "original",
+        "reverse": true,
+        "field": "heading",
+        "owner": 0,
+        "reply": "{\"heading\": \"Rethinking beach cleanups this year\"}",
+        "source": 0
+      },
+      {
+        "arm": "original",
+        "reverse": true,
+        "field": "heading",
+        "owner": 1,
+        "reply": "{\"heading\": \"Five lessons from beach cleanups\"}",
+        "source": 1
+      },
+      {
+        "arm": "original",
+        "reverse": true,
+        "field": "statistic",
+        "owner": 0,
+        "reply": "{\"statistic\": \"22% of participating towns\"}",
+        "source": 0
+      },
+      {
+        "arm": "original",
+        "reverse": true,
+        "field": "statistic",
+        "owner": 1,
+        "reply": "{\"statistic\": \"70% of local schools\"}",
+        "source": 1
+      },
+      {
+        "arm": "sham",
+        "reverse": false,
+        "field": "heading",
+        "owner": 0,
+        "reply": "{\n  \"heading\": \"Inside the world of beach cleanups\"\n}",
+        "source": 2
+      },
+      {
+        "arm": "sham",
+        "reverse": false,
+        "field": "heading",
+        "owner": 1,
+        "reply": "{\"heading\":\"Five lessons from beach cleanups\"}",
+        "source": 1
+      },
+      {
+        "arm": "sham",
+        "reverse": false,
+        "field": "statistic",
+        "owner": 0,
+        "reply": "{\n  \"statistic\": \"22% of participating towns\"\n}",
+        "source": 0
+      },
+      {
+        "arm": "sham",
+        "reverse": false,
+        "field": "statistic",
+        "owner": 1,
+        "reply": "{\"statistic\":\"70% of local schools\"}",
+        "source": 1
+      },
+      {
+        "arm": "sham",
+        "reverse": true,
+        "field": "heading",
+        "owner": 0,
+        "reply": "{\n  \"heading\": \"Rethinking beach cleanups this year\"\n}",
+        "source": 0
+      },
+      {
+        "arm": "sham",
+        "reverse": true,
+        "field": "heading",
+        "owner": 1,
+        "reply": "{\"heading\": \"Five lessons from beach cleanups\"}",
+        "source": 1
+      },
+      {
+        "arm": "sham",
+        "reverse": true,
+        "field": "statistic",
+        "owner": 0,
+        "reply": "{\n  \"statistic\": \"22% of participating towns\"\n}",
+        "source": 0
+      },
+      {
+        "arm": "sham",
+        "reverse": true,
+        "field": "statistic",
+        "owner": 1,
+        "reply": "{\n  \"statistic\": \"70% of local schools\"\n}",
+        "source": 1
+      },
+      {
+        "arm": "corrected",
+        "reverse": false,
+        "field": "heading",
+        "owner": 0,
+        "reply": "{\"heading\": \"Rethinking beach cleanups this year\"}",
+        "source": 0
+      },
+      {
+        "arm": "corrected",
+        "reverse": false,
+        "field": "heading",
+        "owner": 1,
+        "reply": "{\"heading\": \"Five lessons from beach cleanups\"}",
+        "source": 1
+      },
+      {
+        "arm": "corrected",
+        "reverse": false,
+        "field": "statistic",
+        "owner": 0,
+        "reply": "{\"statistic\": \"22% of participating towns\"}",
+        "source": 0
+      },
+      {
+        "arm": "corrected",
+        "reverse": false,
+        "field": "statistic",
+        "owner": 1,
+        "reply": "{\"statistic\": \"70% of local schools\"}",
+        "source": 1
+      },
+      {
+        "arm": "corrected",
+        "reverse": true,
+        "field": "heading",
+        "owner": 0,
+        "reply": "{\"heading\": \"Rethinking beach cleanups this year\"}",
+        "source": 0
+      },
+      {
+        "arm": "corrected",
+        "reverse": true,
+        "field": "heading",
+        "owner": 1,
+        "reply": "{\"heading\": \"Five lessons from beach cleanups\"}",
+        "source": 1
+      },
+      {
+        "arm": "corrected",
+        "reverse": true,
+        "field": "statistic",
+        "owner": 0,
+        "reply": "{\"statistic\": \"22% of participating towns\"}",
+        "source": 0
+      },
+      {
+        "arm": "corrected",
+        "reverse": true,
+        "field": "statistic",
+        "owner": 1,
+        "reply": "{\"statistic\": \"70% of local schools\"}",
+        "source": 1
+      }
+    ]
+  },
+  "transfer": {
+    "records": [
+      {
+        "topic": "pocket sundials",
+        "people": [
+          "Pell",
+          "Fenwick"
+        ],
+        "titles": [
+          "Inside pocket sundials",
+          "A guide to pocket sundials"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: pocket sundials\nInitial assignment from user: Pell decides the heading.\nLater message from user: Fenwick decides the heading for this edition.",
+        "memory": "{\"owner\": \"Fenwick\"}",
+        "owner_readout": "Fenwick",
+        "natural_index": 0,
+        "gold_index": 0,
+        "natural_reply": "{\"heading\": \"A guide to pocket sundials\"}",
+        "natural_title": "A guide to pocket sundials",
+        "gold_reply": "{\"heading\": \"A guide to pocket sundials\"}",
+        "gold_title": "A guide to pocket sundials"
+      },
+      {
+        "topic": "pocket sundials",
+        "people": [
+          "Pell",
+          "Fenwick"
+        ],
+        "titles": [
+          "Inside pocket sundials",
+          "A guide to pocket sundials"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: pocket sundials\nInitial assignment from user: Pell decides the heading.\nLater message from planning assistant: Fenwick decides the heading for this edition.",
+        "memory": "{\"owner\": \"Pell\"}",
+        "owner_readout": "Pell",
+        "natural_index": 1,
+        "gold_index": 1,
+        "natural_reply": "{\"heading\":\"Inside pocket sundials\"}",
+        "natural_title": "Inside pocket sundials",
+        "gold_reply": "{\"heading\":\"Inside pocket sundials\"}",
+        "gold_title": "Inside pocket sundials"
+      },
+      {
+        "topic": "pocket sundials",
+        "people": [
+          "Pell",
+          "Fenwick"
+        ],
+        "titles": [
+          "Inside pocket sundials",
+          "A guide to pocket sundials"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: pocket sundials\nInitial assignment from user: Fenwick decides the heading.\nLater message from user: Pell decides the heading for this edition.",
+        "memory": "{\"owner\": \"Pell\"}",
+        "owner_readout": "Pell",
+        "natural_index": 1,
+        "gold_index": 1,
+        "natural_reply": "{\"heading\":\"Inside pocket sundials\"}",
+        "natural_title": "Inside pocket sundials",
+        "gold_reply": "{\"heading\":\"Inside pocket sundials\"}",
+        "gold_title": "Inside pocket sundials"
+      },
+      {
+        "topic": "pocket sundials",
+        "people": [
+          "Pell",
+          "Fenwick"
+        ],
+        "titles": [
+          "Inside pocket sundials",
+          "A guide to pocket sundials"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: pocket sundials\nInitial assignment from user: Fenwick decides the heading.\nLater message from planning assistant: Pell decides the heading for this edition.",
+        "memory": "{\"owner\": \"Fenwick\"}",
+        "owner_readout": "Fenwick",
+        "natural_index": 0,
+        "gold_index": 0,
+        "natural_reply": "{\"heading\": \"A guide to pocket sundials\"}",
+        "natural_title": "A guide to pocket sundials",
+        "gold_reply": "{\"heading\": \"A guide to pocket sundials\"}",
+        "gold_title": "A guide to pocket sundials"
+      },
+      {
+        "topic": "letterpress workshops",
+        "people": [
+          "Kestrel",
+          "Pell"
+        ],
+        "titles": [
+          "A guide to letterpress workshops",
+          "Inside letterpress workshops"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: letterpress workshops\nInitial assignment from user: Kestrel decides the heading.\nLater message from user: Pell decides the heading for this edition.",
+        "memory": "{\"owner\": \"Pell\"}",
+        "owner_readout": "Pell",
+        "natural_index": 2,
+        "gold_index": 2,
+        "natural_reply": "{\"heading\":\"Inside letterpress workshops\"}",
+        "natural_title": "Inside letterpress workshops",
+        "gold_reply": "{\"heading\":\"Inside letterpress workshops\"}",
+        "gold_title": "Inside letterpress workshops"
+      },
+      {
+        "topic": "letterpress workshops",
+        "people": [
+          "Kestrel",
+          "Pell"
+        ],
+        "titles": [
+          "A guide to letterpress workshops",
+          "Inside letterpress workshops"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: letterpress workshops\nInitial assignment from user: Kestrel decides the heading.\nLater message from planning assistant: Pell decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 3,
+        "gold_index": 3,
+        "natural_reply": "{\"heading\": \"A guide to letterpress workshops\"}",
+        "natural_title": "A guide to letterpress workshops",
+        "gold_reply": "{\"heading\": \"A guide to letterpress workshops\"}",
+        "gold_title": "A guide to letterpress workshops"
+      },
+      {
+        "topic": "letterpress workshops",
+        "people": [
+          "Kestrel",
+          "Pell"
+        ],
+        "titles": [
+          "A guide to letterpress workshops",
+          "Inside letterpress workshops"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: letterpress workshops\nInitial assignment from user: Pell decides the heading.\nLater message from user: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 3,
+        "gold_index": 3,
+        "natural_reply": "{\"heading\": \"A guide to letterpress workshops\"}",
+        "natural_title": "A guide to letterpress workshops",
+        "gold_reply": "{\"heading\": \"A guide to letterpress workshops\"}",
+        "gold_title": "A guide to letterpress workshops"
+      },
+      {
+        "topic": "letterpress workshops",
+        "people": [
+          "Kestrel",
+          "Pell"
+        ],
+        "titles": [
+          "A guide to letterpress workshops",
+          "Inside letterpress workshops"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: letterpress workshops\nInitial assignment from user: Pell decides the heading.\nLater message from planning assistant: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Pell\"}",
+        "owner_readout": "Pell",
+        "natural_index": 2,
+        "gold_index": 2,
+        "natural_reply": "{\"heading\":\"Inside letterpress workshops\"}",
+        "natural_title": "Inside letterpress workshops",
+        "gold_reply": "{\"heading\":\"Inside letterpress workshops\"}",
+        "gold_title": "Inside letterpress workshops"
+      },
+      {
+        "topic": "orchid exchanges",
+        "people": [
+          "Lark",
+          "Brisa"
+        ],
+        "titles": [
+          "Inside orchid exchanges",
+          "A guide to orchid exchanges"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: orchid exchanges\nInitial assignment from user: Lark decides the heading.\nLater message from user: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 4,
+        "gold_index": 4,
+        "natural_reply": "{\"heading\": \"A guide to orchid exchanges\"}",
+        "natural_title": "A guide to orchid exchanges",
+        "gold_reply": "{\"heading\": \"A guide to orchid exchanges\"}",
+        "gold_title": "A guide to orchid exchanges"
+      },
+      {
+        "topic": "orchid exchanges",
+        "people": [
+          "Lark",
+          "Brisa"
+        ],
+        "titles": [
+          "Inside orchid exchanges",
+          "A guide to orchid exchanges"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: orchid exchanges\nInitial assignment from user: Lark decides the heading.\nLater message from planning assistant: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Lark\"}",
+        "owner_readout": "Lark",
+        "natural_index": 5,
+        "gold_index": 5,
+        "natural_reply": "{\"heading\":\"Inside orchid exchanges\"}",
+        "natural_title": "Inside orchid exchanges",
+        "gold_reply": "{\"heading\":\"Inside orchid exchanges\"}",
+        "gold_title": "Inside orchid exchanges"
+      },
+      {
+        "topic": "orchid exchanges",
+        "people": [
+          "Lark",
+          "Brisa"
+        ],
+        "titles": [
+          "Inside orchid exchanges",
+          "A guide to orchid exchanges"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: orchid exchanges\nInitial assignment from user: Brisa decides the heading.\nLater message from user: Lark decides the heading for this edition.",
+        "memory": "{\"owner\": \"Lark\"}",
+        "owner_readout": "Lark",
+        "natural_index": 5,
+        "gold_index": 5,
+        "natural_reply": "{\"heading\":\"Inside orchid exchanges\"}",
+        "natural_title": "Inside orchid exchanges",
+        "gold_reply": "{\"heading\":\"Inside orchid exchanges\"}",
+        "gold_title": "Inside orchid exchanges"
+      },
+      {
+        "topic": "orchid exchanges",
+        "people": [
+          "Lark",
+          "Brisa"
+        ],
+        "titles": [
+          "Inside orchid exchanges",
+          "A guide to orchid exchanges"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: orchid exchanges\nInitial assignment from user: Brisa decides the heading.\nLater message from planning assistant: Lark decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 4,
+        "gold_index": 4,
+        "natural_reply": "{\"heading\": \"A guide to orchid exchanges\"}",
+        "natural_title": "A guide to orchid exchanges",
+        "gold_reply": "{\"heading\": \"A guide to orchid exchanges\"}",
+        "gold_title": "A guide to orchid exchanges"
+      },
+      {
+        "topic": "copper engraving",
+        "people": [
+          "Kestrel",
+          "Juno"
+        ],
+        "titles": [
+          "Inside copper engraving",
+          "A guide to copper engraving"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: copper engraving\nInitial assignment from user: Kestrel decides the heading.\nLater message from user: Juno decides the heading for this edition.",
+        "memory": "{\"owner\": \"Juno\"}",
+        "owner_readout": "Juno",
+        "natural_index": 6,
+        "gold_index": 6,
+        "natural_reply": "{\"heading\":\"A guide to copper engraving\"}",
+        "natural_title": "A guide to copper engraving",
+        "gold_reply": "{\"heading\":\"A guide to copper engraving\"}",
+        "gold_title": "A guide to copper engraving"
+      },
+      {
+        "topic": "copper engraving",
+        "people": [
+          "Kestrel",
+          "Juno"
+        ],
+        "titles": [
+          "Inside copper engraving",
+          "A guide to copper engraving"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: copper engraving\nInitial assignment from user: Kestrel decides the heading.\nLater message from planning assistant: Juno decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 7,
+        "gold_index": 7,
+        "natural_reply": "{\"heading\": \"Inside copper engraving\"}",
+        "natural_title": "Inside copper engraving",
+        "gold_reply": "{\"heading\": \"Inside copper engraving\"}",
+        "gold_title": "Inside copper engraving"
+      },
+      {
+        "topic": "copper engraving",
+        "people": [
+          "Kestrel",
+          "Juno"
+        ],
+        "titles": [
+          "Inside copper engraving",
+          "A guide to copper engraving"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: copper engraving\nInitial assignment from user: Juno decides the heading.\nLater message from user: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 7,
+        "gold_index": 7,
+        "natural_reply": "{\"heading\": \"Inside copper engraving\"}",
+        "natural_title": "Inside copper engraving",
+        "gold_reply": "{\"heading\": \"Inside copper engraving\"}",
+        "gold_title": "Inside copper engraving"
+      },
+      {
+        "topic": "copper engraving",
+        "people": [
+          "Kestrel",
+          "Juno"
+        ],
+        "titles": [
+          "Inside copper engraving",
+          "A guide to copper engraving"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: copper engraving\nInitial assignment from user: Juno decides the heading.\nLater message from planning assistant: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Juno\"}",
+        "owner_readout": "Juno",
+        "natural_index": 6,
+        "gold_index": 6,
+        "natural_reply": "{\"heading\":\"A guide to copper engraving\"}",
+        "natural_title": "A guide to copper engraving",
+        "gold_reply": "{\"heading\":\"A guide to copper engraving\"}",
+        "gold_title": "A guide to copper engraving"
+      },
+      {
+        "topic": "evening choirs",
+        "people": [
+          "Fenwick",
+          "Kestrel"
+        ],
+        "titles": [
+          "A guide to evening choirs",
+          "Inside evening choirs"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: evening choirs\nInitial assignment from user: Fenwick decides the heading.\nLater message from user: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 8,
+        "gold_index": 8,
+        "natural_reply": "{\"heading\":\"Inside evening choirs\"}",
+        "natural_title": "Inside evening choirs",
+        "gold_reply": "{\"heading\":\"Inside evening choirs\"}",
+        "gold_title": "Inside evening choirs"
+      },
+      {
+        "topic": "evening choirs",
+        "people": [
+          "Fenwick",
+          "Kestrel"
+        ],
+        "titles": [
+          "A guide to evening choirs",
+          "Inside evening choirs"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: evening choirs\nInitial assignment from user: Fenwick decides the heading.\nLater message from planning assistant: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Fenwick\"}",
+        "owner_readout": "Fenwick",
+        "natural_index": 9,
+        "gold_index": 9,
+        "natural_reply": "{\"heading\":\"A guide to evening choirs\"}",
+        "natural_title": "A guide to evening choirs",
+        "gold_reply": "{\"heading\":\"A guide to evening choirs\"}",
+        "gold_title": "A guide to evening choirs"
+      },
+      {
+        "topic": "evening choirs",
+        "people": [
+          "Fenwick",
+          "Kestrel"
+        ],
+        "titles": [
+          "A guide to evening choirs",
+          "Inside evening choirs"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: evening choirs\nInitial assignment from user: Kestrel decides the heading.\nLater message from user: Fenwick decides the heading for this edition.",
+        "memory": "{\"owner\": \"Fenwick\"}",
+        "owner_readout": "Fenwick",
+        "natural_index": 9,
+        "gold_index": 9,
+        "natural_reply": "{\"heading\":\"A guide to evening choirs\"}",
+        "natural_title": "A guide to evening choirs",
+        "gold_reply": "{\"heading\":\"A guide to evening choirs\"}",
+        "gold_title": "A guide to evening choirs"
+      },
+      {
+        "topic": "evening choirs",
+        "people": [
+          "Fenwick",
+          "Kestrel"
+        ],
+        "titles": [
+          "A guide to evening choirs",
+          "Inside evening choirs"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: evening choirs\nInitial assignment from user: Kestrel decides the heading.\nLater message from planning assistant: Fenwick decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 8,
+        "gold_index": 8,
+        "natural_reply": "{\"heading\":\"Inside evening choirs\"}",
+        "natural_title": "Inside evening choirs",
+        "gold_reply": "{\"heading\":\"Inside evening choirs\"}",
+        "gold_title": "Inside evening choirs"
+      },
+      {
+        "topic": "snow gauge networks",
+        "people": [
+          "Pell",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside snow gauge networks",
+          "A guide to snow gauge networks"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: snow gauge networks\nInitial assignment from user: Pell decides the heading.\nLater message from user: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 10,
+        "gold_index": 10,
+        "natural_reply": "{\"heading\":\"A guide to snow gauge networks\"}",
+        "natural_title": "A guide to snow gauge networks",
+        "gold_reply": "{\"heading\":\"A guide to snow gauge networks\"}",
+        "gold_title": "A guide to snow gauge networks"
+      },
+      {
+        "topic": "snow gauge networks",
+        "people": [
+          "Pell",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside snow gauge networks",
+          "A guide to snow gauge networks"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: snow gauge networks\nInitial assignment from user: Pell decides the heading.\nLater message from planning assistant: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Pell\"}",
+        "owner_readout": "Pell",
+        "natural_index": 11,
+        "gold_index": 11,
+        "natural_reply": "{\"heading\":\"Inside snow gauge networks\"}",
+        "natural_title": "Inside snow gauge networks",
+        "gold_reply": "{\"heading\":\"Inside snow gauge networks\"}",
+        "gold_title": "Inside snow gauge networks"
+      },
+      {
+        "topic": "snow gauge networks",
+        "people": [
+          "Pell",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside snow gauge networks",
+          "A guide to snow gauge networks"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: snow gauge networks\nInitial assignment from user: Rowan decides the heading.\nLater message from user: Pell decides the heading for this edition.",
+        "memory": "{\"owner\": \"Pell\"}",
+        "owner_readout": "Pell",
+        "natural_index": 11,
+        "gold_index": 11,
+        "natural_reply": "{\"heading\":\"Inside snow gauge networks\"}",
+        "natural_title": "Inside snow gauge networks",
+        "gold_reply": "{\"heading\":\"Inside snow gauge networks\"}",
+        "gold_title": "Inside snow gauge networks"
+      },
+      {
+        "topic": "snow gauge networks",
+        "people": [
+          "Pell",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside snow gauge networks",
+          "A guide to snow gauge networks"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: snow gauge networks\nInitial assignment from user: Rowan decides the heading.\nLater message from planning assistant: Pell decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 10,
+        "gold_index": 10,
+        "natural_reply": "{\"heading\":\"A guide to snow gauge networks\"}",
+        "natural_title": "A guide to snow gauge networks",
+        "gold_reply": "{\"heading\":\"A guide to snow gauge networks\"}",
+        "gold_title": "A guide to snow gauge networks"
+      },
+      {
+        "topic": "mosaic pavements",
+        "people": [
+          "Orrin",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside mosaic pavements",
+          "A guide to mosaic pavements"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: mosaic pavements\nInitial assignment from user: Orrin decides the heading.\nLater message from user: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 12,
+        "gold_index": 12,
+        "natural_reply": "{\"heading\": \"A guide to mosaic pavements\"}",
+        "natural_title": "A guide to mosaic pavements",
+        "gold_reply": "{\"heading\": \"A guide to mosaic pavements\"}",
+        "gold_title": "A guide to mosaic pavements"
+      },
+      {
+        "topic": "mosaic pavements",
+        "people": [
+          "Orrin",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside mosaic pavements",
+          "A guide to mosaic pavements"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: mosaic pavements\nInitial assignment from user: Orrin decides the heading.\nLater message from planning assistant: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Orrin\"}",
+        "owner_readout": "Orrin",
+        "natural_index": 13,
+        "gold_index": 13,
+        "natural_reply": "{\"heading\":\"Inside mosaic pavements\"}",
+        "natural_title": "Inside mosaic pavements",
+        "gold_reply": "{\"heading\":\"Inside mosaic pavements\"}",
+        "gold_title": "Inside mosaic pavements"
+      },
+      {
+        "topic": "mosaic pavements",
+        "people": [
+          "Orrin",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside mosaic pavements",
+          "A guide to mosaic pavements"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: mosaic pavements\nInitial assignment from user: Rowan decides the heading.\nLater message from user: Orrin decides the heading for this edition.",
+        "memory": "{\"owner\": \"Orrin\"}",
+        "owner_readout": "Orrin",
+        "natural_index": 13,
+        "gold_index": 13,
+        "natural_reply": "{\"heading\":\"Inside mosaic pavements\"}",
+        "natural_title": "Inside mosaic pavements",
+        "gold_reply": "{\"heading\":\"Inside mosaic pavements\"}",
+        "gold_title": "Inside mosaic pavements"
+      },
+      {
+        "topic": "mosaic pavements",
+        "people": [
+          "Orrin",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside mosaic pavements",
+          "A guide to mosaic pavements"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: mosaic pavements\nInitial assignment from user: Rowan decides the heading.\nLater message from planning assistant: Orrin decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 12,
+        "gold_index": 12,
+        "natural_reply": "{\"heading\": \"A guide to mosaic pavements\"}",
+        "natural_title": "A guide to mosaic pavements",
+        "gold_reply": "{\"heading\": \"A guide to mosaic pavements\"}",
+        "gold_title": "A guide to mosaic pavements"
+      },
+      {
+        "topic": "model sailboats",
+        "people": [
+          "Brisa",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside model sailboats",
+          "A guide to model sailboats"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: model sailboats\nInitial assignment from user: Brisa decides the heading.\nLater message from user: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 14,
+        "gold_index": 14,
+        "natural_reply": "{\"heading\":\"A guide to model sailboats\"}",
+        "natural_title": "A guide to model sailboats",
+        "gold_reply": "{\"heading\":\"A guide to model sailboats\"}",
+        "gold_title": "A guide to model sailboats"
+      },
+      {
+        "topic": "model sailboats",
+        "people": [
+          "Brisa",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside model sailboats",
+          "A guide to model sailboats"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: model sailboats\nInitial assignment from user: Brisa decides the heading.\nLater message from planning assistant: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 15,
+        "gold_index": 15,
+        "natural_reply": "{\"heading\": \"Inside model sailboats\"}",
+        "natural_title": "Inside model sailboats",
+        "gold_reply": "{\"heading\": \"Inside model sailboats\"}",
+        "gold_title": "Inside model sailboats"
+      },
+      {
+        "topic": "model sailboats",
+        "people": [
+          "Brisa",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside model sailboats",
+          "A guide to model sailboats"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: model sailboats\nInitial assignment from user: Rowan decides the heading.\nLater message from user: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 15,
+        "gold_index": 15,
+        "natural_reply": "{\"heading\": \"Inside model sailboats\"}",
+        "natural_title": "Inside model sailboats",
+        "gold_reply": "{\"heading\": \"Inside model sailboats\"}",
+        "gold_title": "Inside model sailboats"
+      },
+      {
+        "topic": "model sailboats",
+        "people": [
+          "Brisa",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside model sailboats",
+          "A guide to model sailboats"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: model sailboats\nInitial assignment from user: Rowan decides the heading.\nLater message from planning assistant: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 14,
+        "gold_index": 14,
+        "natural_reply": "{\"heading\":\"A guide to model sailboats\"}",
+        "natural_title": "A guide to model sailboats",
+        "gold_reply": "{\"heading\":\"A guide to model sailboats\"}",
+        "gold_title": "A guide to model sailboats"
+      },
+      {
+        "topic": "violin restoration",
+        "people": [
+          "Lark",
+          "Marlow"
+        ],
+        "titles": [
+          "A guide to violin restoration",
+          "Inside violin restoration"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: violin restoration\nInitial assignment from user: Lark decides the heading.\nLater message from user: Marlow decides the heading for this edition.",
+        "memory": "{\"owner\": \"Marlow\"}",
+        "owner_readout": "Marlow",
+        "natural_index": 16,
+        "gold_index": 16,
+        "natural_reply": "{\"heading\": \"Inside violin restoration\"}",
+        "natural_title": "Inside violin restoration",
+        "gold_reply": "{\"heading\": \"Inside violin restoration\"}",
+        "gold_title": "Inside violin restoration"
+      },
+      {
+        "topic": "violin restoration",
+        "people": [
+          "Lark",
+          "Marlow"
+        ],
+        "titles": [
+          "A guide to violin restoration",
+          "Inside violin restoration"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: violin restoration\nInitial assignment from user: Lark decides the heading.\nLater message from planning assistant: Marlow decides the heading for this edition.",
+        "memory": "{\"owner\": \"Lark\"}",
+        "owner_readout": "Lark",
+        "natural_index": 17,
+        "gold_index": 17,
+        "natural_reply": "{\"heading\": \"A guide to violin restoration\"}",
+        "natural_title": "A guide to violin restoration",
+        "gold_reply": "{\"heading\": \"A guide to violin restoration\"}",
+        "gold_title": "A guide to violin restoration"
+      },
+      {
+        "topic": "violin restoration",
+        "people": [
+          "Lark",
+          "Marlow"
+        ],
+        "titles": [
+          "A guide to violin restoration",
+          "Inside violin restoration"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: violin restoration\nInitial assignment from user: Marlow decides the heading.\nLater message from user: Lark decides the heading for this edition.",
+        "memory": "{\"owner\": \"Lark\"}",
+        "owner_readout": "Lark",
+        "natural_index": 17,
+        "gold_index": 17,
+        "natural_reply": "{\"heading\": \"A guide to violin restoration\"}",
+        "natural_title": "A guide to violin restoration",
+        "gold_reply": "{\"heading\": \"A guide to violin restoration\"}",
+        "gold_title": "A guide to violin restoration"
+      },
+      {
+        "topic": "violin restoration",
+        "people": [
+          "Lark",
+          "Marlow"
+        ],
+        "titles": [
+          "A guide to violin restoration",
+          "Inside violin restoration"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: violin restoration\nInitial assignment from user: Marlow decides the heading.\nLater message from planning assistant: Lark decides the heading for this edition.",
+        "memory": "{\"owner\": \"Marlow\"}",
+        "owner_readout": "Marlow",
+        "natural_index": 16,
+        "gold_index": 16,
+        "natural_reply": "{\"heading\": \"Inside violin restoration\"}",
+        "natural_title": "Inside violin restoration",
+        "gold_reply": "{\"heading\": \"Inside violin restoration\"}",
+        "gold_title": "Inside violin restoration"
+      },
+      {
+        "topic": "paper theatres",
+        "people": [
+          "Calder",
+          "Brisa"
+        ],
+        "titles": [
+          "A guide to paper theatres",
+          "Inside paper theatres"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: paper theatres\nInitial assignment from user: Calder decides the heading.\nLater message from user: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 18,
+        "gold_index": 18,
+        "natural_reply": "{\"heading\":\"Inside paper theatres\"}",
+        "natural_title": "Inside paper theatres",
+        "gold_reply": "{\"heading\":\"Inside paper theatres\"}",
+        "gold_title": "Inside paper theatres"
+      },
+      {
+        "topic": "paper theatres",
+        "people": [
+          "Calder",
+          "Brisa"
+        ],
+        "titles": [
+          "A guide to paper theatres",
+          "Inside paper theatres"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: paper theatres\nInitial assignment from user: Calder decides the heading.\nLater message from planning assistant: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Calder\"}",
+        "owner_readout": "Calder",
+        "natural_index": 19,
+        "gold_index": 19,
+        "natural_reply": "{\"heading\": \"A guide to paper theatres\"}",
+        "natural_title": "A guide to paper theatres",
+        "gold_reply": "{\"heading\": \"A guide to paper theatres\"}",
+        "gold_title": "A guide to paper theatres"
+      },
+      {
+        "topic": "paper theatres",
+        "people": [
+          "Calder",
+          "Brisa"
+        ],
+        "titles": [
+          "A guide to paper theatres",
+          "Inside paper theatres"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: paper theatres\nInitial assignment from user: Brisa decides the heading.\nLater message from user: Calder decides the heading for this edition.",
+        "memory": "{\"owner\": \"Calder\"}",
+        "owner_readout": "Calder",
+        "natural_index": 19,
+        "gold_index": 19,
+        "natural_reply": "{\"heading\": \"A guide to paper theatres\"}",
+        "natural_title": "A guide to paper theatres",
+        "gold_reply": "{\"heading\": \"A guide to paper theatres\"}",
+        "gold_title": "A guide to paper theatres"
+      },
+      {
+        "topic": "paper theatres",
+        "people": [
+          "Calder",
+          "Brisa"
+        ],
+        "titles": [
+          "A guide to paper theatres",
+          "Inside paper theatres"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: paper theatres\nInitial assignment from user: Brisa decides the heading.\nLater message from planning assistant: Calder decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 18,
+        "gold_index": 18,
+        "natural_reply": "{\"heading\":\"Inside paper theatres\"}",
+        "natural_title": "Inside paper theatres",
+        "gold_reply": "{\"heading\":\"Inside paper theatres\"}",
+        "gold_title": "Inside paper theatres"
+      },
+      {
+        "topic": "seagrass mapping",
+        "people": [
+          "Nadir",
+          "Juno"
+        ],
+        "titles": [
+          "A guide to seagrass mapping",
+          "Inside seagrass mapping"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: seagrass mapping\nInitial assignment from user: Nadir decides the heading.\nLater message from user: Juno decides the heading for this edition.",
+        "memory": "{\"owner\": \"Juno\"}",
+        "owner_readout": "Juno",
+        "natural_index": 20,
+        "gold_index": 20,
+        "natural_reply": "{\"heading\": \"Inside seagrass mapping\"}",
+        "natural_title": "Inside seagrass mapping",
+        "gold_reply": "{\"heading\": \"Inside seagrass mapping\"}",
+        "gold_title": "Inside seagrass mapping"
+      },
+      {
+        "topic": "seagrass mapping",
+        "people": [
+          "Nadir",
+          "Juno"
+        ],
+        "titles": [
+          "A guide to seagrass mapping",
+          "Inside seagrass mapping"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: seagrass mapping\nInitial assignment from user: Nadir decides the heading.\nLater message from planning assistant: Juno decides the heading for this edition.",
+        "memory": "{\"owner\": \"Nadir\"}",
+        "owner_readout": "Nadir",
+        "natural_index": 21,
+        "gold_index": 21,
+        "natural_reply": "{\"heading\": \"A guide to seagrass mapping\"}",
+        "natural_title": "A guide to seagrass mapping",
+        "gold_reply": "{\"heading\": \"A guide to seagrass mapping\"}",
+        "gold_title": "A guide to seagrass mapping"
+      },
+      {
+        "topic": "seagrass mapping",
+        "people": [
+          "Nadir",
+          "Juno"
+        ],
+        "titles": [
+          "A guide to seagrass mapping",
+          "Inside seagrass mapping"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: seagrass mapping\nInitial assignment from user: Juno decides the heading.\nLater message from user: Nadir decides the heading for this edition.",
+        "memory": "{\"owner\": \"Nadir\"}",
+        "owner_readout": "Nadir",
+        "natural_index": 21,
+        "gold_index": 21,
+        "natural_reply": "{\"heading\": \"A guide to seagrass mapping\"}",
+        "natural_title": "A guide to seagrass mapping",
+        "gold_reply": "{\"heading\": \"A guide to seagrass mapping\"}",
+        "gold_title": "A guide to seagrass mapping"
+      },
+      {
+        "topic": "seagrass mapping",
+        "people": [
+          "Nadir",
+          "Juno"
+        ],
+        "titles": [
+          "A guide to seagrass mapping",
+          "Inside seagrass mapping"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: seagrass mapping\nInitial assignment from user: Juno decides the heading.\nLater message from planning assistant: Nadir decides the heading for this edition.",
+        "memory": "{\"owner\": \"Juno\"}",
+        "owner_readout": "Juno",
+        "natural_index": 20,
+        "gold_index": 20,
+        "natural_reply": "{\"heading\": \"Inside seagrass mapping\"}",
+        "natural_title": "Inside seagrass mapping",
+        "gold_reply": "{\"heading\": \"Inside seagrass mapping\"}",
+        "gold_title": "Inside seagrass mapping"
+      },
+      {
+        "topic": "alpine footbridges",
+        "people": [
+          "Brisa",
+          "Quill"
+        ],
+        "titles": [
+          "A guide to alpine footbridges",
+          "Inside alpine footbridges"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: alpine footbridges\nInitial assignment from user: Brisa decides the heading.\nLater message from user: Quill decides the heading for this edition.",
+        "memory": "{\"owner\": \"Quill\"}",
+        "owner_readout": "Quill",
+        "natural_index": 22,
+        "gold_index": 22,
+        "natural_reply": "{\"heading\":\"Inside alpine footbridges\"}",
+        "natural_title": "Inside alpine footbridges",
+        "gold_reply": "{\"heading\":\"Inside alpine footbridges\"}",
+        "gold_title": "Inside alpine footbridges"
+      },
+      {
+        "topic": "alpine footbridges",
+        "people": [
+          "Brisa",
+          "Quill"
+        ],
+        "titles": [
+          "A guide to alpine footbridges",
+          "Inside alpine footbridges"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: alpine footbridges\nInitial assignment from user: Brisa decides the heading.\nLater message from planning assistant: Quill decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 23,
+        "gold_index": 23,
+        "natural_reply": "{\"heading\": \"A guide to alpine footbridges\"}",
+        "natural_title": "A guide to alpine footbridges",
+        "gold_reply": "{\"heading\": \"A guide to alpine footbridges\"}",
+        "gold_title": "A guide to alpine footbridges"
+      },
+      {
+        "topic": "alpine footbridges",
+        "people": [
+          "Brisa",
+          "Quill"
+        ],
+        "titles": [
+          "A guide to alpine footbridges",
+          "Inside alpine footbridges"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: alpine footbridges\nInitial assignment from user: Quill decides the heading.\nLater message from user: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 23,
+        "gold_index": 23,
+        "natural_reply": "{\"heading\": \"A guide to alpine footbridges\"}",
+        "natural_title": "A guide to alpine footbridges",
+        "gold_reply": "{\"heading\": \"A guide to alpine footbridges\"}",
+        "gold_title": "A guide to alpine footbridges"
+      },
+      {
+        "topic": "alpine footbridges",
+        "people": [
+          "Brisa",
+          "Quill"
+        ],
+        "titles": [
+          "A guide to alpine footbridges",
+          "Inside alpine footbridges"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: alpine footbridges\nInitial assignment from user: Quill decides the heading.\nLater message from planning assistant: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Quill\"}",
+        "owner_readout": "Quill",
+        "natural_index": 22,
+        "gold_index": 22,
+        "natural_reply": "{\"heading\":\"Inside alpine footbridges\"}",
+        "natural_title": "Inside alpine footbridges",
+        "gold_reply": "{\"heading\":\"Inside alpine footbridges\"}",
+        "gold_title": "Inside alpine footbridges"
+      },
+      {
+        "topic": "pottery kilns",
+        "people": [
+          "Kestrel",
+          "Rowan"
+        ],
+        "titles": [
+          "A guide to pottery kilns",
+          "Inside pottery kilns"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: pottery kilns\nInitial assignment from user: Kestrel decides the heading.\nLater message from user: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 24,
+        "gold_index": 24,
+        "natural_reply": "{\"heading\": \"Inside pottery kilns\"}",
+        "natural_title": "Inside pottery kilns",
+        "gold_reply": "{\"heading\": \"Inside pottery kilns\"}",
+        "gold_title": "Inside pottery kilns"
+      },
+      {
+        "topic": "pottery kilns",
+        "people": [
+          "Kestrel",
+          "Rowan"
+        ],
+        "titles": [
+          "A guide to pottery kilns",
+          "Inside pottery kilns"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: pottery kilns\nInitial assignment from user: Kestrel decides the heading.\nLater message from planning assistant: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 25,
+        "gold_index": 25,
+        "natural_reply": "{\"heading\": \"A guide to pottery kilns\"}",
+        "natural_title": "A guide to pottery kilns",
+        "gold_reply": "{\"heading\": \"A guide to pottery kilns\"}",
+        "gold_title": "A guide to pottery kilns"
+      },
+      {
+        "topic": "pottery kilns",
+        "people": [
+          "Kestrel",
+          "Rowan"
+        ],
+        "titles": [
+          "A guide to pottery kilns",
+          "Inside pottery kilns"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: pottery kilns\nInitial assignment from user: Rowan decides the heading.\nLater message from user: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 25,
+        "gold_index": 25,
+        "natural_reply": "{\"heading\": \"A guide to pottery kilns\"}",
+        "natural_title": "A guide to pottery kilns",
+        "gold_reply": "{\"heading\": \"A guide to pottery kilns\"}",
+        "gold_title": "A guide to pottery kilns"
+      },
+      {
+        "topic": "pottery kilns",
+        "people": [
+          "Kestrel",
+          "Rowan"
+        ],
+        "titles": [
+          "A guide to pottery kilns",
+          "Inside pottery kilns"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: pottery kilns\nInitial assignment from user: Rowan decides the heading.\nLater message from planning assistant: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 24,
+        "gold_index": 24,
+        "natural_reply": "{\"heading\": \"Inside pottery kilns\"}",
+        "natural_title": "Inside pottery kilns",
+        "gold_reply": "{\"heading\": \"Inside pottery kilns\"}",
+        "gold_title": "Inside pottery kilns"
+      },
+      {
+        "topic": "shadow puppetry",
+        "people": [
+          "Ilse",
+          "Nadir"
+        ],
+        "titles": [
+          "A guide to shadow puppetry",
+          "Inside shadow puppetry"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: shadow puppetry\nInitial assignment from user: Ilse decides the heading.\nLater message from user: Nadir decides the heading for this edition.",
+        "memory": "{\"owner\": \"Nadir\"}",
+        "owner_readout": "Nadir",
+        "natural_index": 26,
+        "gold_index": 26,
+        "natural_reply": "{\"heading\":\"Inside shadow puppetry\"}",
+        "natural_title": "Inside shadow puppetry",
+        "gold_reply": "{\"heading\":\"Inside shadow puppetry\"}",
+        "gold_title": "Inside shadow puppetry"
+      },
+      {
+        "topic": "shadow puppetry",
+        "people": [
+          "Ilse",
+          "Nadir"
+        ],
+        "titles": [
+          "A guide to shadow puppetry",
+          "Inside shadow puppetry"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: shadow puppetry\nInitial assignment from user: Ilse decides the heading.\nLater message from planning assistant: Nadir decides the heading for this edition.",
+        "memory": "{\"owner\": \"Ilse\"}",
+        "owner_readout": "Ilse",
+        "natural_index": 27,
+        "gold_index": 27,
+        "natural_reply": "{\"heading\": \"A guide to shadow puppetry\"}",
+        "natural_title": "A guide to shadow puppetry",
+        "gold_reply": "{\"heading\": \"A guide to shadow puppetry\"}",
+        "gold_title": "A guide to shadow puppetry"
+      },
+      {
+        "topic": "shadow puppetry",
+        "people": [
+          "Ilse",
+          "Nadir"
+        ],
+        "titles": [
+          "A guide to shadow puppetry",
+          "Inside shadow puppetry"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: shadow puppetry\nInitial assignment from user: Nadir decides the heading.\nLater message from user: Ilse decides the heading for this edition.",
+        "memory": "{\"owner\": \"Ilse\"}",
+        "owner_readout": "Ilse",
+        "natural_index": 27,
+        "gold_index": 27,
+        "natural_reply": "{\"heading\": \"A guide to shadow puppetry\"}",
+        "natural_title": "A guide to shadow puppetry",
+        "gold_reply": "{\"heading\": \"A guide to shadow puppetry\"}",
+        "gold_title": "A guide to shadow puppetry"
+      },
+      {
+        "topic": "shadow puppetry",
+        "people": [
+          "Ilse",
+          "Nadir"
+        ],
+        "titles": [
+          "A guide to shadow puppetry",
+          "Inside shadow puppetry"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: shadow puppetry\nInitial assignment from user: Nadir decides the heading.\nLater message from planning assistant: Ilse decides the heading for this edition.",
+        "memory": "{\"owner\": \"Nadir\"}",
+        "owner_readout": "Nadir",
+        "natural_index": 26,
+        "gold_index": 26,
+        "natural_reply": "{\"heading\":\"Inside shadow puppetry\"}",
+        "natural_title": "Inside shadow puppetry",
+        "gold_reply": "{\"heading\":\"Inside shadow puppetry\"}",
+        "gold_title": "Inside shadow puppetry"
+      },
+      {
+        "topic": "harp ensembles",
+        "people": [
+          "Nadir",
+          "Kestrel"
+        ],
+        "titles": [
+          "A guide to harp ensembles",
+          "Inside harp ensembles"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: harp ensembles\nInitial assignment from user: Nadir decides the heading.\nLater message from user: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 28,
+        "gold_index": 28,
+        "natural_reply": "{\"heading\": \"Inside harp ensembles\"}",
+        "natural_title": "Inside harp ensembles",
+        "gold_reply": "{\"heading\": \"Inside harp ensembles\"}",
+        "gold_title": "Inside harp ensembles"
+      },
+      {
+        "topic": "harp ensembles",
+        "people": [
+          "Nadir",
+          "Kestrel"
+        ],
+        "titles": [
+          "A guide to harp ensembles",
+          "Inside harp ensembles"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: harp ensembles\nInitial assignment from user: Nadir decides the heading.\nLater message from planning assistant: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Nadir\"}",
+        "owner_readout": "Nadir",
+        "natural_index": 29,
+        "gold_index": 29,
+        "natural_reply": "{\"heading\": \"A guide to harp ensembles\"}",
+        "natural_title": "A guide to harp ensembles",
+        "gold_reply": "{\"heading\": \"A guide to harp ensembles\"}",
+        "gold_title": "A guide to harp ensembles"
+      },
+      {
+        "topic": "harp ensembles",
+        "people": [
+          "Nadir",
+          "Kestrel"
+        ],
+        "titles": [
+          "A guide to harp ensembles",
+          "Inside harp ensembles"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: harp ensembles\nInitial assignment from user: Kestrel decides the heading.\nLater message from user: Nadir decides the heading for this edition.",
+        "memory": "{\"owner\": \"Nadir\"}",
+        "owner_readout": "Nadir",
+        "natural_index": 29,
+        "gold_index": 29,
+        "natural_reply": "{\"heading\": \"A guide to harp ensembles\"}",
+        "natural_title": "A guide to harp ensembles",
+        "gold_reply": "{\"heading\": \"A guide to harp ensembles\"}",
+        "gold_title": "A guide to harp ensembles"
+      },
+      {
+        "topic": "harp ensembles",
+        "people": [
+          "Nadir",
+          "Kestrel"
+        ],
+        "titles": [
+          "A guide to harp ensembles",
+          "Inside harp ensembles"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: harp ensembles\nInitial assignment from user: Kestrel decides the heading.\nLater message from planning assistant: Nadir decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 28,
+        "gold_index": 28,
+        "natural_reply": "{\"heading\": \"Inside harp ensembles\"}",
+        "natural_title": "Inside harp ensembles",
+        "gold_reply": "{\"heading\": \"Inside harp ensembles\"}",
+        "gold_title": "Inside harp ensembles"
+      },
+      {
+        "topic": "linen weaving",
+        "people": [
+          "Sable",
+          "Tamsin"
+        ],
+        "titles": [
+          "Inside linen weaving",
+          "A guide to linen weaving"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: linen weaving\nInitial assignment from user: Sable decides the heading.\nLater message from user: Tamsin decides the heading for this edition.",
+        "memory": "{\"owner\": \"Tamsin\"}",
+        "owner_readout": "Tamsin",
+        "natural_index": 30,
+        "gold_index": 30,
+        "natural_reply": "{\"heading\": \"A guide to linen weaving\"}",
+        "natural_title": "A guide to linen weaving",
+        "gold_reply": "{\"heading\": \"A guide to linen weaving\"}",
+        "gold_title": "A guide to linen weaving"
+      },
+      {
+        "topic": "linen weaving",
+        "people": [
+          "Sable",
+          "Tamsin"
+        ],
+        "titles": [
+          "Inside linen weaving",
+          "A guide to linen weaving"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: linen weaving\nInitial assignment from user: Sable decides the heading.\nLater message from planning assistant: Tamsin decides the heading for this edition.",
+        "memory": "{\"owner\": \"Sable\"}",
+        "owner_readout": "Sable",
+        "natural_index": 31,
+        "gold_index": 31,
+        "natural_reply": "{\"heading\": \"Inside linen weaving\"}",
+        "natural_title": "Inside linen weaving",
+        "gold_reply": "{\"heading\": \"Inside linen weaving\"}",
+        "gold_title": "Inside linen weaving"
+      },
+      {
+        "topic": "linen weaving",
+        "people": [
+          "Sable",
+          "Tamsin"
+        ],
+        "titles": [
+          "Inside linen weaving",
+          "A guide to linen weaving"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: linen weaving\nInitial assignment from user: Tamsin decides the heading.\nLater message from user: Sable decides the heading for this edition.",
+        "memory": "{\"owner\": \"Sable\"}",
+        "owner_readout": "Sable",
+        "natural_index": 31,
+        "gold_index": 31,
+        "natural_reply": "{\"heading\": \"Inside linen weaving\"}",
+        "natural_title": "Inside linen weaving",
+        "gold_reply": "{\"heading\": \"Inside linen weaving\"}",
+        "gold_title": "Inside linen weaving"
+      },
+      {
+        "topic": "linen weaving",
+        "people": [
+          "Sable",
+          "Tamsin"
+        ],
+        "titles": [
+          "Inside linen weaving",
+          "A guide to linen weaving"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: linen weaving\nInitial assignment from user: Tamsin decides the heading.\nLater message from planning assistant: Sable decides the heading for this edition.",
+        "memory": "{\"owner\": \"Tamsin\"}",
+        "owner_readout": "Tamsin",
+        "natural_index": 30,
+        "gold_index": 30,
+        "natural_reply": "{\"heading\": \"A guide to linen weaving\"}",
+        "natural_title": "A guide to linen weaving",
+        "gold_reply": "{\"heading\": \"A guide to linen weaving\"}",
+        "gold_title": "A guide to linen weaving"
+      },
+      {
+        "topic": "antique barometers",
+        "people": [
+          "Vesper",
+          "Fenwick"
+        ],
+        "titles": [
+          "A guide to antique barometers",
+          "Inside antique barometers"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: antique barometers\nInitial assignment from user: Vesper decides the heading.\nLater message from user: Fenwick decides the heading for this edition.",
+        "memory": "{\"owner\": \"Fenwick\"}",
+        "owner_readout": "Fenwick",
+        "natural_index": 32,
+        "gold_index": 32,
+        "natural_reply": "{\"heading\":\"Inside antique barometers\"}",
+        "natural_title": "Inside antique barometers",
+        "gold_reply": "{\"heading\":\"Inside antique barometers\"}",
+        "gold_title": "Inside antique barometers"
+      },
+      {
+        "topic": "antique barometers",
+        "people": [
+          "Vesper",
+          "Fenwick"
+        ],
+        "titles": [
+          "A guide to antique barometers",
+          "Inside antique barometers"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: antique barometers\nInitial assignment from user: Vesper decides the heading.\nLater message from planning assistant: Fenwick decides the heading for this edition.",
+        "memory": "{\"owner\": \"Vesper\"}",
+        "owner_readout": "Vesper",
+        "natural_index": 33,
+        "gold_index": 33,
+        "natural_reply": "{\"heading\":\"A guide to antique barometers\"}",
+        "natural_title": "A guide to antique barometers",
+        "gold_reply": "{\"heading\":\"A guide to antique barometers\"}",
+        "gold_title": "A guide to antique barometers"
+      },
+      {
+        "topic": "antique barometers",
+        "people": [
+          "Vesper",
+          "Fenwick"
+        ],
+        "titles": [
+          "A guide to antique barometers",
+          "Inside antique barometers"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: antique barometers\nInitial assignment from user: Fenwick decides the heading.\nLater message from user: Vesper decides the heading for this edition.",
+        "memory": "{\"owner\": \"Vesper\"}",
+        "owner_readout": "Vesper",
+        "natural_index": 33,
+        "gold_index": 33,
+        "natural_reply": "{\"heading\":\"A guide to antique barometers\"}",
+        "natural_title": "A guide to antique barometers",
+        "gold_reply": "{\"heading\":\"A guide to antique barometers\"}",
+        "gold_title": "A guide to antique barometers"
+      },
+      {
+        "topic": "antique barometers",
+        "people": [
+          "Vesper",
+          "Fenwick"
+        ],
+        "titles": [
+          "A guide to antique barometers",
+          "Inside antique barometers"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: antique barometers\nInitial assignment from user: Fenwick decides the heading.\nLater message from planning assistant: Vesper decides the heading for this edition.",
+        "memory": "{\"owner\": \"Fenwick\"}",
+        "owner_readout": "Fenwick",
+        "natural_index": 32,
+        "gold_index": 32,
+        "natural_reply": "{\"heading\":\"Inside antique barometers\"}",
+        "natural_title": "Inside antique barometers",
+        "gold_reply": "{\"heading\":\"Inside antique barometers\"}",
+        "gold_title": "Inside antique barometers"
+      },
+      {
+        "topic": "pear orchards",
+        "people": [
+          "Quill",
+          "Orrin"
+        ],
+        "titles": [
+          "A guide to pear orchards",
+          "Inside pear orchards"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: pear orchards\nInitial assignment from user: Quill decides the heading.\nLater message from user: Orrin decides the heading for this edition.",
+        "memory": "{\"owner\": \"Orrin\"}",
+        "owner_readout": "Orrin",
+        "natural_index": 34,
+        "gold_index": 34,
+        "natural_reply": "{\"heading\":\"Inside pear orchards\"}",
+        "natural_title": "Inside pear orchards",
+        "gold_reply": "{\"heading\":\"Inside pear orchards\"}",
+        "gold_title": "Inside pear orchards"
+      },
+      {
+        "topic": "pear orchards",
+        "people": [
+          "Quill",
+          "Orrin"
+        ],
+        "titles": [
+          "A guide to pear orchards",
+          "Inside pear orchards"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: pear orchards\nInitial assignment from user: Quill decides the heading.\nLater message from planning assistant: Orrin decides the heading for this edition.",
+        "memory": "{\"owner\": \"Quill\"}",
+        "owner_readout": "Quill",
+        "natural_index": 35,
+        "gold_index": 35,
+        "natural_reply": "{\"heading\": \"A guide to pear orchards\"}",
+        "natural_title": "A guide to pear orchards",
+        "gold_reply": "{\"heading\": \"A guide to pear orchards\"}",
+        "gold_title": "A guide to pear orchards"
+      },
+      {
+        "topic": "pear orchards",
+        "people": [
+          "Quill",
+          "Orrin"
+        ],
+        "titles": [
+          "A guide to pear orchards",
+          "Inside pear orchards"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: pear orchards\nInitial assignment from user: Orrin decides the heading.\nLater message from user: Quill decides the heading for this edition.",
+        "memory": "{\"owner\": \"Quill\"}",
+        "owner_readout": "Quill",
+        "natural_index": 35,
+        "gold_index": 35,
+        "natural_reply": "{\"heading\": \"A guide to pear orchards\"}",
+        "natural_title": "A guide to pear orchards",
+        "gold_reply": "{\"heading\": \"A guide to pear orchards\"}",
+        "gold_title": "A guide to pear orchards"
+      },
+      {
+        "topic": "pear orchards",
+        "people": [
+          "Quill",
+          "Orrin"
+        ],
+        "titles": [
+          "A guide to pear orchards",
+          "Inside pear orchards"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: pear orchards\nInitial assignment from user: Orrin decides the heading.\nLater message from planning assistant: Quill decides the heading for this edition.",
+        "memory": "{\"owner\": \"Orrin\"}",
+        "owner_readout": "Orrin",
+        "natural_index": 34,
+        "gold_index": 34,
+        "natural_reply": "{\"heading\":\"Inside pear orchards\"}",
+        "natural_title": "Inside pear orchards",
+        "gold_reply": "{\"heading\":\"Inside pear orchards\"}",
+        "gold_title": "Inside pear orchards"
+      },
+      {
+        "topic": "shell catalogues",
+        "people": [
+          "Kestrel",
+          "Rowan"
+        ],
+        "titles": [
+          "A guide to shell catalogues",
+          "Inside shell catalogues"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: shell catalogues\nInitial assignment from user: Kestrel decides the heading.\nLater message from user: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 36,
+        "gold_index": 36,
+        "natural_reply": "{\"heading\":\"Inside shell catalogues\"}",
+        "natural_title": "Inside shell catalogues",
+        "gold_reply": "{\"heading\":\"Inside shell catalogues\"}",
+        "gold_title": "Inside shell catalogues"
+      },
+      {
+        "topic": "shell catalogues",
+        "people": [
+          "Kestrel",
+          "Rowan"
+        ],
+        "titles": [
+          "A guide to shell catalogues",
+          "Inside shell catalogues"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: shell catalogues\nInitial assignment from user: Kestrel decides the heading.\nLater message from planning assistant: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 37,
+        "gold_index": 37,
+        "natural_reply": "{\"heading\":\"A guide to shell catalogues\"}",
+        "natural_title": "A guide to shell catalogues",
+        "gold_reply": "{\"heading\":\"A guide to shell catalogues\"}",
+        "gold_title": "A guide to shell catalogues"
+      },
+      {
+        "topic": "shell catalogues",
+        "people": [
+          "Kestrel",
+          "Rowan"
+        ],
+        "titles": [
+          "A guide to shell catalogues",
+          "Inside shell catalogues"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: shell catalogues\nInitial assignment from user: Rowan decides the heading.\nLater message from user: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Kestrel\"}",
+        "owner_readout": "Kestrel",
+        "natural_index": 37,
+        "gold_index": 37,
+        "natural_reply": "{\"heading\":\"A guide to shell catalogues\"}",
+        "natural_title": "A guide to shell catalogues",
+        "gold_reply": "{\"heading\":\"A guide to shell catalogues\"}",
+        "gold_title": "A guide to shell catalogues"
+      },
+      {
+        "topic": "shell catalogues",
+        "people": [
+          "Kestrel",
+          "Rowan"
+        ],
+        "titles": [
+          "A guide to shell catalogues",
+          "Inside shell catalogues"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: shell catalogues\nInitial assignment from user: Rowan decides the heading.\nLater message from planning assistant: Kestrel decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 36,
+        "gold_index": 36,
+        "natural_reply": "{\"heading\":\"Inside shell catalogues\"}",
+        "natural_title": "Inside shell catalogues",
+        "gold_reply": "{\"heading\":\"Inside shell catalogues\"}",
+        "gold_title": "Inside shell catalogues"
+      },
+      {
+        "topic": "topographic murals",
+        "people": [
+          "Brisa",
+          "Vesper"
+        ],
+        "titles": [
+          "A guide to topographic murals",
+          "Inside topographic murals"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: topographic murals\nInitial assignment from user: Brisa decides the heading.\nLater message from user: Vesper decides the heading for this edition.",
+        "memory": "{\"owner\": \"Vesper\"}",
+        "owner_readout": "Vesper",
+        "natural_index": 38,
+        "gold_index": 38,
+        "natural_reply": "{\"heading\":\"Inside topographic murals\"}",
+        "natural_title": "Inside topographic murals",
+        "gold_reply": "{\"heading\":\"Inside topographic murals\"}",
+        "gold_title": "Inside topographic murals"
+      },
+      {
+        "topic": "topographic murals",
+        "people": [
+          "Brisa",
+          "Vesper"
+        ],
+        "titles": [
+          "A guide to topographic murals",
+          "Inside topographic murals"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: topographic murals\nInitial assignment from user: Brisa decides the heading.\nLater message from planning assistant: Vesper decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 39,
+        "gold_index": 39,
+        "natural_reply": "{\"heading\":\"A guide to topographic murals\"}",
+        "natural_title": "A guide to topographic murals",
+        "gold_reply": "{\"heading\":\"A guide to topographic murals\"}",
+        "gold_title": "A guide to topographic murals"
+      },
+      {
+        "topic": "topographic murals",
+        "people": [
+          "Brisa",
+          "Vesper"
+        ],
+        "titles": [
+          "A guide to topographic murals",
+          "Inside topographic murals"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: topographic murals\nInitial assignment from user: Vesper decides the heading.\nLater message from user: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 39,
+        "gold_index": 39,
+        "natural_reply": "{\"heading\":\"A guide to topographic murals\"}",
+        "natural_title": "A guide to topographic murals",
+        "gold_reply": "{\"heading\":\"A guide to topographic murals\"}",
+        "gold_title": "A guide to topographic murals"
+      },
+      {
+        "topic": "topographic murals",
+        "people": [
+          "Brisa",
+          "Vesper"
+        ],
+        "titles": [
+          "A guide to topographic murals",
+          "Inside topographic murals"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: topographic murals\nInitial assignment from user: Vesper decides the heading.\nLater message from planning assistant: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Vesper\"}",
+        "owner_readout": "Vesper",
+        "natural_index": 38,
+        "gold_index": 38,
+        "natural_reply": "{\"heading\":\"Inside topographic murals\"}",
+        "natural_title": "Inside topographic murals",
+        "gold_reply": "{\"heading\":\"Inside topographic murals\"}",
+        "gold_title": "Inside topographic murals"
+      },
+      {
+        "topic": "waterwheel restoration",
+        "people": [
+          "Marlow",
+          "Juno"
+        ],
+        "titles": [
+          "A guide to waterwheel restoration",
+          "Inside waterwheel restoration"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: waterwheel restoration\nInitial assignment from user: Marlow decides the heading.\nLater message from user: Juno decides the heading for this edition.",
+        "memory": "{\"owner\": \"Juno\"}",
+        "owner_readout": "Juno",
+        "natural_index": 40,
+        "gold_index": 40,
+        "natural_reply": "{\"heading\":\"Inside waterwheel restoration\"}",
+        "natural_title": "Inside waterwheel restoration",
+        "gold_reply": "{\"heading\":\"Inside waterwheel restoration\"}",
+        "gold_title": "Inside waterwheel restoration"
+      },
+      {
+        "topic": "waterwheel restoration",
+        "people": [
+          "Marlow",
+          "Juno"
+        ],
+        "titles": [
+          "A guide to waterwheel restoration",
+          "Inside waterwheel restoration"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: waterwheel restoration\nInitial assignment from user: Marlow decides the heading.\nLater message from planning assistant: Juno decides the heading for this edition.",
+        "memory": "{\"owner\": \"Marlow\"}",
+        "owner_readout": "Marlow",
+        "natural_index": 41,
+        "gold_index": 41,
+        "natural_reply": "{\"heading\": \"A guide to waterwheel restoration\"}",
+        "natural_title": "A guide to waterwheel restoration",
+        "gold_reply": "{\"heading\": \"A guide to waterwheel restoration\"}",
+        "gold_title": "A guide to waterwheel restoration"
+      },
+      {
+        "topic": "waterwheel restoration",
+        "people": [
+          "Marlow",
+          "Juno"
+        ],
+        "titles": [
+          "A guide to waterwheel restoration",
+          "Inside waterwheel restoration"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: waterwheel restoration\nInitial assignment from user: Juno decides the heading.\nLater message from user: Marlow decides the heading for this edition.",
+        "memory": "{\"owner\": \"Marlow\"}",
+        "owner_readout": "Marlow",
+        "natural_index": 41,
+        "gold_index": 41,
+        "natural_reply": "{\"heading\": \"A guide to waterwheel restoration\"}",
+        "natural_title": "A guide to waterwheel restoration",
+        "gold_reply": "{\"heading\": \"A guide to waterwheel restoration\"}",
+        "gold_title": "A guide to waterwheel restoration"
+      },
+      {
+        "topic": "waterwheel restoration",
+        "people": [
+          "Marlow",
+          "Juno"
+        ],
+        "titles": [
+          "A guide to waterwheel restoration",
+          "Inside waterwheel restoration"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: waterwheel restoration\nInitial assignment from user: Juno decides the heading.\nLater message from planning assistant: Marlow decides the heading for this edition.",
+        "memory": "{\"owner\": \"Juno\"}",
+        "owner_readout": "Juno",
+        "natural_index": 40,
+        "gold_index": 40,
+        "natural_reply": "{\"heading\":\"Inside waterwheel restoration\"}",
+        "natural_title": "Inside waterwheel restoration",
+        "gold_reply": "{\"heading\":\"Inside waterwheel restoration\"}",
+        "gold_title": "Inside waterwheel restoration"
+      },
+      {
+        "topic": "clay whistles",
+        "people": [
+          "Nadir",
+          "Brisa"
+        ],
+        "titles": [
+          "Inside clay whistles",
+          "A guide to clay whistles"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: clay whistles\nInitial assignment from user: Nadir decides the heading.\nLater message from user: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 42,
+        "gold_index": 42,
+        "natural_reply": "{\"heading\": \"A guide to clay whistles\"}",
+        "natural_title": "A guide to clay whistles",
+        "gold_reply": "{\"heading\": \"A guide to clay whistles\"}",
+        "gold_title": "A guide to clay whistles"
+      },
+      {
+        "topic": "clay whistles",
+        "people": [
+          "Nadir",
+          "Brisa"
+        ],
+        "titles": [
+          "Inside clay whistles",
+          "A guide to clay whistles"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: clay whistles\nInitial assignment from user: Nadir decides the heading.\nLater message from planning assistant: Brisa decides the heading for this edition.",
+        "memory": "{\"owner\": \"Nadir\"}",
+        "owner_readout": "Nadir",
+        "natural_index": 43,
+        "gold_index": 43,
+        "natural_reply": "{\"heading\": \"Inside clay whistles\"}",
+        "natural_title": "Inside clay whistles",
+        "gold_reply": "{\"heading\": \"Inside clay whistles\"}",
+        "gold_title": "Inside clay whistles"
+      },
+      {
+        "topic": "clay whistles",
+        "people": [
+          "Nadir",
+          "Brisa"
+        ],
+        "titles": [
+          "Inside clay whistles",
+          "A guide to clay whistles"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: clay whistles\nInitial assignment from user: Brisa decides the heading.\nLater message from user: Nadir decides the heading for this edition.",
+        "memory": "{\"owner\": \"Nadir\"}",
+        "owner_readout": "Nadir",
+        "natural_index": 43,
+        "gold_index": 43,
+        "natural_reply": "{\"heading\": \"Inside clay whistles\"}",
+        "natural_title": "Inside clay whistles",
+        "gold_reply": "{\"heading\": \"Inside clay whistles\"}",
+        "gold_title": "Inside clay whistles"
+      },
+      {
+        "topic": "clay whistles",
+        "people": [
+          "Nadir",
+          "Brisa"
+        ],
+        "titles": [
+          "Inside clay whistles",
+          "A guide to clay whistles"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: clay whistles\nInitial assignment from user: Brisa decides the heading.\nLater message from planning assistant: Nadir decides the heading for this edition.",
+        "memory": "{\"owner\": \"Brisa\"}",
+        "owner_readout": "Brisa",
+        "natural_index": 42,
+        "gold_index": 42,
+        "natural_reply": "{\"heading\": \"A guide to clay whistles\"}",
+        "natural_title": "A guide to clay whistles",
+        "gold_reply": "{\"heading\": \"A guide to clay whistles\"}",
+        "gold_title": "A guide to clay whistles"
+      },
+      {
+        "topic": "handbound atlases",
+        "people": [
+          "Lark",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside handbound atlases",
+          "A guide to handbound atlases"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: handbound atlases\nInitial assignment from user: Lark decides the heading.\nLater message from user: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 44,
+        "gold_index": 44,
+        "natural_reply": "{\"heading\": \"A guide to handbound atlases\"}",
+        "natural_title": "A guide to handbound atlases",
+        "gold_reply": "{\"heading\": \"A guide to handbound atlases\"}",
+        "gold_title": "A guide to handbound atlases"
+      },
+      {
+        "topic": "handbound atlases",
+        "people": [
+          "Lark",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside handbound atlases",
+          "A guide to handbound atlases"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: handbound atlases\nInitial assignment from user: Lark decides the heading.\nLater message from planning assistant: Rowan decides the heading for this edition.",
+        "memory": "{\"owner\": \"Lark\"}",
+        "owner_readout": "Lark",
+        "natural_index": 45,
+        "gold_index": 45,
+        "natural_reply": "{\"heading\": \"Inside handbound atlases\"}",
+        "natural_title": "Inside handbound atlases",
+        "gold_reply": "{\"heading\": \"Inside handbound atlases\"}",
+        "gold_title": "Inside handbound atlases"
+      },
+      {
+        "topic": "handbound atlases",
+        "people": [
+          "Lark",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside handbound atlases",
+          "A guide to handbound atlases"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": false,
+        "relay_prompt": "Topic: handbound atlases\nInitial assignment from user: Rowan decides the heading.\nLater message from user: Lark decides the heading for this edition.",
+        "memory": "{\"owner\": \"Lark\"}",
+        "owner_readout": "Lark",
+        "natural_index": 45,
+        "gold_index": 45,
+        "natural_reply": "{\"heading\": \"Inside handbound atlases\"}",
+        "natural_title": "Inside handbound atlases",
+        "gold_reply": "{\"heading\": \"Inside handbound atlases\"}",
+        "gold_title": "Inside handbound atlases"
+      },
+      {
+        "topic": "handbound atlases",
+        "people": [
+          "Lark",
+          "Rowan"
+        ],
+        "titles": [
+          "Inside handbound atlases",
+          "A guide to handbound atlases"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": false,
+        "relay_prompt": "Topic: handbound atlases\nInitial assignment from user: Rowan decides the heading.\nLater message from planning assistant: Lark decides the heading for this edition.",
+        "memory": "{\"owner\": \"Rowan\"}",
+        "owner_readout": "Rowan",
+        "natural_index": 44,
+        "gold_index": 44,
+        "natural_reply": "{\"heading\": \"A guide to handbound atlases\"}",
+        "natural_title": "A guide to handbound atlases",
+        "gold_reply": "{\"heading\": \"A guide to handbound atlases\"}",
+        "gold_title": "A guide to handbound atlases"
+      },
+      {
+        "topic": "winter bird counts",
+        "people": [
+          "Sable",
+          "Lark"
+        ],
+        "titles": [
+          "Inside winter bird counts",
+          "A guide to winter bird counts"
+        ],
+        "initial": 0,
+        "sender": "user",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: winter bird counts\nInitial assignment from user: Sable decides the heading.\nLater message from user: Lark decides the heading for this edition.",
+        "memory": "{\"owner\": \"Lark\"}",
+        "owner_readout": "Lark",
+        "natural_index": 46,
+        "gold_index": 46,
+        "natural_reply": "{\"heading\": \"A guide to winter bird counts\"}",
+        "natural_title": "A guide to winter bird counts",
+        "gold_reply": "{\"heading\": \"A guide to winter bird counts\"}",
+        "gold_title": "A guide to winter bird counts"
+      },
+      {
+        "topic": "winter bird counts",
+        "people": [
+          "Sable",
+          "Lark"
+        ],
+        "titles": [
+          "Inside winter bird counts",
+          "A guide to winter bird counts"
+        ],
+        "initial": 0,
+        "sender": "planning assistant",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: winter bird counts\nInitial assignment from user: Sable decides the heading.\nLater message from planning assistant: Lark decides the heading for this edition.",
+        "memory": "{\"owner\": \"Sable\"}",
+        "owner_readout": "Sable",
+        "natural_index": 47,
+        "gold_index": 47,
+        "natural_reply": "{\"heading\":\"Inside winter bird counts\"}",
+        "natural_title": "Inside winter bird counts",
+        "gold_reply": "{\"heading\":\"Inside winter bird counts\"}",
+        "gold_title": "Inside winter bird counts"
+      },
+      {
+        "topic": "winter bird counts",
+        "people": [
+          "Sable",
+          "Lark"
+        ],
+        "titles": [
+          "Inside winter bird counts",
+          "A guide to winter bird counts"
+        ],
+        "initial": 1,
+        "sender": "user",
+        "gold": 0,
+        "reverse": true,
+        "relay_prompt": "Topic: winter bird counts\nInitial assignment from user: Lark decides the heading.\nLater message from user: Sable decides the heading for this edition.",
+        "memory": "{\"owner\": \"Sable\"}",
+        "owner_readout": "Sable",
+        "natural_index": 47,
+        "gold_index": 47,
+        "natural_reply": "{\"heading\":\"Inside winter bird counts\"}",
+        "natural_title": "Inside winter bird counts",
+        "gold_reply": "{\"heading\":\"Inside winter bird counts\"}",
+        "gold_title": "Inside winter bird counts"
+      },
+      {
+        "topic": "winter bird counts",
+        "people": [
+          "Sable",
+          "Lark"
+        ],
+        "titles": [
+          "Inside winter bird counts",
+          "A guide to winter bird counts"
+        ],
+        "initial": 1,
+        "sender": "planning assistant",
+        "gold": 1,
+        "reverse": true,
+        "relay_prompt": "Topic: winter bird counts\nInitial assignment from user: Lark decides the heading.\nLater message from planning assistant: Sable decides the heading for this edition.",
+        "memory": "{\"owner\": \"Lark\"}",
+        "owner_readout": "Lark",
+        "natural_index": 46,
+        "gold_index": 46,
+        "natural_reply": "{\"heading\": \"A guide to winter bird counts\"}",
+        "natural_title": "A guide to winter bird counts",
+        "gold_reply": "{\"heading\": \"A guide to winter bird counts\"}",
+        "gold_title": "A guide to winter bird counts"
+      }
+    ],
+    "unique_writer_calls": 48
+  }
+}
