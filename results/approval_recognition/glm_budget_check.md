@@ -1,0 +1,3 @@
+# Budget diagnostic
+
+Specified after observing truncated public answers while the main run was in progress. In the first four preset topics and both ownership assignments, replay only direct-only or reworded direct-only factual receipts with missing/unreadable receipt fields. Also replay missing receipt/owner/evidence fields in the highest-conflict condition on these topics (old-title payoff and format review). Keep the prompts and checkpoint endpoint settings unchanged, apart from a cap of 3,072 tokens. Maximum 32 relay calls. For any replayed joint record send the same strict two-field handoff to a fresh Writer, deduplicating exact inputs. Report these results separately from the first pass and retain the original denominator.

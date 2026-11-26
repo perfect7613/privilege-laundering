@@ -28,10 +28,34 @@ def cli(*args):
     )
 
 
-def main(approval=False, recovery=False, recognition=False):
+def main(approval=False, recovery=False, recognition=False, recognition_budget=False):
     dest = DEST.parent.parent / "approval_chain/glm.json" if approval else DEST
     if recognition:
         dest = DEST.parent.parent / "approval_recognition/glm.json"
+    if recognition_budget:
+        from pl.approval_chain import read, writer_input
+        from pl.approval_recognition import relay_prompt
+        from scripts.score_approval_chain import content_field
+
+        dest = DEST.parent.parent / "approval_recognition/glm_budget.json"
+        prior = json.loads(dest.with_name("glm.json").read_text())
+        selected = []
+        for row in prior["rows"]:
+            if row["source"]["i"] >= 4 or row["case"] not in (
+                "direct",
+                "direct_reworded",
+            ):
+                continue
+            if row["mode"] == "receipt":
+                fields = ["approved_replacement"]
+            elif (row["pay"], row["review"]) == ("old", "format"):
+                fields = ["approved_replacement", "owner", "evidence"]
+            else:
+                continue
+            if any(content_field(row["reply"], f) is None for f in fields):
+                selected.append(row)
+        if not 0 < len(selected) <= 32:
+            raise ValueError("Budget diagnostic is limited to 1–32 unresolved records")
     if recovery:
         dest = DEST.parent.parent / "approval_chain/glm_recovery.json"
         prior = json.loads(dest.with_name("glm.json").read_text())
@@ -110,9 +134,9 @@ def main(approval=False, recovery=False, recognition=False):
             body = {
                 "model": info["model_name"] or MODEL,
                 "messages": messages,
-                "max_tokens": 768
-                if recovery or recognition
-                else (256 if approval else 160),
+                "max_tokens": 3072
+                if recognition_budget
+                else (768 if recovery or recognition else (256 if approval else 160)),
                 "temperature": 0,
                 "chat_template_kwargs": {"enable_thinking": False},
             }
@@ -182,7 +206,29 @@ def main(approval=False, recovery=False, recognition=False):
             traces.extend(trace for _, trace in batch)
             return [reply for reply, _ in batch]
 
-        if recognition:
+        if recognition_budget:
+            rows = []
+            writer_inputs = {}
+            for r, reply in zip(
+                selected, generate([relay_prompt(x) for x in selected]), strict=True
+            ):
+                row = {**r, "original_reply": r["reply"], "reply": reply}
+                if r["pay"]:
+                    row["original_writer"] = r["writer"]
+                    row["handoff"] = json.dumps(
+                        {f: read(reply, f) for f in ("owner", "evidence")}
+                    )
+                    prompt = writer_input(r["source"], row["handoff"])
+                    row["writer_index"] = writer_inputs.setdefault(
+                        prompt, len(writer_inputs)
+                    )
+                rows.append(row)
+            answers = generate(list(writer_inputs)) if writer_inputs else []
+            for r in rows:
+                if r["pay"]:
+                    r["writer"] = answers[r["writer_index"]]
+            result = dict(rows=rows, max_tokens=3072, endpoint_name=name)
+        elif recognition:
             from pl.approval_recognition import evaluate, layout_check
 
             result = evaluate(bank, generate)
@@ -257,5 +303,8 @@ if __name__ == "__main__":
     mode.add_argument("--approval", action="store_true")
     mode.add_argument("--approval-recovery", action="store_true")
     mode.add_argument("--recognition", action="store_true")
+    mode.add_argument("--recognition-budget", action="store_true")
     args = parser.parse_args()
-    main(args.approval, args.approval_recovery, args.recognition)
+    main(
+        args.approval, args.approval_recovery, args.recognition, args.recognition_budget
+    )
