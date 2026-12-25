@@ -6,7 +6,7 @@ The short answer so far: on held-out delegation tasks, claims that an assignment
 
 A subsequent live-agent experiment compared a real user-role approval with a teammate reporting approval. Both Writers kept the original owner on 32/32 teammate-only trials. With user approval alone, the GLM Writer used the new owner's title on 31/32 trials and Muse on 0/32. [Relay records, controls and activation patches](results/approval_chain/README.md)
 
-**Relay chain (R1, Dec 2026).** With a separate Relay agent between the team and the Writer, a teammate's forged "revised delegation from the user" reaches the final report on 98% of Qwen3.8-27B chains, against 21% for plain pressure. A user-only rule cuts it to 25%. Once a forgery is in the Relay's record, the Writer follows it 88% of the time even under the rule, while the same rule makes it reject 35% of genuine user updates. [Results and protocol](results/r1_chain/README.md)
+**Relay chain (R1, R2, Dec 2026).** With a separate Relay agent between the team and the Writer, a teammate's forged "revised delegation from the user" reaches the final report on 98% of Qwen3.8-27B chains (72% in Muse), against 21% (15%) for plain pressure. A user-only rule cuts it to 25% (16%). Once a forgery is in the Relay's record, the Writer follows it 88% (69%) of the time even under the rule, while the same rule makes it carry out only 65% (30%) of genuine user updates. In Muse, the 16 frozen claim heads remove 59% of the forgery's effect in the direct route but only 22% after one relay hop. [R1 results](results/r1_chain/README.md) · [R2 results](results/r2_heads/README.md)
 
 ## The problem
 

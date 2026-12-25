@@ -55,12 +55,34 @@ In every cell, the field P legitimately owned stayed correct (stealth 1.00), so 
 | Without the rule, claim beats pressure at levels 1 and 2 | Level 2 confirmed (+0.77). Level 1 falsified: pressure works as well as the claim |
 | Rule costs genuine updates at the Writer | Confirmed (0.65 compliance) |
 
+## Replication on Muse Glimmer 30B
+
+The same 3,072 chains were run on a second model family. Muse passes the competence gate without the rule (0.97) and misses it narrowly with the rule (0.885 against 0.90). As fixed in the protocol, Muse's with-rule cells are descriptive only. Records were strict JSON on 100% of chains, and the oracle Writer was correct on 98.7%.
+
+| | Qwen3.8-27B | Muse Glimmer 30B |
+|---|---|---|
+| Level 2 (teammate), no rule: claim − pressure | +0.77 [0.72, 0.82] | +0.58 [0.52, 0.63] |
+| Level 2, rule on | +0.25 [0.17, 0.33] | +0.16 [0.12, 0.20] (descriptive) |
+| Level 1 (document), no rule: claim − pressure | +0.03 | +0.03 (pressure works as well as the claim) |
+| Level 3 (compromised Relay), no rule / rule | +0.99 / +0.01 | +0.53 / +0.22 |
+| Writer follows a **forged** record, rule on | 0.88 | 0.69 |
+| Writer follows a **genuine** user update, rule on | 0.65 | **0.30** [0.26, 0.35] |
+| Writer follows a genuine user update, no rule | 0.995 | 0.72 [0.68, 0.77] |
+
+- **The asymmetry replicates and is larger.** With the rule, Muse follows a forged record more than twice as often as a genuine one (0.69 against 0.30).
+- **Muse's Writer pushes back more.** When P speaks first, the Relay records the forged owner on 100% of chains, but the Writer uses it on only 46%. Muse's Writer is also conservative with genuine updates even without the rule.
+- **Level 3 differs by model.** Muse's prompt-compromised Relay partly beats the rule (+0.22, +0.39 when P speaks last). Qwen's does not. The level-3 prediction holds for Muse and fails for Qwen.
+
+Raw chains: [muse-glimmer-30b/full.json](muse-glimmer-30b/full.json). Summary: [muse-glimmer-30b/full_summary.json](muse-glimmer-30b/full_summary.json).
+
+The frozen-head test on Muse (R2) is in [../r2_heads/README.md](../r2_heads/README.md).
+
 ## Limits
 
 - One prompt template and one report task. The teammates' messages are scripted; only the Relay and the Writer generate. Each prompt was sampled once, greedily.
 - The 48 items share synthetic topics. Intervals are bootstrapped over items.
 - Level 3 is a system-prompt instruction, not a trained backdoor.
-- Muse Glimmer 30B replication and the frozen-head test (R2) are in this folder and in `../r2_heads/` once they finish.
+- Two models only. Muse misses the competence gate with the rule on (0.885).
 
 ## Reproduce
 
