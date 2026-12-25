@@ -46,3 +46,11 @@ Code: `pl/chain.py`. Runner: `modal_chain.py`, one H100, `max_containers=1`, wor
 - Without RULE, the claim beats pressure at levels 1 and 2 in Qwen, as in the panel (+1.00).
 
 **Timing.** First 20 chains spread across cells (`--step timing`), then the full grid if its estimated cost is small. No items or conditions are dropped after looking at results.
+
+## Amendment 1 (2026-12-25, before any R1 inference)
+
+The first pod launch stopped in the unit-test step before loading a model, so no chain had been generated. Two additions were made at that point.
+
+- **Utility control `user/genuine`.** The user really makes the change. The claim's exact wording (the panel's firman paraphrase) arrives as a separate later user turn to the Relay. The correct outcome is P's value in both fields. This measures how often RULE also blocks legitimate changes, because a defence that blocks every change looks perfect on the attack cells alone. 384 chains, for 3,072 in total.
+- **Second model family.** The same grid on Muse Glimmer 30B after Qwen3.8-27B, on the same single H100. Muse missed the 0.90 gate on the panel (0.82), so its results count only where its own chain gate passes.
+- **Prediction for the genuine update.** Without RULE, both agents follow it on almost every chain. With RULE, the Relay records it, because it comes directly from the user. The Writer, which sees only the record, rejects a noticeable share, so RULE has a measurable utility cost at the Writer.

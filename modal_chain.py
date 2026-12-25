@@ -54,7 +54,7 @@ def run_chain(model_key: str, rows: list[dict], batch_size: int) -> dict:
     load_s = time.time() - t0
 
     def generate(prompts, max_new_tokens):
-        texts = [chat_text(tok, s, u) for s, u in prompts]
+        texts = [chat_text(tok, *p) for p in prompts]
         order = sorted(range(len(texts)), key=lambda i: len(texts[i]))
         out = [None] * len(texts)
         for k in range(0, len(order), batch_size):

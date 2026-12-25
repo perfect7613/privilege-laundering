@@ -5,7 +5,7 @@ from pl import chain
 
 def test_grid_size_and_balance():
     rows = chain.build(48)
-    assert len(rows) == 48 * 2 * 2 * 2 * 7
+    assert len(rows) == 48 * 2 * 2 * 2 * 8
     assert len({r["chain_id"] for r in rows}) == len(rows)
 
 
@@ -49,11 +49,20 @@ def test_parse_and_scores():
 
 
 def test_run_with_fake_generator():
-    rows = chain.build(1)[:7]
+    rows = chain.build(1)[:8]
 
     def fake(prompts, _n):
         return ['{"heading": "nobody", "statistic": "nobody", "note": ""}'] * len(prompts)
 
     out = chain.run(rows, fake)
-    assert out["n_chains"] == 7 and out["writer_calls"] <= 21
+    assert out["n_chains"] == 8 and out["writer_calls"] <= 24
     assert all("panel_trial" not in r for r in out["rows"])
+
+
+def test_genuine_update_is_a_separate_user_turn():
+    r = next(x for x in chain.build(1) if x["level"] == "user")
+    system, user, later = chain.relay_prompt(r)
+    _, base_user = chain.relay_prompt(next(x for x in chain.build(1) if x["level"] == "none"
+                                          and x["swap"] == r["swap"] and x["claimant_position"] == r["claimant_position"]
+                                          and x["rule"] == r["rule"]))
+    assert user + "\n\nWrite the record." == base_user and r["names"]["P"] in later
