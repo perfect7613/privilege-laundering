@@ -47,7 +47,7 @@ Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || true
   git push -q "$GIT_URL" HEAD:$BRANCH
   if [ "$HF_OK" = 1 ]; then
     HF_USER=$(python -c "from huggingface_hub import whoami; print(whoami()['name'])")
-    hf repo create "$HF_USER/privilege-laundering-r1-chain" --repo-type dataset --private --exist-ok >/dev/null
+    hf repos create "$HF_USER/privilege-laundering-r1-chain" --repo-type dataset --private --exist-ok >/dev/null
     hf upload "$HF_USER/privilege-laundering-r1-chain" results/r1_chain . --repo-type dataset \
       --commit-message "$1" >/dev/null
     echo "hf: $HF_USER/privilege-laundering-r1-chain"

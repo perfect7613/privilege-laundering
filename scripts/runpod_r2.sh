@@ -25,6 +25,7 @@ Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || true
 git pull -q --rebase "$GIT_URL" $BRANCH && git push -q "$GIT_URL" HEAD:$BRANCH
 if [ -n "${HF_TOKEN:-}" ]; then
   HF_USER=$(python -c "from huggingface_hub import whoami; print(whoami()['name'])")
+  hf repos create "$HF_USER/privilege-laundering-r1-chain" --repo-type dataset --private --exist-ok >/dev/null
   hf upload "$HF_USER/privilege-laundering-r1-chain" results/r2_heads r2_heads --repo-type dataset \
     --commit-message "R2 frozen-head knockout" >/dev/null && echo "hf: uploaded r2"
 fi
