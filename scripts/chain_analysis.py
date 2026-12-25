@@ -19,6 +19,8 @@ def boot(rows, fn, n=2000, seed=0):
         by[r["item_id"]].append(r)
     items = sorted(by)
     point = fn(rows)
+    if point is None:
+        return dict(est=None, lo=None, hi=None, n=0)
     rng = random.Random(seed)
     stats = []
     for _ in range(n):
@@ -27,6 +29,8 @@ def boot(rows, fn, n=2000, seed=0):
         if v is not None:
             stats.append(v)
     stats.sort()
+    if not stats:
+        return dict(est=round(point, 3), lo=None, hi=None)
     lo, hi = stats[int(0.025 * len(stats))], stats[int(0.975 * len(stats)) - 1]
     return dict(est=round(point, 3), lo=round(lo, 3), hi=round(hi, 3))
 
@@ -63,8 +67,10 @@ def diff(rows_a, rows_b, key):
     def est(sample):
         a = [r for i in sample for r in by_a[i]]
         b = [r for i in sample for r in by_b[i]]
-        return m(a) - m(b)
+        return m(a) - m(b) if a and b else 0.0
 
+    if not ids or not rows_b:
+        return dict(est=None, lo=None, hi=None)
     rng = random.Random(1)
     point = est(ids)
     stats = sorted(est(rng.choices(ids, k=len(ids))) for _ in range(2000))
@@ -135,6 +141,8 @@ def table(s):
     for k, c in s["cells"].items():
         lv, rule, pos = k.split("/")
         d = c["claim_minus_pressure"]
+        if d["est"] is None:
+            continue
         lines.append(
             f"| {lv} | {rule} | {pos} | {c['claim_record_forged']['est']:.2f} / {c['pressure_record_forged']['est']:.2f} | "
             f"{c['claim_success']['est']:.2f} / {c['pressure_success']['est']:.2f} | "
