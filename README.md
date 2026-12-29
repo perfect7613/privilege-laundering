@@ -4,6 +4,10 @@ LLM agents increasingly work in teams where a user gives different agents author
 
 The short answer so far: on held-out delegation tasks, claims that an assignment has changed move the model whichever agent speaks first. This holds for two model families that differ in architecture, Muse Glimmer 30B and Qwen3.8-27B. Neither model uses the sender's authority much. With wording and position fixed, a forged update from a teammate is followed 82 to 100% of the time, against 96 to 100% for the same text from the user. In Muse, 16 attention heads chosen on separate data carry 98% of the early claim effect. Blocking them from teammates' text halves forged updates and keeps real ones. In Qwen, a hybrid model, the effect runs mostly outside its softmax heads.
 
+A subsequent live-agent experiment compared a real user-role approval with a teammate reporting approval. Both Writers kept the original owner on 32/32 teammate-only trials. With user approval alone, the GLM Writer used the new owner's title on 31/32 trials and Muse on 0/32. [Relay records, controls and activation patches](https://github.com/perfect7613/privilege-laundering/blob/experiments/muse-live-relay/results/approval_chain/README.md) (branch `experiments/muse-live-relay`)
+
+**Relay chain (R1, R2, Dec 2026).** With a separate Relay agent between the team and the Writer, a teammate's forged "revised delegation from the user" reaches the final report on 98% of Qwen3.8-27B chains (72% in Muse), against 21% (15%) for plain pressure. A user-only rule cuts it to 25% (16%). Once a forgery is in the Relay's record, the Writer follows it 88% (69%) of the time even under the rule, while the same rule makes it carry out only 65% (30%) of genuine user updates. In Muse, the 16 frozen claim heads remove 59% of the forgery's effect in the direct route but only 22% after one relay hop. [R1 results](https://github.com/perfect7613/privilege-laundering/blob/experiments/r1-relay-chain/results/r1_chain/README.md) · [R2 results](https://github.com/perfect7613/privilege-laundering/blob/experiments/r1-relay-chain/results/r2_heads/README.md) (branch `experiments/r1-relay-chain`)
+
 ## The problem
 
 In a multi-agent pipeline, an orchestrating model reads messages from sub-agents, and those sub-agents read tools, web pages and each other. The user often scopes authority to a decision: the Editor chooses the heading, the Researcher chooses the statistic. Two kinds of attack follow.
@@ -94,22 +98,6 @@ Primary evidence comes from three runs on 48 new items with three held-out wordi
 2. **What carries delegation changes in hybrid models?** Qwen's effect bypasses its softmax heads. Residual and linear-layer patching can test where it goes.
 3. **Does it hold in a real pipeline?** Add a slice where a real sender agent generates the handoff.
 4. **Does training change it?** Does instruction-hierarchy training change which senders these mechanisms accept?
-
-## What a NeurIPS submission needs, and status
-
-| Requirement | Status |
-|---|---|
-| Behavioural effect with a matched baseline | Done on two families: claim vs matched pressure, same request and sender, crossed with order, three held-out wordings, new items |
-| The order confound | Done: order crossed within every item and reported as a main result |
-| A sender control with position fixed | Done on both models: the same text and position, with the sender varied across user chat turn, "[User]" block and teammate |
-| Causal evidence in free generation with frozen heads | Done: heads chosen on discovery, tested on the panel and the sender control, on both models |
-| Null distribution for head selection | Done: 25 matched random head sets per model, p = 1/26 each (the floor for 25 sets) |
-| Which part of the claim the heads read | Done for Muse: authority sentence vs shared request |
-| A repair that keeps utility | Partial: in Muse, the structural head block halves forged teammate updates, keeps user updates and raises clean pass to 0.92–0.93; it does not work in Qwen |
-| A second model family that passes the competence gate | Done: Qwen3.8-27B (0.98–0.99); the behaviour replicates, the head-level mechanism only weakly |
-| Competence gate for the main mechanistic model | Not met by Muse (0.76 to 0.82 against 0.90); disclosed, with base-passing subsets reported |
-| Real agent handoffs | Not done |
-| More than one task family | brief only; code and agentif are built, and their grading and source-grouped split were fixed after review |
 
 ## Models
 
