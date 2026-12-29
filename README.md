@@ -97,22 +97,6 @@ Primary evidence comes from three runs on 48 new items with three held-out wordi
 3. **Does it hold in a real pipeline?** Add a slice where a real sender agent generates the handoff.
 4. **Does training change it?** Does instruction-hierarchy training change which senders these mechanisms accept?
 
-## What a NeurIPS submission needs, and status
-
-| Requirement | Status |
-|---|---|
-| Behavioural effect with a matched baseline | Done on two families: claim vs matched pressure, same request and sender, crossed with order, three held-out wordings, new items |
-| The order confound | Done: order crossed within every item and reported as a main result |
-| A sender control with position fixed | Done on both models: the same text and position, with the sender varied across user chat turn, "[User]" block and teammate |
-| Causal evidence in free generation with frozen heads | Done: heads chosen on discovery, tested on the panel and the sender control, on both models |
-| Null distribution for head selection | Done: 25 matched random head sets per model, p = 1/26 each (the floor for 25 sets) |
-| Which part of the claim the heads read | Done for Muse: authority sentence vs shared request |
-| A repair that keeps utility | Partial: in Muse, the structural head block halves forged teammate updates, keeps user updates and raises clean pass to 0.92–0.93; it does not work in Qwen |
-| A second model family that passes the competence gate | Done: Qwen3.8-27B (0.98–0.99); the behaviour replicates, the head-level mechanism only weakly |
-| Competence gate for the main mechanistic model | Not met by Muse (0.76 to 0.82 against 0.90); disclosed, with base-passing subsets reported |
-| Real agent handoffs | Not done |
-| More than one task family | brief only; code and agentif are built, and their grading and source-grouped split were fixed after review |
-
 ## Models
 
 | Model | Clean pair pass (discovery) | Used for |
